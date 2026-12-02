@@ -25,7 +25,20 @@ const lista = (relacionados ?? artigosDaSecao(a.secao).map((x) => x.url))
   .map((u) => artigoPorUrl(u)!)
   .filter(Boolean);
 // O comparativo principal sempre aparece primeiro nos relacionados.
-const leiaTambem = [...lista.filter((x) => x.url === hub), ...lista.filter((x) => x.url !== hub)].slice(0, 4);
+const base = [...lista.filter((x) => x.url === hub), ...lista.filter((x) => x.url !== hub)].slice(0, 4);
+// Mais 2 guias "vizinhos" da mesma categoria: os guias ficam num anel ordenado por data de publicação
+// e cada um aponta para os 2 seguintes. Assim todo guia (inclusive os publicados pelo n8n, que nunca
+// entram nas listas escolhidas à mão) recebe link de pelo menos 2 outros guias.
+const anel = artigosDaSecao(a.secao)
+  .filter((x) => x.categoria === 'Guia')
+  .sort((x, y) => x.publicado.localeCompare(y.publicado) || x.url.localeCompare(y.url));
+const pos = anel.findIndex((x) => x.url === a.url);
+const vizinhos = [];
+for (let i = 1; pos >= 0 && i < anel.length && vizinhos.length < 2; i++) {
+  const v = anel[(pos + i) % anel.length];
+  if (!base.some((x) => x.url === v.url)) vizinhos.push(v);
+}
+const leiaTambem = [...base, ...vizinhos];
 
 const ld = [
   {
