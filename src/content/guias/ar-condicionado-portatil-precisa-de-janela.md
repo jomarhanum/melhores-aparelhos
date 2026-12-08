@@ -1,7 +1,7 @@
 ---
-titulo: "Ar-Condicionado Portátil Precisa de Janela? Veja Opções"
+titulo: "Ar Portátil Sem Janela? 5 Formas de Instalar a Mangueira"
 h1: "Ar-condicionado portátil precisa de janela? Veja opções de uso"
-descricao: "Descubra se ar-condicionado portátil precisa de janela, entenda como funciona a exaustão de calor e conheça opções práticas para instalar a mangueira."
+descricao: "O ar portátil precisa de saída para a mangueira, mas não só pela janela. Compare 5 formas de instalar (basculante, porta de correr, furo, forro) e a dificuldade."
 secao: "ar-portatil"
 publicado: "2026-11-13"
 atualizado: "2026-11-13"

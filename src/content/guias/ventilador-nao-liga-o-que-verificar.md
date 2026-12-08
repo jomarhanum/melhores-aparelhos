@@ -1,7 +1,7 @@
 ---
-titulo: "Ventilador Não Liga? 6 Causas Comuns e o Que Verificar"
+titulo: "Ventilador Não Liga ou Só Zune? Tabela de Sintomas e Testes"
 h1: "Ventilador não liga: causas comuns e o que você deve verificar"
-descricao: "Seu ventilador não liga? Confira o que verificar na tomada, no cabo, no botão e no motor antes de levar o aparelho para a assistência técnica autorizada."
+descricao: "Ventilador não liga ou só faz zumbido? Use a tabela de 5 sintomas para achar a causa (tomada, fusível, capacitor ou eixo) e veja o que dá para resolver em casa."
 secao: "ventilador-coluna"
 publicado: "2026-11-24"
 atualizado: "2026-11-24"

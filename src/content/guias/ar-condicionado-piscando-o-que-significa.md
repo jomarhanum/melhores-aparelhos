@@ -1,7 +1,7 @@
 ---
-titulo: "Ar-Condicionado Piscando: O Que Significa e Como Resolver"
+titulo: "Ar-Condicionado Piscando? O Que Cada Padrão de Luz Indica"
 h1: "Ar-condicionado piscando: o que significa e o que fazer"
-descricao: "Entenda por que o ar-condicionado fica piscando luzes no painel, o que cada alerta significa e os passos seguros para identificar e resolver a falha."
+descricao: "Luz piscando no ar-condicionado? Veja na tabela o que indica cada padrão (contínuo, rápido, filtro ou alternado) e 4 passos seguros antes de chamar o técnico."
 secao: "ar-inverter"
 publicado: "2026-11-23"
 atualizado: "2026-11-23"

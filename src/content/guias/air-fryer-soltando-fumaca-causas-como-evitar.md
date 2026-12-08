@@ -1,7 +1,7 @@
 ---
-titulo: "Air Fryer Soltando Fumaça: Causas e Como Evitar"
+titulo: "Air Fryer Soltando Fumaça? O Que Cada Cor Indica e o Que Fazer"
 h1: "Air fryer soltando fumaça: causas comuns e como evitar o problema"
-descricao: "Air fryer soltando fumaça? Descubra o que causa fumaça branca, cinza ou escura na fritadeira sem óleo e saiba como resolver com segurança."
+descricao: "Fumaça branca, cinza ou azulada na air fryer? Cada cor tem uma causa diferente. Veja na tabela o que fazer em cada caso e quando a fumaça indica defeito."
 secao: "airfryer"
 publicado: "2026-11-19"
 atualizado: "2026-11-19"
