@@ -1,0 +1,56 @@
+---
+// Caixa "Qual comprar?" no fim dos guias: os 2 primeiros do comparativo da categoria, com botões de loja.
+// Os guias trazem a maior parte das visitas, mas só os comparativos geravam cliques de afiliado (GA, dez/2026).
+import { amazonLink, mercadoLivreLink, fotoProduto } from '../data/tipos';
+import { todosProdutos } from '../data/catalogo';
+import { categoriaPorId } from '../data/categorias.mjs';
+
+interface Props {
+  secao: string;
+}
+const cat = categoriaPorId(Astro.props.secao);
+const top = cat
+  ? todosProdutos.filter((p) => p.hub === cat.hub).sort((x, y) => x.rank - y.rank).slice(0, 2)
+  : [];
+---
+{cat && top.length > 0 && (
+  <aside class="qual-comprar" data-pagefind-ignore>
+    <p class="qc-titulo">Vai comprar {cat.nome.toLowerCase()}? Os mais indicados no nosso comparativo:</p>
+    {top.map((p) => (
+      <div class="qc-item">
+        <img src={fotoProduto(p)} alt={p.nome} width="88" height="88" loading="lazy" decoding="async" />
+        <div class="qc-info">
+          {p.selo && <span class="qc-selo">{p.selo}</span>}
+          <strong>{p.nome}</strong>
+          <span class="qc-ideal">{p.idealPara}</span>
+          <div class="qc-botoes">
+            {amazonLink(p) && <a class="btn btn-amazon btn-sm" href={amazonLink(p)!} target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-produto={p.slug} data-posicao={p.rank}>Ver preço na Amazon</a>}
+            {mercadoLivreLink(p) && <a class="btn btn-ml btn-sm" href={mercadoLivreLink(p)!} target="_blank" rel="sponsored nofollow noopener" data-loja="mercadolivre" data-produto={p.slug} data-posicao={p.rank}>Mercado Livre</a>}
+          </div>
+        </div>
+      </div>
+    ))}
+    <a class="qc-ranking" href={cat.hub}>Ver o ranking completo de {cat.nome.toLowerCase()} →</a>
+    <p class="qc-aviso">Links de afiliado: se você comprar por eles, podemos receber uma comissão, sem custo extra. <a href="/divulgacao-de-afiliados/">Saiba mais</a>.</p>
+  </aside>
+)}
+
+<style>
+  .qual-comprar { border: 2px solid var(--azul); border-radius: 18px; padding: 20px 22px; margin: 2rem 0; background: #fff; }
+  .qc-titulo { font-weight: 800; font-size: 1.1rem; margin: 0 0 .8rem; }
+  .qc-item { display: flex; gap: 16px; align-items: center; padding: 12px 0; border-top: 1px solid var(--borda); }
+  .qc-item img { width: 88px; height: 88px; object-fit: contain; flex-shrink: 0; border: 1px solid var(--borda); border-radius: 12px; padding: 4px; }
+  .qc-info { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .qc-info strong { font-size: 1.05rem; line-height: 1.3; }
+  .qc-selo { align-self: flex-start; background: var(--azul-claro); color: var(--azul); font-weight: 700; font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; padding: 3px 8px; border-radius: 6px; }
+  .qc-ideal { color: var(--texto-2); font-size: .93rem; line-height: 1.4; }
+  .qc-botoes { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .qc-ranking { display: inline-block; margin-top: .8rem; font-weight: 700; }
+  .qc-aviso { color: var(--texto-2); font-size: .82rem !important; margin: .6rem 0 0; }
+  @media (max-width: 640px) {
+    .qual-comprar { padding: 16px; }
+    .qc-item { align-items: flex-start; }
+    .qc-item img { width: 72px; height: 72px; }
+    .qc-botoes .btn { flex: 1 1 140px; }
+  }
+</style>

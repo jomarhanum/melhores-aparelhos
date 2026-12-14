@@ -115,7 +115,7 @@ const baseLd = [
             loja: d.loja || (h.indexOf('amazon') >= 0 ? 'amazon' : h.indexOf('mercadoli') >= 0 ? 'mercadolivre' : h),
             produto: d.produto || a.textContent.trim().slice(0, 80),
             posicao: d.posicao ? Number(d.posicao) : undefined,
-            local: a.closest('.botoes-fim') ? 'card_fim' : a.closest('.produto') ? 'card_topo' : a.closest('.mini') ? 'card_mini' : 'texto',
+            local: a.closest('.qual-comprar') ? 'caixa_guia' : a.closest('.botoes-fim') ? 'card_fim' : a.closest('.produto') ? 'card_topo' : a.closest('.mini') ? 'card_mini' : 'texto',
             transport_type: 'beacon'
           });
         }

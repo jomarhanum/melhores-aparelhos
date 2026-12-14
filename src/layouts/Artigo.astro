@@ -3,6 +3,7 @@ import Base from './Base.astro';
 import ShareButtons from '../components/ShareButtons.astro';
 import AuthorBox from '../components/AuthorBox.astro';
 import SigaMA from '../components/SigaMA.astro';
+import QualComprar from '../components/QualComprar.astro';
 import { site, author } from '../data/site';
 import { artigoPorUrl, artigosDaSecao } from '../data/artigos.mjs';
 import { categoriaPorId } from '../data/categorias.mjs';
@@ -98,7 +99,13 @@ const ld = [
       <p class="aviso-afiliado" data-pagefind-ignore><strong>Transparência:</strong> este artigo tem links de afiliado. Se você comprar por eles, podemos receber uma pequena comissão, sem custo extra para você. <a href="/divulgacao-de-afiliados/">Saiba mais</a>.</p>
     )}
 
+    {a.categoria === 'Guia' && (
+      <p class="atalho-comparativo" data-pagefind-ignore>Pensando em comprar? Veja o <a href={hub}>ranking de {cat.nome.toLowerCase()}</a>, com prós, contras e preço dos modelos que comparamos.</p>
+    )}
+
     <slot />
+
+    {a.categoria === 'Guia' && <QualComprar secao={a.secao} />}
 
     {faq.length > 0 && (
       <section class="bloco">
