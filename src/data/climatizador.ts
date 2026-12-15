@@ -62,8 +62,8 @@ const dados: ClimatizadorDados[] = [
       criticas: ['Rende melhor em espaços pequenos'],
       observacao: 'Nota 4,8 de 5 em mais de 3 mil avaliações no Mercado Livre.',
     },
-    amazonUrl: '',
-    mercadoLivreUrl: '',
+    amazonUrl: 'https://www.amazon.com.br/dp/B08SYC1QQF?tag=jhos08-20',
+    mercadoLivreUrl: 'https://meli.la/1tPX46c',
   },
   {
     slug: 'ventisol-clin-16',
@@ -108,8 +108,8 @@ const dados: ClimatizadorDados[] = [
       criticas: ['Funciona melhor em ambientes pequenos e médios'],
       observacao: 'Nota 4,7 de 5 em mais de 33 mil avaliações no Mercado Livre.',
     },
-    amazonUrl: '',
-    mercadoLivreUrl: '',
+    amazonUrl: 'https://www.amazon.com.br/dp/B0CCBVWFTC?tag=jhos08-20',
+    mercadoLivreUrl: 'https://meli.la/2jrsAud',
   },
   {
     slug: 'wap-air-fresh',
@@ -154,8 +154,8 @@ const dados: ClimatizadorDados[] = [
       criticas: ['A água dura uma noite e precisa ser reposta', 'O resfriamento tem botão próprio: ao desligar o vento, desligue também a bomba'],
       observacao: 'Nota 4,8 de 5 em mais de 7 mil avaliações no Mercado Livre.',
     },
-    amazonUrl: '',
-    mercadoLivreUrl: '',
+    amazonUrl: 'https://www.amazon.com.br/dp/B0DCK64CRH?tag=jhos08-20',
+    mercadoLivreUrl: 'https://meli.la/24Svxtu',
   },
   {
     slug: 'elgin-fce75',
@@ -200,8 +200,8 @@ const dados: ClimatizadorDados[] = [
       criticas: ['Ruído alto para dormir, segundo parte dos compradores'],
       observacao: 'Nota 4,4 de 5 em mais de mil avaliações no Mercado Livre.',
     },
-    amazonUrl: '',
-    mercadoLivreUrl: '',
+    amazonUrl: 'https://www.amazon.com.br/dp/B0748YGJKZ?tag=jhos08-20',
+    mercadoLivreUrl: 'https://meli.la/25qCNad',
   },
   {
     slug: 'britania-bcl05fi',
@@ -245,8 +245,8 @@ const dados: ClimatizadorDados[] = [
       criticas: ['Ventilação considerada fraca por alguns', 'Problemas de durabilidade relatados'],
       observacao: 'Nota 4,3 de 5 em mais de mil avaliações no Mercado Livre.',
     },
-    amazonUrl: '',
-    mercadoLivreUrl: '',
+    amazonUrl: 'https://www.amazon.com.br/dp/B09H1V54F8?tag=jhos08-20',
+    mercadoLivreUrl: 'https://meli.la/1MeJ9UJ',
   },
   {
     slug: 'mondial-fresh-air-cl-03',
@@ -288,8 +288,8 @@ const dados: ClimatizadorDados[] = [
       criticas: ['Ventilação fraca para parte dos compradores'],
       observacao: 'Nota 4,2 de 5 em mais de 2.600 avaliações no Mercado Livre.',
     },
-    amazonUrl: '',
-    mercadoLivreUrl: '',
+    amazonUrl: 'https://www.amazon.com.br/dp/B07XQR2WNZ?tag=jhos08-20',
+    mercadoLivreUrl: 'https://meli.la/1s2KGLE',
   },
   {
     slug: 'ventisol-clin-60-pro',
@@ -332,8 +332,8 @@ const dados: ClimatizadorDados[] = [
       criticas: ['Exagerado para cômodos pequenos'],
       observacao: 'Nota 4,6 de 5 em mais de 2.500 avaliações no Mercado Livre.',
     },
-    amazonUrl: '',
-    mercadoLivreUrl: '',
+    amazonUrl: 'https://www.amazon.com.br/dp/B0B7Y363KH?tag=jhos08-20',
+    mercadoLivreUrl: 'https://meli.la/15sn58U',
   },
   {
     slug: 'philco-pcl1f',
@@ -376,8 +376,8 @@ const dados: ClimatizadorDados[] = [
       criticas: ['Resfriamento limitado', 'Relatos de barulho e problemas mecânicos'],
       observacao: 'Nota 4,2 de 5 em cerca de 100 avaliações no Mercado Livre.',
     },
-    amazonUrl: '',
-    mercadoLivreUrl: '',
+    amazonUrl: 'https://www.amazon.com.br/dp/B07SVFNSXQ?tag=jhos08-20',
+    mercadoLivreUrl: 'https://meli.la/2mMEgmC',
   },
 ];
 
