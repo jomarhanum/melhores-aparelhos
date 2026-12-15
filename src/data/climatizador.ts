@@ -63,7 +63,7 @@ const dados: ClimatizadorDados[] = [
       observacao: 'Nota 4,8 de 5 em mais de 3 mil avaliações no Mercado Livre.',
     },
     amazonUrl: 'https://www.amazon.com.br/dp/B08SYC1QQF?tag=jhos08-20',
-    mercadoLivreUrl: 'https://meli.la/1tPX46c',
+    mercadoLivreUrl: 'https://meli.la/1SAxZ8R',
   },
   {
     slug: 'ventisol-clin-16',
@@ -109,7 +109,7 @@ const dados: ClimatizadorDados[] = [
       observacao: 'Nota 4,7 de 5 em mais de 33 mil avaliações no Mercado Livre.',
     },
     amazonUrl: 'https://www.amazon.com.br/dp/B0CCBVWFTC?tag=jhos08-20',
-    mercadoLivreUrl: 'https://meli.la/2jrsAud',
+    mercadoLivreUrl: 'https://meli.la/23Xuk1f',
   },
   {
     slug: 'wap-air-fresh',
@@ -155,7 +155,7 @@ const dados: ClimatizadorDados[] = [
       observacao: 'Nota 4,8 de 5 em mais de 7 mil avaliações no Mercado Livre.',
     },
     amazonUrl: 'https://www.amazon.com.br/dp/B0DCK64CRH?tag=jhos08-20',
-    mercadoLivreUrl: 'https://meli.la/24Svxtu',
+    mercadoLivreUrl: 'https://meli.la/1mwU1os',
   },
   {
     slug: 'elgin-fce75',
