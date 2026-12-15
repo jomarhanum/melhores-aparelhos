@@ -8,6 +8,19 @@ import { guiasMarkdown } from './guias-md.mjs';
 /** @type {Artigo[]} */
 export const artigos = [
   {
+    url: '/melhor-climatizador-de-ar/',
+    titulo: 'Melhor Climatizador de Ar 2026: 8 Modelos Comparados',
+    h1: 'Qual o melhor climatizador de ar? Os 8 melhores de 2026',
+    descricao: 'Qual o melhor climatizador de ar de 2026? Comparamos 8 modelos de Midea, Ventisol, WAP, Elgin e Britânia: reservatório, consumo, ruído, prós e contras.',
+    categoria: 'Comparativo',
+    secao: 'climatizador',
+    publicado: '2026-12-14',
+    atualizado: '2026-12-14',
+    imagem: '/images/produtos/midea-liva-akaf2.webp',
+    resumo: 'Midea, Ventisol, WAP, Elgin, Britânia, Mondial e Philco lado a lado: qual climatizador comprar para o seu cômodo.',
+    minutos: 12,
+  },
+  {
     url: '/melhor-ar-condicionado-portatil/',
     titulo: 'Melhor Ar-Condicionado Portátil 2026: 10 Modelos Comparados',
     h1: 'Melhor Ar-Condicionado Portátil de 2026: 10 Modelos Comparados',

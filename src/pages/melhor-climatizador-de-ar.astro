@@ -1,0 +1,239 @@
+---
+import Base from '../layouts/Base.astro';
+import ProductCard from '../components/ProductCard.astro';
+import ShareButtons from '../components/ShareButtons.astro';
+import AuthorBox from '../components/AuthorBox.astro';
+import SigaMA from '../components/SigaMA.astro';
+import GuiasDaCategoria from '../components/GuiasDaCategoria.astro';
+import { climatizadores } from '../data/climatizador';
+import { fotoProduto } from '../data/tipos';
+import { site, author } from '../data/site';
+import { artigoPorUrl } from '../data/artigos.mjs';
+
+const meta = artigoPorUrl('/melhor-climatizador-de-ar/')!;
+const publicado = `${meta.publicado}T09:00:00-03:00`;
+const atualizado = `${meta.atualizado}T09:00:00-03:00`;
+const dataExibida = new Date(`${meta.atualizado}T12:00:00-03:00`).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
+const title = meta.titulo;
+const description = meta.descricao;
+const pageUrl = `${site.url}${meta.url}`;
+const c = (slug: string) => climatizadores.find((x) => x.slug === slug)!;
+
+const faq = [
+  { q: 'Qual o melhor climatizador de ar de 2026?', a: 'Para quarto e escritório, o Midea Liva AKAF2: silencioso, com 60 W, controle remoto, timer e nota 4,8 no Mercado Livre. Para quem quer mais horas sem reabastecer, o Ventisol Clin 16, com reservatório de 16 litros e mais de 33 mil avaliações.' },
+  { q: 'Climatizador gela como ar-condicionado?', a: 'Não. O climatizador resfria o ar pela evaporação da água e baixa a sensação de calor em alguns graus, sobretudo em clima seco. O ar-condicionado retira o calor do cômodo e controla a temperatura de verdade. Em dias úmidos, o climatizador refresca pouco.' },
+  { q: 'Climatizador funciona em lugar úmido?', a: 'Funciona mal. Quanto mais úmido o ar, menos água evapora e menor o resfriamento. Em cidades litorâneas e dias abafados, ele vira um ventilador com um pouco de umidade. Nessas condições, o ideal é usar com janela ou porta entreaberta, ou preferir um ar-condicionado.' },
+  { q: 'Precisa colocar gelo no climatizador?', a: 'Não é obrigatório, mas ajuda. O gelo ou as bolsas de gel esfriam a água do reservatório e deixam o ar mais fresco nas primeiras horas. Sem gelo, ele continua resfriando pela evaporação.' },
+  { q: 'Climatizador gasta muita energia?', a: 'Pouco. Os modelos de quarto têm de 60 a 90 W. Um climatizador de 60 W ligado 8 horas por dia gasta cerca de 14 kWh por mês, uma fração do que gasta um ar-condicionado de 9.000 BTUs.' },
+  { q: 'Climatizador faz mal para a saúde?', a: 'Não, desde que seja limpo. Água parada e filtro sujo acumulam fungos e bactérias. Troque a água todo dia e lave o reservatório e o filtro pelo menos uma vez por semana. Em quem tem rinite, o ar mais úmido costuma até ajudar em dias secos.' },
+];
+
+const destaques = [
+  { rotulo: 'Melhor no geral', x: c('midea-liva-akaf2') },
+  { rotulo: 'Maior reservatório para casa', x: c('ventisol-clin-16') },
+  { rotulo: 'Ocupa menos espaço (torre)', x: c('wap-air-fresh') },
+  { rotulo: '7,5 L com controle remoto', x: c('elgin-fce75') },
+  { rotulo: 'Mais leve', x: c('britania-bcl05fi') },
+  { rotulo: 'Para áreas grandes e abertas', x: c('ventisol-clin-60-pro') },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    image: [`${site.url}${meta.imagem}`],
+    datePublished: publicado,
+    dateModified: atualizado,
+    inLanguage: 'pt-BR',
+    mainEntityOfPage: pageUrl,
+    author: { '@type': 'Person', name: author.name, url: `${site.url}${author.url}`, image: `${site.url}${author.photo}`, jobTitle: author.role },
+    publisher: { '@id': `${site.url}/#org` },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${site.url}/` },
+      { '@type': 'ListItem', position: 2, name: 'Climatização', item: `${site.url}/climatizacao/` },
+      { '@type': 'ListItem', position: 3, name: 'Melhor climatizador de ar', item: pageUrl },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Melhores climatizadores de ar de 2026',
+    numberOfItems: climatizadores.length,
+    itemListElement: climatizadores.map((x) => ({
+      '@type': 'ListItem',
+      position: x.rank,
+      item: {
+        '@type': 'Product',
+        name: x.nome,
+        brand: { '@type': 'Brand', name: x.marca },
+        model: x.modelo,
+        url: `${pageUrl}#${x.slug}`,
+        description: x.resumo,
+        image: `${site.url}${fotoProduto(x)}`,
+        review: {
+          '@type': 'Review',
+          author: { '@type': 'Person', name: author.name },
+          datePublished: publicado,
+          reviewRating: { '@type': 'Rating', ratingValue: x.nota, bestRating: 10, worstRating: 0 },
+          positiveNotes: { '@type': 'ItemList', itemListElement: x.pros.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t })) },
+          negativeNotes: { '@type': 'ItemList', itemListElement: x.contras.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t })) },
+        },
+      },
+    })),
+  },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })) },
+];
+---
+<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo dos melhores climatizadores de ar de 2026">
+  <section class="hero">
+    <div class="leitura">
+      <nav class="migalhas" aria-label="Você está em">
+        <ol><li><a href="/">Home</a></li><li><a href="/climatizacao/">Climatização</a></li><li aria-current="page">Melhor climatizador de ar</li></ol>
+      </nav>
+      <h1>{meta.h1}</h1>
+      <p class="subtitulo">Comparamos 8 climatizadores de ar bem avaliados no Brasil, dos compactos de quarto ao de 60 litros para áreas abertas. Veja reservatório, consumo, ruído, prós e contras e descubra qual combina com o seu cômodo e com o clima da sua cidade.</p>
+      <div class="autor-linha">
+        <img src={author.photoSmall} alt={`Foto de ${author.name}`} width="52" height="52" />
+        <div>
+          Por <a href={author.url} rel="author">{author.name}</a><br />
+          Atualizado em <time datetime={atualizado}>{dataExibida}</time> · {meta.minutos} min de leitura
+        </div>
+      </div>
+      <ShareButtons title={title} />
+    </div>
+  </section>
+
+  <div class="leitura artigo">
+    <p class="aviso-afiliado" data-pagefind-ignore><strong>Transparência:</strong> este artigo tem links de afiliado. Se você comprar por eles, podemos receber uma pequena comissão, sem nenhum custo extra para você. Isso não muda a nossa opinião. <a href="/divulgacao-de-afiliados/">Saiba mais</a>.</p>
+
+    <p>O climatizador de ar fica no meio do caminho entre o ventilador e o ar-condicionado: passa o ar por um filtro molhado e, com a evaporação da água, entrega um vento mais fresco e úmido. Não precisa de instalação, gasta pouca energia e custa uma fração de um ar-condicionado.</p>
+    <p>Mas ele tem um limite que muitos anúncios não contam: <strong>só resfria bem em clima seco</strong>. Por isso, além de comparar reservatório, consumo e ruído, explicamos quando o climatizador vale a pena e quando é melhor partir para um <a href="/melhor-ar-condicionado-portatil/">ar-condicionado portátil</a>.</p>
+
+    <div class="caixa resposta">
+      <p class="caixa-tit">⚡ Resposta rápida: os melhores de 2026</p>
+      <ol class="lista-destaques">
+        {destaques.map((d) => <li><strong>{d.rotulo}:</strong> <a href={`#${d.x.slug}`}>{d.x.nome}</a></li>)}
+      </ol>
+    </div>
+
+    <nav class="caixa sumario" aria-label="Sumário">
+      <p class="caixa-tit">📑 Neste artigo</p>
+      <ol>
+        <li><a href="#comparativo">Tabela comparativa</a></li>
+        <li><a href="#vale-a-pena">Climatizador vale a pena?</a></li>
+        <li><a href="#como-escolher">Como escolher</a></li>
+        <li><a href="#ranking">Os 8 melhores modelos</a></li>
+        <li><a href="#consumo">Consumo de energia</a></li>
+        <li><a href="#cuidados">Limpeza e cuidados</a></li>
+        <li><a href="#metodologia">Como fizemos este ranking</a></li>
+        <li><a href="#perguntas">Perguntas frequentes</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="comparativo">Tabela comparativa: os 8 melhores lado a lado</h2>
+    <p>Clique no nome para ir direto à análise completa.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="tabela-wrap">
+      <table>
+        <caption class="sr-only">Comparativo dos 8 melhores climatizadores de ar de 2026</caption>
+        <thead><tr><th>#</th><th>Modelo</th><th>Reservatório</th><th>Potência</th><th>Controle remoto</th><th>Timer</th><th>Nota no Mercado Livre</th></tr></thead>
+        <tbody>
+          {climatizadores.map((x) => (
+            <tr>
+              <td><strong>{x.rank}º</strong></td>
+              <td><a href={`#${x.slug}`}>{x.marca} {x.modelo}</a></td>
+              <td>{x.reservatorio ?? '—'}</td>
+              <td>{x.potencia}</td>
+              <td>{/remoto/i.test(x.controle) && !/sem controle/i.test(x.controle) ? '✔' : '—'}</td>
+              <td>{x.timer === 'Não' ? '—' : '✔'}</td>
+              <td>{x.avaliacaoML.split(' (')[0]}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p class="nota-preco">Dados das fichas técnicas nas lojas e notas dos compradores no Mercado Livre em dezembro de 2026. "—" indica que o modelo não tem o recurso ou que o dado não foi publicado. Os preços mudam com frequência: confira o valor atualizado nos botões de cada produto.</p>
+  </div>
+
+  <div class="leitura artigo">
+    <h2 id="vale-a-pena">Climatizador vale a pena?</h2>
+    <p>Vale quando o ar está <strong>seco</strong>. A evaporação é o que esfria o ar, e ela depende da umidade: com umidade relativa abaixo de uns 60%, comum no interior, no Centro-Oeste e em boa parte do Sudeste fora da época de chuva, o climatizador entrega um vento bem mais fresco que um ventilador comum. No litoral e em dias abafados, a água quase não evapora e ele refresca pouco.</p>
+    <p>Também vale para quem não pode instalar um ar-condicionado (aluguel, condomínio, cômodo sem ponto elétrico) e quer gastar pouco na conta de luz. Se você precisa de frio de verdade em um quarto fechado, o caminho é o ar-condicionado. Compare os dois em <a href="/guias/climatizador-ou-ar-condicionado-portatil/">climatizador ou ar-condicionado portátil</a> e, se a dúvida é com o ventilador, em <a href="/guias/ventilador-ou-climatizador-qual-refresca-mais/">ventilador ou climatizador</a>.</p>
+
+    <h2 id="como-escolher">Como escolher o melhor climatizador</h2>
+
+    <h3>1. Reservatório: quantas horas sem reabastecer</h3>
+    <p>Os compactos têm de 3 a 4,5 litros e duram mais ou menos uma noite. Modelos de 7,5 a 16 litros, como o <strong>Elgin FCE</strong> e o <strong>Ventisol Clin 16</strong>, rodam por muito mais tempo sem reabastecer. Os de 60 litros são para áreas grandes e uso contínuo.</p>
+
+    <h3>2. Tamanho do cômodo</h3>
+    <p>Para quarto e escritório pequenos, um compacto de 60 a 90 W basta. Em sala ou quarto grande, prefira um modelo com vento mais forte e reservatório maior. Para varanda, área gourmet ou loja, só os de porte industrial dão conta.</p>
+
+    <h3>3. Ruído</h3>
+    <p>Se vai usar para dormir, priorize os mais elogiados pelo silêncio: <strong>Midea Liva AKAF2</strong> e <strong>WAP Air Fresh</strong>. O Elgin FCE é eficiente, mas parte dos compradores reclama do barulho à noite.</p>
+
+    <h3>4. Controle remoto e timer</h3>
+    <p>Controle remoto e timer fazem diferença na cama: dá para desligar sem levantar e programar para ele parar de madrugada. Os dois Ventisol não têm nenhum dos dois. O WAP tem timer, mas não tem controle.</p>
+
+    <h3>5. Gelo, filtro e voltagem</h3>
+    <p>Compartimento para gelo ou bolsas de gel ajudam nas primeiras horas. Prefira filtro e reservatório fáceis de tirar, porque a limpeza é semanal. E confira a voltagem: a maioria dos climatizadores vem em versões separadas de <strong>127 V e 220 V</strong>.</p>
+
+    <h2 id="ranking">Os 8 melhores climatizadores de ar de 2026</h2>
+    <p>Análise completa de cada modelo, do 1º ao 8º lugar, com ficha técnica, benefícios e o quadro de prós e contras.</p>
+
+    {climatizadores.map((x) => <ProductCard p={x} tipo="Climatizador de ar" />)}
+
+    <section>
+      <h2 id="consumo">Quanto o climatizador gasta de energia</h2>
+      <p>Pouco. Com 8 horas por dia durante um mês e tarifa de R$ 0,90 por kWh (valor ilustrativo), um modelo de <strong>60 W</strong>, como o Midea Liva AKAF2 ou o Elgin FCE, gasta cerca de 14 kWh, ou <strong>R$ 13 por mês</strong>. O Ventisol Clin 16, de 130 W, gasta cerca de 31 kWh, ou R$ 28. Um ar-condicionado inverter de 9.000 BTUs, no mesmo uso, costuma passar de 100 kWh por mês.</p>
+
+      <h2 id="cuidados">Limpeza e cuidados</h2>
+      <p>Troque a água todo dia e não deixe água parada no reservatório quando não estiver usando. Lave o reservatório e o filtro (colmeia ou painel) pelo menos uma vez por semana com água e sabão neutro, e seque à sombra antes de montar. Use o climatizador com uma janela ou porta entreaberta: em cômodo fechado, a umidade sobe e o efeito de frescor cai.</p>
+
+      <h2 id="metodologia">Como fizemos este ranking</h2>
+      <p>Este é um comparativo baseado em pesquisa, não em testes de laboratório. Partimos dos modelos mais recomendados pelos guias de compra do Brasil e conferimos as fichas técnicas e as avaliações dos compradores nas páginas de produto do Mercado Livre, em dezembro de 2026. Quando as fontes divergem, deixamos o dado de fora.</p>
+      <p>Comparamos os modelos em cinco critérios: <strong>desempenho</strong> (vento e reservatório), <strong>consumo</strong>, <strong>praticidade</strong> (controle, timer, peso), <strong>ruído</strong> e <strong>opinião dos compradores</strong>, com peso maior para notas com milhares de avaliações. A nota de cada climatizador é a opinião editorial de {author.name}. Nenhuma marca pagou para aparecer nesta lista.</p>
+    </section>
+
+    <section>
+      <h2 id="perguntas">Perguntas frequentes sobre climatizador de ar</h2>
+      <div class="faq">
+        {faq.map((q) => (
+          <details>
+            <summary>{q.q}</summary>
+            <p>{q.a}</p>
+          </details>
+        ))}
+      </div>
+
+      <h2 id="conclusao">Conclusão: qual climatizador comprar?</h2>
+      <p>Para quarto e escritório, o <strong>{climatizadores[0].nome}</strong> é a melhor compra: silencioso, econômico e com controle remoto e timer. Se você prefere encher uma vez e esquecer, vá de <strong>Ventisol Clin 16</strong>. Para pouco espaço, o <strong>WAP Air Fresh</strong> em torre, e para varanda ou salão, o <strong>Ventisol Clin 60 Pro</strong>.</p>
+      <p>Mora em cidade úmida ou precisa de frio de verdade? Veja os <a href="/melhor-ar-condicionado-portatil/">melhores ar-condicionados portáteis</a> e os <a href="/melhor-ar-condicionado-inverter/">ar-condicionados inverter</a>. Quer só circular o ar gastando menos? Veja os <a href="/melhor-ventilador-de-coluna/">melhores ventiladores de coluna</a>.</p>
+
+      <GuiasDaCategoria />
+      <ShareButtons title={title} />
+      <SigaMA />
+      <AuthorBox />
+    </section>
+  </div>
+</Base>
+
+<style>
+  .artigo { padding-top: 28px; }
+  .resposta { background: var(--azul-claro); border-color: #bcd7f3; }
+  .lista-destaques { padding-left: 1.2rem; margin: 0; }
+  .nota-preco { font-size: .92rem; color: var(--texto-2); }
+  .faq details { border: 1px solid var(--borda); border-radius: 12px; padding: 4px 20px; margin-bottom: 12px; background: #fff; }
+  .faq summary { cursor: pointer; font-weight: 700; padding: 14px 30px 14px 0; list-style: none; position: relative; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: '+'; position: absolute; right: 0; top: 10px; font-size: 1.6rem; color: var(--azul); }
+  .faq details[open] summary::after { content: '−'; }
+  .faq details p { margin-top: 0; }
+</style>

@@ -53,6 +53,14 @@ export const categorias = [
     descricao: 'Sem instalação e fácil de levar de um cômodo a outro: modelos de 40 e 50 cm, com altura ajustável e até controle remoto.',
   },
   {
+    id: 'climatizador',
+    nome: 'Climatizador de ar',
+    curto: 'Climatizador',
+    hub: '/melhor-climatizador-de-ar/',
+    imagem: '/images/produtos/midea-liva-akaf2.webp',
+    descricao: 'Climatizadores evaporativos para quarto, sala e área aberta: reservatório, consumo, ruído e quando valem a pena.',
+  },
+  {
     id: 'geladeira',
     nome: 'Geladeira',
     curto: 'Geladeira',
@@ -104,7 +112,7 @@ export const categorias = [
 
 // Grupos de categorias com página própria (itens do menu).
 export const grupos = [
-  { id: 'climatizacao', nome: 'Climatização', url: '/climatizacao/', categorias: ['ar-portatil', 'ar-inverter', 'ventilador-teto', 'ventilador-coluna'] },
+  { id: 'climatizacao', nome: 'Climatização', url: '/climatizacao/', categorias: ['ar-portatil', 'ar-inverter', 'climatizador', 'ventilador-teto', 'ventilador-coluna'] },
   { id: 'cozinha', nome: 'Cozinha', url: '/cozinha/', categorias: ['forno-embutir', 'forno-bancada', 'geladeira', 'airfryer', 'cafeteira-capsula', 'cafeteira-eletrica', 'cafeteira-moedor'] },
 ];
 

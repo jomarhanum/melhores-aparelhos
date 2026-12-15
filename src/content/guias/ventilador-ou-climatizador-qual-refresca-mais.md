@@ -2,7 +2,7 @@
 titulo: "Ventilador ou Climatizador: Qual Refresca Mais no Calor?"
 h1: "Ventilador ou climatizador: qual refresca mais nos dias quentes?"
 descricao: "Em dúvida entre ventilador ou climatizador? Saiba qual refresca mais, como cada aparelho funciona e como escolher o modelo ideal para a sua casa."
-secao: "ventilador-coluna"
+secao: "climatizador"
 publicado: "2026-11-28"
 atualizado: "2026-11-28"
 imagem: "/images/produtos/britania-bvt450.webp"
