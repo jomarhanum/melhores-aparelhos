@@ -1,7 +1,7 @@
 ---
-titulo: "Função Sleep Ar-Condicionado: Como Funciona e Economia"
+titulo: "Modo Sleep no Ar-Condicionado: O Que Faz (Sobe 1 a 2 °C à Noite)"
 h1: "Função sleep ar-condicionado: como funciona e quanto economiza"
-descricao: "Entenda como a função sleep do ar-condicionado opera durante a noite, como ela evita o frio excessivo e reduz o consumo de energia."
+descricao: "Sleep é o modo dormir: o ar sobe a temperatura de 1 °C a 2 °C nas primeiras horas de sono e reduz o ventilador. Veja como ativar e a diferença para timer e eco."
 secao: "ar-inverter"
 publicado: "2026-11-16"
 atualizado: "2026-11-16"

@@ -1,7 +1,7 @@
 ---
-titulo: "Símbolos do Controle do Ar-Condicionado: Guia Completo"
+titulo: "Símbolos do Controle do Ar: Auto, Swing, Sleep, Dry e +13 Ícones"
 h1: "Símbolos do controle do ar-condicionado: entenda o significado de cada um"
-descricao: "Aprenda o significado dos símbolos do controle do ar-condicionado, conheça os modos de operação e saiba como configurar cada função de forma prática."
+descricao: "Floco é frio, gota é dry, lua é sleep, folha é eco. Veja o que significa cada um dos 17 ícones do controle, de Auto e Swing a Turbo e Lock, numa tabela rápida."
 secao: "ar-inverter"
 publicado: "2026-12-08"
 atualizado: "2026-12-08"

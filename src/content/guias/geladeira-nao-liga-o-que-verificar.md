@@ -1,7 +1,7 @@
 ---
-titulo: "Geladeira Não Liga: O Que Testar Antes de Chamar o Técnico"
+titulo: "Geladeira Não Liga? Luz Acesa, Clique ou Silêncio: O Que Significa"
 h1: "Geladeira não liga: o que verificar antes de chamar um técnico"
-descricao: "Sua geladeira não liga? Saiba o que testar na tomada, no disjuntor e no termostato com segurança antes de acionar a assistência técnica autorizada."
+descricao: "A luz interna acende? O motor dá um clique e desliga? O disjuntor cai? Veja o que cada sinal indica, o que testar na tomada e no termostato e quando chamar o técnico."
 secao: "geladeira"
 publicado: "2026-12-06"
 atualizado: "2026-12-06"

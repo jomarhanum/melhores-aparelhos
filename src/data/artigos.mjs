@@ -657,9 +657,9 @@ artigos.push(
   },
   {
     url: '/guias/geladeira-nao-gela/',
-    titulo: 'Geladeira Não Gela? 10 Causas e o Que Fazer Antes do Técnico',
+    titulo: 'Geladeira Não Gela ou Só o Freezer Gela? 10 Testes Antes do Técnico',
     h1: 'Geladeira não está gelando? Causas e o que fazer',
-    descricao: 'Geladeira não gela ou só o freezer gela? Veja 10 verificações do manual do fabricante, do controle de temperatura ao modo demonstração, e quando chamar o técnico.',
+    descricao: 'Muitas vezes é controle mal ajustado, saída de ar tapada, porta mal fechada ou geladeira colada na parede. Veja os 10 testes do manual, em ordem, e quando pode ser gás.',
     categoria: 'Guia',
     secao: 'geladeira',
     publicado: '2026-10-27',
@@ -821,9 +821,9 @@ artigos.push(
   },
   {
     url: '/guias/quantos-kg-maquina-de-lavar/',
-    titulo: 'Quantos Kg de Máquina de Lavar Preciso? Capacidade por Pessoa',
+    titulo: 'Quantos Kg de Máquina de Lavar? 11 kg Para 2 Pessoas, 13 kg Para 4',
     h1: 'Quantos kg de máquina de lavar eu preciso?',
-    descricao: 'Máquina de lavar de 11, 13, 15 ou 17 kg? Veja a capacidade ideal por número de pessoas, quanto pesa um edredom e o que significa o kg da máquina.',
+    descricao: '1 ou 2 pessoas: 11 a 12 kg. 3 ou 4: 13 a 15 kg. 5 ou mais: 15 kg ou mais. Veja a tabela por pessoa, se a máquina lava edredom de casal e o espaço que ela ocupa.',
     categoria: 'Guia',
     secao: 'maquina-lavar',
     publicado: '2026-10-24',
