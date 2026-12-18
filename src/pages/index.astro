@@ -36,14 +36,14 @@ const guias = artigos.filter((a) => a.categoria === 'Guia');
           <div>
             <h3>{c.nome}</h3>
             <p>{c.descricao}</p>
-            <span class="ler">Ver os 10 melhores de 2026 →</span>
+            <span class="ler">Ver os {c.qtd ?? 10} melhores de 2026 →</span>
           </div>
         </a>
       ))}
       <div class="cat cat-breve">
         <div>
           <h3>Em breve</h3>
-          <p>Climatizador, smart TV e outros aparelhos para a sua casa.</p>
+          <p>Smart TV e outros aparelhos para a sua casa.</p>
         </div>
       </div>
     </div>

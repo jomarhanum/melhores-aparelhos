@@ -57,6 +57,7 @@ export const categorias = [
     nome: 'Climatizador de ar',
     curto: 'Climatizador',
     hub: '/melhor-climatizador-de-ar/',
+    qtd: 8,
     imagem: '/images/produtos/midea-liva-akaf2.webp',
     descricao: 'Climatizadores evaporativos para quarto, sala e área aberta: reservatório, consumo, ruído e quando valem a pena.',
   },
