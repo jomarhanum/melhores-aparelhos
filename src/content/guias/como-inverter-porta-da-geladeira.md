@@ -91,4 +91,4 @@ Embora o procedimento possa ser executado em casa na maioria dos modelos simples
 
 ## Próximos passos
 
-Com a abertura ajustada ao espaço da sua cozinha, o uso diário fica mais confortável e seguro. Caso o seu aparelho atual já não atenda à rotina da casa e você queira investir em um equipamento novo, consulte o nosso comparativo sobre a [melhor geladeira](/melhor-geladeira/) para conhecer as principais opções disponíveis.
+Com a abertura ajustada ao espaço da sua cozinha, o uso diário fica mais confortável e seguro. Se a geladeira acabou de chegar de uma mudança, confira [quanto tempo esperar para ligar a geladeira depois do transporte](/guias/geladeira-nova-quanto-tempo-para-ligar/) antes de conectá-la à tomada. Caso o seu aparelho atual já não atenda à rotina da casa e você queira investir em um equipamento novo, consulte o nosso comparativo sobre a [melhor geladeira](/melhor-geladeira/) para conhecer as principais opções disponíveis.

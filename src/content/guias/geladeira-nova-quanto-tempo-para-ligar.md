@@ -7,10 +7,10 @@ publicado: "2026-11-20"
 atualizado: "2026-11-20"
 imagem: "/images/produtos/consul-crm44.webp"
 resumo: "Descubra quanto tempo esperar para ligar a geladeira nova e evite danos ao compressor e ao sistema de refrigeração."
-faq: [{"q":"O que fazer se a geladeira foi ligada logo após a entrega por engano?","a":"Retire o plugue da tomada imediatamente. Deixe o aparelho em repouso desligado por pelo menos 12 horas antes de ligar novamente, permitindo que o óleo retorne ao cárter do compressor. Caso o motor apresente ruídos anormais ao religar, desligue da tomada e procure a assistência técnica autorizada."},{"q":"Posso colocar alimentos quentes logo no primeiro dia de uso?","a":"Não coloque alimentos quentes ou mornos nas primeiras horas. O sistema opera em carga máxima para resfriar as paredes internas vazias, e o calor adicional atrasa a estabilização térmica e eleva o gasto de energia."},{"q":"É normal a lateral da geladeira nova esquentar muito ao ser ligada?","a":"Sim. A maioria dos modelos modernos possui o condensador embutido nas paredes laterais para dissipar o calor. Durante as primeiras horas de funcionamento contínuo, essas superfícies externas ficam quentes ao toque até que a temperatura interna estabilize."}]
+faq: [{"q":"Quanto tempo esperar para ligar a geladeira depois da mudança?","a":"O mesmo tempo da entrega: de 2 a 4 horas se ela foi transportada sempre em pé e de 12 a 24 horas se viajou deitada ou muito inclinada. Se não souber como ela foi levada, espere pelo menos 6 horas e confira o manual do seu modelo."},{"q":"O que fazer se a geladeira foi ligada logo após a entrega por engano?","a":"Retire o plugue da tomada imediatamente. Deixe o aparelho em repouso desligado por pelo menos 12 horas antes de ligar novamente, permitindo que o óleo retorne ao cárter do compressor. Caso o motor apresente ruídos anormais ao religar, desligue da tomada e procure a assistência técnica autorizada."},{"q":"Posso colocar alimentos quentes logo no primeiro dia de uso?","a":"Não coloque alimentos quentes ou mornos nas primeiras horas. O sistema opera em carga máxima para resfriar as paredes internas vazias, e o calor adicional atrasa a estabilização térmica e eleva o gasto de energia."},{"q":"É normal a lateral da geladeira nova esquentar muito ao ser ligada?","a":"Sim. A maioria dos modelos modernos possui o condensador embutido nas paredes laterais para dissipar o calor. Durante as primeiras horas de funcionamento contínuo, essas superfícies externas ficam quentes ao toque até que a temperatura interna estabilize."}]
 ---
 
-Se você acabou de receber seu aparelho e tem dúvidas sobre **geladeira nova quanto tempo para ligar**, a orientação técnica geral é aguardar de 2 a 6 horas caso o transporte tenha sido feito em pé, ou até 24 horas se viajou deitada. Esse intervalo de repouso permite que o óleo lubrificante do compressor retorne ao local correto por gravidade. Ligar o equipamento antes desse período pode prejudicar o compressor e comprometer a garantia.
+Se você acabou de receber seu aparelho e tem dúvidas sobre **geladeira nova quanto tempo para ligar**, a orientação técnica geral é aguardar de 2 a 6 horas caso o transporte tenha sido feito em pé, ou até 24 horas se viajou deitada. Esse intervalo de repouso permite que o óleo lubrificante do compressor retorne ao local correto por gravidade. Ligar o equipamento antes desse período pode prejudicar o compressor e comprometer a garantia. A mesma regra vale para a geladeira usada que mudou de casa: veja a seção sobre mudança, mais abaixo.
 
 > **Resumo:** Espere pelo menos 2 a 4 horas se a geladeira foi transportada sempre na vertical e de 12 a 24 horas caso tenha sido deitada ou muito inclinada. Esse descanso evita que o óleo do compressor bloqueie o sistema de refrigeração ou cause atrito mecânico na partida inicial.
 
@@ -34,6 +34,18 @@ A inclinação imposta ao produto no deslocamento orienta o intervalo necessári
 | Histórico de transporte desconhecido | Pelo menos 6 horas | Margem de segurança recomendada para evitar danos |
 
 *Nota: confira o manual do seu modelo, pois cada fabricante define prazos e condições específicas para validar a instalação inicial.*
+
+## Depois de uma mudança: quanto tempo esperar para ligar a geladeira?
+
+Na mudança de casa, a geladeira passa pelo mesmo que na entrega da loja: escadas, rampas, caminhão e às vezes um trecho deitada. Por isso, **o tempo de espera depois da mudança é o mesmo da tabela acima**: de 2 a 4 horas se ela viajou sempre em pé e de 12 a 24 horas se foi deitada ou muito inclinada. Se você não acompanhou o transporte, use a margem maior.
+
+Para que a mudança não estrague o aparelho:
+
+* **Na véspera:** esvazie a geladeira e desligue da tomada com antecedência para o gelo do freezer derreter. Seque o interior e deixe as portas entreabertas para não criar cheiro. Se precisar, veja [como descongelar a geladeira](/guias/como-descongelar-geladeira/).
+* **No transporte:** prenda as portas com fita ou cinta (sem cola direto na pintura, se possível), retire ou trave prateleiras soltas e leve o aparelho em pé. Se não houver como evitar deitá-la, confira no manual de qual lado o fabricante permite apoiar.
+* **Na casa nova:** posicione a geladeira no lugar definitivo, nivele os pés e só então comece a contar o tempo de repouso. Depois de ligar, espere ela gelar vazia antes de guardar os alimentos, como na primeira ligação.
+
+Se a porta passou a abrir para o lado errado na cozinha nova, veja [como inverter a porta da geladeira](/guias/como-inverter-porta-da-geladeira/), de preferência antes de ligar o aparelho.
 
 ## Passo a passo para o primeiro uso com segurança
 

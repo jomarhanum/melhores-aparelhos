@@ -2,6 +2,7 @@
 import Artigo from '../../layouts/Artigo.astro';
 
 const faq = [
+  { q: 'Ar-condicionado portátil funciona mesmo?', a: 'Funciona. Ele tem compressor e gás refrigerante e esfria o ambiente de verdade, ao contrário do climatizador. Para render bem, precisa da mangueira de exaustão na janela, de vedação ao redor dela e de uma potência em BTUs um pouco maior que a de um split para o mesmo cômodo.' },
   { q: 'Ar-condicionado portátil precisa de gás?', a: 'Sim. Ele tem gás refrigerante em circuito fechado, como qualquer ar-condicionado. Em uso normal não é preciso recarregar. Modelos mais novos usam o gás R32, mais eficiente.' },
   { q: 'Por que o ar-condicionado portátil faz mais barulho que o split?', a: 'Porque o compressor, a peça mais barulhenta, fica dentro do aparelho, no próprio cômodo. No split ele fica na unidade externa, do lado de fora.' },
   { q: 'O ar-condicionado portátil esquenta o ambiente?', a: 'Só se a mangueira de exaustão não estiver na janela ou estiver mal vedada. Nesse caso o ar quente volta para dentro e o aparelho não consegue esfriar.' },
@@ -10,6 +11,15 @@ const faq = [
 ---
 <Artigo faq={faq} relacionados={['/melhor-ar-condicionado-portatil/', '/guias/climatizador-ou-ar-condicionado-portatil/', '/guias/como-instalar-ar-condicionado-portatil/', '/guias/quantos-btus-preciso/']}>
   <p>O ar-condicionado portátil é, basicamente, <strong>um ar-condicionado inteiro dentro de uma única caixa com rodinhas</strong>. Entender como ele funciona ajuda a instalar direito, usar melhor e não se frustrar com expectativas erradas.</p>
+
+  <h2>Ar-condicionado portátil funciona mesmo?</h2>
+  <p><strong>Funciona, e esfria de verdade</strong>, porque tem compressor e gás refrigerante como um split. Mas ele só entrega o que promete com três condições:</p>
+  <ul>
+    <li><strong>Mangueira para fora:</strong> o ar quente precisa sair pela janela. Sem isso, o calor volta para o cômodo e o aparelho não esfria.</li>
+    <li><strong>Janela bem vedada:</strong> fresta ao redor da mangueira deixa o ar quente de fora entrar de novo.</li>
+    <li><strong>BTUs de sobra:</strong> como rende menos que um split do mesmo tamanho, escolha uma potência um pouco acima da que o cômodo pediria.</li>
+  </ul>
+  <p>Quem reclama que o portátil "não gela" quase sempre esbarrou em uma dessas três coisas. Se o seu caso é dúvida entre os dois, compare também com o <a href="/guias/climatizador-ou-ar-condicionado-portatil/">climatizador</a>, que não esfria da mesma forma. A seguir, o porquê de cada condição.</p>
 
   <h2>O princípio: tirar calor de um lugar e levar para outro</h2>
   <p>Todo ar-condicionado funciona como uma geladeira: ele não "cria frio", ele <strong>retira o calor</strong> de dentro e joga para fora. Quem faz isso é o gás refrigerante, que circula por um circuito fechado:</p>

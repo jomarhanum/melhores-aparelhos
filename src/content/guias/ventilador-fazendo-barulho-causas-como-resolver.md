@@ -21,7 +21,7 @@ Identificar o som ajuda a localizar a peça que precisa de ajuste:
 * **Vibração contínua ou trepidação:** Som constante de peça tremendo. Ocorre quando a base está desnivelada, faltam apoios de borracha ou a hélice está desbalanceada.
 * **Estalos repetitivos ao girar:** Surgem com a função de oscilação ativada. Indicam dentes gastos ou folga nas engrenagens da caixa de oscilação.
 * **Rangido ou chiado agudo:** Som metálico durante o giro. Costuma indicar poeira acumulada junto ao eixo ou falta de lubrificação nas buchas.
-* **Zumbido elétrico forte:** O motor faz força, esquenta e a hélice quase não gira. Desligue da tomada imediatamente; o problema costuma ser motor travado ou defeito no capacitor.
+* **Zumbido elétrico forte:** O motor faz força, esquenta e a hélice quase não gira. Desligue da tomada imediatamente; o problema costuma ser motor travado ou defeito no capacitor. Veja o teste para [ventilador sem força para girar](/guias/ventilador-fraco-como-aumentar-ventilacao/).
 * **Pancadas secas ou raspado no plástico:** A hélice encosta na grade protetora frontal ou traseira devido a travas frouxas ou montagem incorreta.
 
 ## Tabela: Diagnóstico rápido de ruídos no ventilador

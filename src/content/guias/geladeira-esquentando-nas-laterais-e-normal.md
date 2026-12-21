@@ -29,7 +29,7 @@ Quando o compressor entra em operação, o fluido circula sob alta pressão por 
 
 A intensidade do aquecimento varia de acordo com o ambiente e a rotina de uso da cozinha. As chapas externas tendem a esquentar mais em situações bem definidas:
 
-1. **Primeiras horas de funcionamento:** ao ligar a geladeira pela primeira vez ou após o transporte, o compressor opera continuamente por várias horas para estabilizar a temperatura interna.
+1. **Primeiras horas de funcionamento:** ao ligar a geladeira pela primeira vez ou [após o transporte ou uma mudança](/guias/geladeira-nova-quanto-tempo-para-ligar/), o compressor opera continuamente por várias horas para estabilizar a temperatura interna.
 2. **Dias de calor intenso:** temperaturas ambientes mais elevadas reduzem a eficiência da troca térmica, fazendo as paredes externas ficarem sensivelmente mais quentes.
 3. **Carga grande de alimentos:** abastecer o refrigerador ou o freezer com muitos itens em temperatura ambiente eleva a carga térmica interna e prolonga o ciclo de resfriamento.
 4. **Aberturas frequentes da porta:** a entrada contínua de ar quente força o motor a trabalhar mais para recuperar o nível de frio programado.

@@ -7,12 +7,22 @@ publicado: "2026-12-11"
 atualizado: "2026-12-11"
 imagem: "/images/produtos/arno-x-treme-7.webp"
 resumo: "Aprenda a diagnosticar e resolver a perda de vento no seu ventilador de coluna com passos práticos e seguros."
-faq: [{"q":"Usar desengripante resolve o ventilador que gira devagar?","a":"O desengripante em spray serve para soltar peças presas e remover resíduos acumulados, mas evapora depressa e não lubrifica a longo prazo. Para manter o eixo girando livremente, aplique gotas de óleo lubrificante fino específico para máquinas após a limpeza."},{"q":"Um ventilador fraco consome mais energia elétrica?","a":"Quando o motor enfrenta resistência mecânica causada por poeira ou buchas ressecadas, ele opera forçado para movimentar a hélice. Esse atrito gera aquecimento fora do padrão e pode elevar a demanda de corrente, além de desgastar os componentes do motor."},{"q":"Como saber se o defeito do ventilador é no capacitor?","a":"Com o aparelho fora da tomada, verifique se o eixo gira leve manualmente. Se não houver trava mecânica, mas ao ligar na energia o motor apenas vibrar ou girar devagar sem força de partida, o capacitor pode estar desgastado. A troca da peça deve ser feita pela assistência técnica autorizada."}]
+faq: [{"q":"O que fazer com o ventilador sem força para girar?","a":"Tire da tomada e gire a hélice com a mão. Se ela estiver dura, limpe o eixo (cabelos e fiapos) e lubrifique a bucha com óleo fino de máquina. Se ela gira leve, mas o motor não tem força quando ligado, o capacitor provavelmente está fraco e deve ser trocado na assistência técnica."},{"q":"Usar desengripante resolve o ventilador que gira devagar?","a":"O desengripante em spray serve para soltar peças presas e remover resíduos acumulados, mas evapora depressa e não lubrifica a longo prazo. Para manter o eixo girando livremente, aplique gotas de óleo lubrificante fino específico para máquinas após a limpeza."},{"q":"Um ventilador fraco consome mais energia elétrica?","a":"Quando o motor enfrenta resistência mecânica causada por poeira ou buchas ressecadas, ele opera forçado para movimentar a hélice. Esse atrito gera aquecimento fora do padrão e pode elevar a demanda de corrente, além de desgastar os componentes do motor."},{"q":"Como saber se o defeito do ventilador é no capacitor?","a":"Com o aparelho fora da tomada, verifique se o eixo gira leve manualmente. Se não houver trava mecânica, mas ao ligar na energia o motor apenas vibrar ou girar devagar sem força de partida, o capacitor pode estar desgastado. A troca da peça deve ser feita pela assistência técnica autorizada."}]
 ---
 
 Se você notou o seu ventilador fraco, soprando menos ar do que antes mesmo na velocidade máxima, isso costuma ocorrer pelo desgaste natural de uso. Na maioria dos casos, a diminuição da vazão de ar está associada ao acúmulo de sujeira nas grades, fios enrolados no eixo ou ressecamento da lubrificação das buchas do motor. Com procedimentos corretos de limpeza e cuidados básicos, é possível restabelecer o funcionamento adequado do aparelho sem a necessidade de substituição imediata.
 
 > **Resumo:** O ventilador perde força principalmente por sujeira retida na hélice, fios enrolados no eixo e desgaste no capacitor de partida. Uma limpeza completa e a lubrificação do eixo costumam devolver a vazão de ar. Se o motor estiver pesado mesmo limpo, a troca do capacitor ou das buchas em uma assistência técnica resolve o problema.
+
+## Ventilador sem força para girar: o teste de 1 minuto
+
+Quando a hélice demora para pegar velocidade, gira devagar até na velocidade máxima ou só vibra sem sair do lugar, um teste simples separa defeito mecânico de defeito elétrico. **Tire o ventilador da tomada** e gire a hélice com a mão:
+
+* **A hélice gira dura, raspa ou para logo:** o problema é mecânico. Quase sempre é fio de cabelo enrolado no eixo ou bucha sem lubrificação. Dá para resolver em casa com o passo a passo abaixo.
+* **A hélice gira leve e solta, mas ligado o motor não tem força:** o problema é elétrico. O suspeito principal é o capacitor, e às vezes a tensão errada da tomada. A troca do capacitor é feita pela assistência técnica.
+* **O motor zumbe, esquenta ou cheira a queimado:** desligue da tomada e não insista. Ligar de novo pode queimar o enrolamento.
+
+No ventilador de teto a lógica é parecida, mas o controle de parede também entra na lista. Veja o [ventilador de teto girando devagar](/guias/ventilador-de-teto-girando-devagar-causas/).
 
 ## Por que o ventilador de coluna fica fraco?
 

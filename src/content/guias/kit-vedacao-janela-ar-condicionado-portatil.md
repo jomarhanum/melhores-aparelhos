@@ -34,7 +34,7 @@ Existem opções distintas no mercado, desenvolvidas para formatos específicos 
 ### 2. Kit de vedação em tecido com zíper
 Consiste em uma faixa de tecido sintético fixada no batente e na folha da janela por fitas autoadesivas de contato (velcro). No centro do tecido, zíperes ajustam o fechamento ao redor do tubo exaustor.
 
-* **Ideal para:** Janelas do tipo maxim-ar, basculantes, pivotantes e portas de abrir.
+* **Ideal para:** Janelas do tipo maxim-ar, basculantes, pivotantes e portas de abrir. Veja [como instalar o ar-condicionado portátil em janela basculante](/guias/como-instalar-ar-condicionado-portatil/#janela-basculante).
 * **Vantagens:** Flexível, adapta-se a formatos variados e permite fechar a janela sem retirar toda a fita.
 * **Desvantagens:** O tecido sofre desgaste se exposto continuamente a sol forte e chuva direta, exigindo atenção na colagem das fitas.
 

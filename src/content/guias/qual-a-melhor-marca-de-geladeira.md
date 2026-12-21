@@ -73,7 +73,7 @@ A escolha da marca deve ser acompanhada de uma análise técnica do modelo:
 
 Independentemente da fabricante, a vida útil do refrigerador está ligada à correta instalação e conservação preventiva:
 
-* **Tempo de repouso na entrega:** se o refrigerador foi movimentado inclinado durante o transporte, mantenha-o desligado na vertical antes de conectá-lo à rede elétrica; confira o manual do seu modelo para saber o tempo exato de espera recomendado.
+* **Tempo de repouso na entrega:** se o refrigerador foi movimentado inclinado durante o transporte, mantenha-o desligado na vertical antes de conectá-lo à rede elétrica; confira o manual do seu modelo para saber o tempo exato de espera recomendado e veja [quanto tempo esperar para ligar a geladeira nova ou depois da mudança](/guias/geladeira-nova-quanto-tempo-para-ligar/).
 * **Distâncias de ventilação:** garanta espaço livre nas laterais, no topo e na traseira para que o calor seja dissipado; confira o manual do seu modelo para as distâncias exatas de afastamento.
 * **Tomada dedicada:** conecte o plugue diretamente a uma tomada exclusiva, correspondente à voltagem do aparelho (127 V ou 220 V). Evite o uso de adaptadores benjamim e extensões, que causam sobreaquecimento.
 * **Manutenção da gaxeta:** limpe a borracha de vedação das portas com pano macio e sabão neutro. Frestas na vedação deixam entrar ar quente e forçam o compressor a operar por mais tempo.

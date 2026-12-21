@@ -41,7 +41,7 @@ Ajustes simples na instalação reduzem a perda de rendimento e contêm a radia�
 Instale o aparelho perto da janela de saída. Evite esticar a mangueira até o limite se houver espaço para deixá-la mais curta. Mantenha o tubo com o trajeto mais direto viável, sem dobras bruscas ou curvas em formato de cotovelo fechado, permitindo que o ar quente saia rapidamente.
 
 ### 2. Faça uma vedação completa na janela
-A régua plástica original pode deixar vãos nas laterais dependendo da esquadria. Use fitas de vedação ou instale um [kit de vedação de janela para ar-condicionado portátil](/guias/kit-vedacao-janela-ar-condicionado-portatil/). O bloqueio impede que o ar quente expulso para fora retorne pelas frestas.
+A régua plástica original pode deixar vãos nas laterais dependendo da esquadria. Use fitas de vedação ou instale um [kit de vedação de janela para ar-condicionado portátil](/guias/kit-vedacao-janela-ar-condicionado-portatil/). Em [janela basculante](/guias/como-instalar-ar-condicionado-portatil/#janela-basculante), onde a régua não encaixa, a vedação precisa de painel ou kit de tecido. O bloqueio impede que o ar quente expulso para fora retorne pelas frestas.
 
 Para alinhar o duto na régua ou no tecido com firmeza, confira o guia de [como instalar ar-condicionado portátil](/guias/como-instalar-ar-condicionado-portatil/) e evite vazamentos de ar quente nas junções.
 

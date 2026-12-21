@@ -86,6 +86,8 @@ Trabalhar com instalações no teto envolve altura e corrente elétrica. Siga es
 * **Não force as pás:** apoiar peso no conjunto pode desalinhar as garras metálicas e fazer o equipamento vibrar. Se notar trepidação, confira as orientações de [ventilador de teto balançando](/guias/ventilador-de-teto-balancando-como-resolver/).
 * **Procure a assistência técnica autorizada:** se a substituição simples do capacitor não resolver, ou se o motor apresentar ruídos metálicos intensos e cheiro de queimado, recorra à assistência técnica autorizada ou a um eletricista habilitado.
 
+Se o aparelho lento é um ventilador de coluna ou de mesa, veja o guia do [ventilador fraco ou sem força para girar](/guias/ventilador-fraco-como-aumentar-ventilacao/), com o teste da hélice girada na mão.
+
 ## Próximos passos
 
 Se o seu ventilador já acumula anos de uso e o motor apresenta falhas frequentes ou ruídos mecânicos difíceis de reparar, a substituição por um modelo recente pode ser mais vantajosa. Veja nosso guia com os modelos em destaque no mercado em [melhor ventilador de teto](/melhor-ventilador-de-teto/) para escolher uma opção silenciosa e com consumo eficiente de energia.
