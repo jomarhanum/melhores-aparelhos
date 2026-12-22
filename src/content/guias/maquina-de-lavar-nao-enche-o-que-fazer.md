@@ -1,7 +1,7 @@
 ---
-titulo: "Máquina de Lavar Não Enche? Causas e Soluções Simples"
+titulo: "Máquina de Lavar Não Enche? Teste Torneira, Tampa e Filtro"
 h1: "Máquina de lavar não enche: causas comuns e como resolver"
-descricao: "Sua máquina de lavar não enche de água? Veja as causas comuns, o que checar na torneira ou mangueira e quando chamar a assistência técnica."
+descricao: "Antes de pensar em placa ou motor, confira a torneira, a trava da tampa e o filtro de entrada da mangueira. Veja como limpar o filtro em poucos minutos."
 secao: "maquina-lavar"
 publicado: "2026-12-03"
 atualizado: "2026-12-03"

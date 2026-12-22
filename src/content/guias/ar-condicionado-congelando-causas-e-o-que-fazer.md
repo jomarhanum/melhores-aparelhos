@@ -1,7 +1,7 @@
 ---
-titulo: "Ar-Condicionado Congelando: Por Que Ocorre e o Que Fazer"
+titulo: "Ar-Condicionado Congelando? Filtro Sujo É a Causa Nº 1"
 h1: "Ar-condicionado congelando: por que forma gelo e o que fazer"
-descricao: "Seu ar-condicionado está congelando por dentro ou por fora? Entenda as principais causas do acúmulo de gelo e veja o passo a passo seguro para resolver o problema."
+descricao: "Gelo na serpentina costuma vir do filtro sujo, que trava a passagem de ar. Veja o que fazer na hora, como descongelar com segurança e quando é falta de gás."
 secao: "ar-inverter"
 publicado: "2026-11-18"
 atualizado: "2026-11-18"

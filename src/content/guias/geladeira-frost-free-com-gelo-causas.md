@@ -1,7 +1,7 @@
 ---
-titulo: "Geladeira Frost Free com Gelo: Causas e Como Resolver"
+titulo: "Geladeira Frost Free com Gelo? Borracha e Degelo São as Causas"
 h1: "Geladeira frost free com gelo: principais causas e o que fazer"
-descricao: "Geladeira frost free formando gelo nas paredes ou no fundo? Conheça as causas mais comuns, o que fazer em casa e quando acionar a assistência técnica."
+descricao: "Frost free não deveria formar gelo. Quando forma, a causa costuma ser ar entrando pela borracha da porta ou falha no degelo. Veja os testes para fazer em casa."
 secao: "geladeira"
 publicado: "2026-11-13"
 atualizado: "2026-11-13"

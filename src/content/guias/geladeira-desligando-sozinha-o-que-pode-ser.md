@@ -1,7 +1,7 @@
 ---
-titulo: "Geladeira Desligando Sozinha: O Que Pode Ser e Como Resolver"
+titulo: "Geladeira Desligando Sozinha? Veja se É Ciclo Normal ou Defeito"
 h1: "Geladeira desligando sozinha: o que pode ser e como resolver"
-descricao: "Sua geladeira desligando sozinha pode indicar ciclo normal, falha no termostato ou superaquecimento. Veja o que verificar antes de chamar a assistência."
+descricao: "Se a luz acende e a comida segue fria, é só o compressor pausando. Saiba quando o desligamento é defeito: tomada, protetor térmico, calor ou tensão da rede."
 secao: "geladeira"
 publicado: "2026-12-09"
 atualizado: "2026-12-09"

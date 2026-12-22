@@ -1,7 +1,7 @@
 ---
-titulo: "Geladeira Esquentando nas Laterais: É Normal? Veja o Que Fazer"
+titulo: "Geladeira Esquentando nas Laterais É Normal? Sim, Veja Quando Não"
 h1: "Geladeira esquentando nas laterais: é normal ou defeito?"
-descricao: "Sua geladeira esquentando nas laterais gera dúvidas? Entenda por que o calor nas paredes externas acontece e quando pode indicar um problema real."
+descricao: "As laterais esquentam porque o condensador fica embutido nelas. Saiba até onde o calor é normal e quais sinais indicam problema de ventilação ou no compressor."
 secao: "geladeira"
 publicado: "2026-12-03"
 atualizado: "2026-12-03"

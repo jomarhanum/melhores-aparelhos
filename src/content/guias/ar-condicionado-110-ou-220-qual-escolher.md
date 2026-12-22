@@ -1,7 +1,7 @@
 ---
-titulo: "Ar-Condicionado 110 ou 220: Qual Escolher e o Que Muda?"
+titulo: "Ar-Condicionado 110 ou 220: Qual Escolher? 220V Não Gasta Menos"
 h1: "Ar-condicionado 110 ou 220: saiba qual escolher para sua casa"
-descricao: "Na dúvida entre ar-condicionado 110 ou 220? Veja se 220V economiza mais energia, qual modelo comprar e como preparar a rede elétrica da residência."
+descricao: "Na conta de luz, 110 e 220 gastam o mesmo. A vantagem do 220V é a corrente menor, com menos aquecimento na fiação. Veja qual comprar para a sua casa."
 secao: "ar-inverter"
 publicado: "2026-12-10"
 atualizado: "2026-12-10"

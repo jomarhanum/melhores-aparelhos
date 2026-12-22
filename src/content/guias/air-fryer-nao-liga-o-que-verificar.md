@@ -1,7 +1,7 @@
 ---
-titulo: "Air Fryer Não Liga? O Que Verificar e Como Resolver"
+titulo: "Air Fryer Não Liga? Confira o Cesto e a Tomada Antes do Técnico"
 h1: "Air fryer não liga: o que verificar e como resolver o problema"
-descricao: "Sua air fryer não liga? Veja o que verificar na tomada, na trava do cesto e no sistema térmico antes de acionar a assistência técnica."
+descricao: "Na maioria das vezes a air fryer não liga por causa do cesto mal encaixado, que deixa a trava de segurança aberta. Veja os testes rápidos e quando é defeito."
 secao: "airfryer"
 publicado: "2026-12-04"
 atualizado: "2026-12-04"

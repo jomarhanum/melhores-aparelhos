@@ -1,7 +1,7 @@
 ---
-titulo: "Ar-Condicionado Fazendo Barulho? Causas e Soluções Rápidas"
+titulo: "Ar-Condicionado Fazendo Barulho? O Que Cada Ruído Significa"
 h1: "Ar-condicionado fazendo barulho: causas e o que fazer"
-descricao: "Seu ar-condicionado fazendo barulho incomoda o sono? Descubra o significado de cada ruído, as causas comuns e como resolver antes de chamar a assistência técnica."
+descricao: "Assobio, estalo, rangido ou vibração: cada barulho aponta uma causa, do filtro sujo ao suporte solto. Veja o que resolver sozinho e quando chamar o técnico."
 secao: "ar-inverter"
 publicado: "2026-12-05"
 atualizado: "2026-12-05"

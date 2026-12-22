@@ -1,7 +1,7 @@
 ---
-titulo: "Quanto Tempo Dura um Ar-Condicionado? Guia de Vida Útil"
+titulo: "Quanto Tempo Dura um Ar-Condicionado? 10 a 15 Anos, em Média"
 h1: "Quanto tempo dura um ar-condicionado e como aumentar a vida útil"
-descricao: "Descubra quanto tempo dura um ar-condicionado em média e veja cuidados práticos para aumentar a vida útil do seu aparelho sem complicações."
+descricao: "Um ar-condicionado bem instalado dura de 10 a 15 anos; o portátil, menos. Veja a vida útil por tipo, o que faz o aparelho estragar antes e 6 cuidados para durar mais."
 secao: "ar-inverter"
 publicado: "2026-12-10"
 atualizado: "2026-12-10"

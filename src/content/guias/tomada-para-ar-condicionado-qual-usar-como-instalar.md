@@ -1,7 +1,7 @@
 ---
-titulo: "Tomada para Ar-Condicionado: Qual Usar e Como Instalar"
+titulo: "Tomada para Ar-Condicionado: 10A ou 20A? (Split Não Usa Plugue)"
 h1: "Tomada para ar-condicionado: qual modelo usar e como instalar"
-descricao: "Saiba qual tomada usar para ar-condicionado entre 10A e 20A, quais modelos dispensam plugue e como preparar a rede elétrica com segurança."
+descricao: "Ar de janela e portátil pedem tomada de 20A, de pinos grossos. O split costuma ser ligado direto no disjuntor, sem plugue. Veja como preparar a instalação."
 secao: "ar-inverter"
 publicado: "2026-12-05"
 atualizado: "2026-12-05"
