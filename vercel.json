@@ -60,6 +60,11 @@
       "permanent": true
     },
     {
+      "source": "/guias/o-que-e-geladeira-frost-free-diferencas/",
+      "destination": "/guias/o-que-e-geladeira-frost-free/",
+      "permanent": true
+    },
+    {
       "source": "/fornos/",
       "destination": "/cozinha/",
       "permanent": true

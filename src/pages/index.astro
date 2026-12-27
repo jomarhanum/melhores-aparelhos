@@ -9,7 +9,8 @@ import { categorias, grupos } from '../data/categorias.mjs';
 const title = 'Melhores Aparelhos: Reviews e Comparativos Honestos de 2026';
 const description = site.description;
 const comparativos = artigos.filter((a) => a.categoria !== 'Guia' && !categorias.some((c) => c.hub === a.url));
-const guias = artigos.filter((a) => a.categoria === 'Guia');
+// Na home, só os 9 guias mais recentes; a lista completa fica em /guias/.
+const guias = artigos.filter((a) => a.categoria === 'Guia').sort((a, b) => b.publicado.localeCompare(a.publicado)).slice(0, 9);
 ---
 <Base title={title} description={description}>
   <section class="home-hero">
@@ -62,7 +63,7 @@ const guias = artigos.filter((a) => a.categoria === 'Guia');
   </section>
 
   <section class="wrap">
-    <h2>Guias práticos</h2>
+    <h2>Guias mais recentes</h2>
     <div class="guias">
       {guias.map((a) => (
         <a class="guia" href={a.url}>
