@@ -1,6 +1,6 @@
 // Máquina de lavar roupa.
 // Fontes: comparativos do Zoom, da Casa dos Eletrodomésticos e do Promobit (seleção), anúncios da Amazon
-// (especificações e opiniões dos compradores) e a tabela do Inmetro (PBE) de máquinas top load, edição 2022.
+// (especificações) e a tabela do Inmetro (PBE) de máquinas top load, edição 2022.
 // Água e energia por ciclo: Inmetro quando o código do modelo está na tabela; senão, ficha das lojas
 // (o campo `fonte` diz qual). Dados divergentes ficam de fora.
 // Links de afiliado: '' = sem link ainda (botão leva à busca); null = não vendido na loja (botão some).
@@ -41,7 +41,7 @@ const dados: MaquinaDados[] = [
     extras: 'Sistema Ciclone (sem agitador central), cesto inox, SmartSense, ciclo com Vanish, painel digital',
     idealPara: 'Famílias que querem lavar muito gastando pouca água, com roupa saindo quase seca.',
     resumo:
-      'A Panasonic NA-F150B1T é a máquina mais recomendada nos rankings que analisamos. Lava 15 kg sem agitador central, com o sistema Ciclone, e gasta pouca água para o tamanho. Os compradores elogiam o silêncio e a roupa que sai quase seca.',
+      'A Panasonic NA-F150B1T é a máquina mais recomendada nos rankings que analisamos. Lava 15 kg sem agitador central, com o sistema Ciclone, e gasta pouca água para o tamanho.',
     caracteristicas: [
       'Capacidade de 15 kg',
       'Sistema Ciclone, sem agitador central',
@@ -54,14 +54,9 @@ const dados: MaquinaDados[] = [
       'Sem agitador, cabem peças grandes e edredons.',
       'Roupa sai quase seca, encurtando o varal.',
     ],
-    vantagens: ['Presente nos três comparativos', 'Muito elogiada pelo silêncio'],
+    vantagens: ['Presente nos três comparativos'],
     pros: ['Econômica em água', 'Silenciosa', 'Roupa sai quase seca', 'Sem agitador'],
     contras: ['Só 8 programas', 'Não é bivolt: escolha a versão certa', 'Consumo informado pelas lojas, não confirmado na tabela do Inmetro de 2022'],
-    opiniao: {
-      elogios: ['Silenciosa e rápida', 'Roupa sai quase seca', 'Ajusta a água sozinha pelo peso', 'Econômica'],
-      criticas: ['Poucas reclamações nas avaliações mais recentes'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B0jio8eCl',
     mercadoLivreUrl: 'https://meli.la/1nWYTah',
   },
@@ -86,7 +81,7 @@ const dados: MaquinaDados[] = [
     extras: 'Cesto inox, dispenser autolimpante Jet&Clean, Ultra Filter pega-fiapos, programa Super Silencioso',
     idealPara: 'Famílias de 3 a 4 pessoas que querem uma máquina completa sem pagar caro.',
     resumo:
-      'A Electrolux LED13 tem mais de mil avaliações na Amazon, com nota muito alta. Tem 13 kg, 11 programas, cesto inox, dispenser que se limpa sozinho e um filtro de fiapos elogiado pelos compradores. Aparece nos principais rankings do país.',
+      'A Electrolux LED13 tem 13 kg, 11 programas, cesto inox, dispenser que se limpa sozinho e filtro de fiapos. Aparece nos principais rankings do país.',
     caracteristicas: [
       'Capacidade de 13 kg',
       '11 programas de lavagem',
@@ -99,14 +94,9 @@ const dados: MaquinaDados[] = [
       'Menos fiapos e bolinhas na roupa.',
       'Programa silencioso para lavar à noite.',
     ],
-    vantagens: ['Mais de mil avaliações na Amazon', 'Presente em dois comparativos'],
+    vantagens: ['Presente em dois comparativos'],
     pros: ['Ótimo preço', 'Fácil de usar', 'Filtro de fiapos eficiente', 'Silenciosa'],
     contras: ['Gasta mais água que as Panasonic', 'Centrifugação mais fraca que a das frontais', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Painel claro e fácil de usar', 'Lava muito bem', 'Tira cabelos, fiapos e bolinhas', 'Pouco barulho'],
-      criticas: ['Poucas reclamações nas avaliações mais recentes'],
-      observacao: 'Tem mais de mil avaliações na Amazon, com nota muito alta.',
-    },
     amazonUrl: 'https://link.amazon/B09MxNbsy',
     mercadoLivreUrl: 'https://meli.la/1p9SCDw',
   },
@@ -131,7 +121,7 @@ const dados: MaquinaDados[] = [
     extras: 'Cesto inox, Jet&Clean, Ultra Filter, programa Super Silencioso',
     idealPara: 'Famílias de 4 ou 5 pessoas que lavam roupa de cama e cobertores com frequência.',
     resumo:
-      'A Electrolux LED15 é a versão de 15 kg da LED13, com os mesmos 11 programas, cesto inox e dispenser autolimpante, e quase mil avaliações na Amazon.',
+      'A Electrolux LED15 é a versão de 15 kg da LED13, com os mesmos 11 programas, cesto inox e dispenser autolimpante.',
     caracteristicas: [
       'Capacidade de 15 kg',
       '11 programas de lavagem',
@@ -142,16 +132,10 @@ const dados: MaquinaDados[] = [
     beneficios: [
       'Lava edredom e cobertor em casa.',
       'Painel fácil de operar.',
-      'Roupa sai quase seca, segundo os compradores.',
     ],
-    vantagens: ['Presente nos principais rankings', 'Quase mil avaliações na Amazon'],
-    pros: ['Grande', 'Fácil de usar', 'Silenciosa', 'Durável, segundo compradores'],
+    vantagens: ['Presente nos principais rankings'],
+    pros: ['Grande', 'Fácil de usar', 'Silenciosa'],
     contras: ['Larga (66,2 cm)', 'Gasta mais água que as Panasonic', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Painel fácil de operar', 'Roupa sai quase seca', 'Cabe muita coisa', 'Funcionando bem após um ano de uso'],
-      criticas: ['Há relato de problema no rastreamento da entrega'],
-      observacao: 'Tem quase mil avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/A0dQ8CKHk',
     mercadoLivreUrl: 'https://meli.la/1BG2NRt',
   },
@@ -189,12 +173,7 @@ const dados: MaquinaDados[] = [
     ],
     vantagens: ['Centrifugação mais forte da lista, empatada com a lava e seca', 'Lavagem a vapor'],
     pros: ['Econômica', 'Silenciosa', 'Centrifugação forte', 'Compacta na altura'],
-    contras: ['Pesada (65 kg)', 'Não é bivolt: escolha a versão certa', 'Há relato de defeito com 6 meses e dificuldade na garantia'],
-    opiniao: {
-      elogios: ['Silenciosa e eficiente', 'Roupas ficam limpas'],
-      criticas: ['Há relato de máquina que estragou com 6 meses e demora no atendimento da garantia'],
-      observacao: 'Tem centenas de avaliações na Amazon, somando as versões, com nota alta.',
-    },
+    contras: ['Pesada (65 kg)', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B04C3C2mW',
     mercadoLivreUrl: 'https://meli.la/2HUGuwG',
   },
@@ -218,7 +197,7 @@ const dados: MaquinaDados[] = [
     extras: 'Sistema Ciclone, cesto inox, 7 níveis de água com sensor de carga',
     idealPara: 'Quem quer economizar água sem abrir mão de uma máquina grande.',
     resumo:
-      'A Panasonic NA-F140B1W é a que menos gasta água na lista: 97 litros por ciclo segundo o Inmetro, contra 107 a 180 litros das Electrolux. Tem 14 kg, sistema Ciclone e um filtro de fiapos muito elogiado.',
+      'A Panasonic NA-F140B1W é a que menos gasta água na lista: 97 litros por ciclo segundo o Inmetro, contra 107 a 180 litros das Electrolux. Tem 14 kg, sistema Ciclone e um filtro de fiapos.',
     caracteristicas: [
       'Capacidade de 14 kg',
       '97 litros de água por ciclo (Inmetro)',
@@ -231,14 +210,9 @@ const dados: MaquinaDados[] = [
       'Filtro que pega praticamente todos os fiapos.',
       'Espaço interno amplo.',
     ],
-    vantagens: ['Menor consumo de água da lista', 'Filtro de fiapos muito elogiado'],
+    vantagens: ['Menor consumo de água da lista', 'Filtro de fiapos'],
     pros: ['Muito econômica em água', 'Filtro de fiapos excelente', 'Espaçosa', 'Silenciosa'],
     contras: ['Pode embolar as roupas', 'Só 8 programas', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Filtro de fiapos que pega tudo e é fácil de limpar', 'Cesto espaçoso', 'Lava muito bem'],
-      criticas: ['Embola bastante as roupas'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B00hv384l',
     mercadoLivreUrl: 'https://meli.la/216tNjX',
   },
@@ -273,16 +247,10 @@ const dados: MaquinaDados[] = [
     beneficios: [
       'Menos lavagens por semana.',
       'Edredom de casal sem aperto.',
-      'Lava e centrifuga muito bem, segundo os compradores.',
     ],
     vantagens: ['Maior capacidade da lista', 'Presente em dois comparativos'],
     pros: ['Enorme', 'Lava bem', 'Confiável', 'Reúso de água'],
     contras: ['Maior gasto de água por ciclo da lista (180 L)', 'Não é silenciosa', 'Grande demais para quem lava pouca roupa'],
-    opiniao: {
-      elogios: ['Lava e centrifuga muito bem', 'Ótima para muita roupa', 'Confiável'],
-      criticas: ['Não é silenciosa', 'Para pouca roupa, há quem ache que não compensa'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B0h2eGgN2',
     mercadoLivreUrl: 'https://meli.la/283aza6',
   },
@@ -322,11 +290,6 @@ const dados: MaquinaDados[] = [
     vantagens: ['Ciclo específico para mais de 40 tipos de mancha', 'Muitos programas'],
     pros: ['Tira manchas', 'Muitos programas', 'Cesto inox', 'Painel digital'],
     contras: ['Água e energia não constam na tabela do Inmetro de 2022', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Lava bem desde a primeira lavagem', 'Resistente e com boa tecnologia'],
-      criticas: ['Há relato de mangueira com água e filtro sujo na chegada, sobra do teste de fábrica'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B07KZEy7A',
     mercadoLivreUrl: 'https://meli.la/21iTtdC',
   },
@@ -362,12 +325,7 @@ const dados: MaquinaDados[] = [
     ],
     vantagens: ['Lava e seca com Air Wash', 'Motor com 10 anos de garantia'],
     pros: ['Lava e seca', 'Silenciosa', 'Econômica', 'Garantia longa do motor'],
-    contras: ['Seca só 7 kg por vez', 'Segundo um comprador, criança mexendo nos botões reinicia a lavagem', 'Há relato de defeitos repetidos na válvula de água'],
-    opiniao: {
-      elogios: ['Econômica e silenciosa', 'Cumpre o que promete', 'Bom custo-benefício para uma lava e seca'],
-      criticas: ['Criança mexendo nos botões reinicia a lavagem', 'Há relato de defeitos repetidos na válvula de água'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
-    },
+    contras: ['Seca só 7 kg por vez'],
     amazonUrl: 'https://link.amazon/B0f9Zdt49',
     mercadoLivreUrl: 'https://meli.la/2NEM6Jn',
   },
@@ -392,7 +350,7 @@ const dados: MaquinaDados[] = [
     extras: 'Easy Clean, filtro de fiapos, ciclo rápido de 19 minutos, reúso de água',
     idealPara: 'Casais e famílias pequenas, em lavanderias apertadas.',
     resumo:
-      'A Electrolux LES11 é compacta, com 11 kg, e uma das mais econômicas da lista segundo o Inmetro: 0,34 kWh e 107 litros por ciclo. Os compradores elogiam o silêncio e a roupa que sai quase seca.',
+      'A Electrolux LES11 é compacta, com 11 kg, e uma das mais econômicas da lista segundo o Inmetro: 0,34 kWh e 107 litros por ciclo.',
     caracteristicas: [
       'Capacidade de 11 kg',
       '0,34 kWh e 107 L por ciclo (Inmetro)',
@@ -408,11 +366,6 @@ const dados: MaquinaDados[] = [
     vantagens: ['Uma das mais econômicas da lista', 'Compacta e silenciosa'],
     pros: ['Econômica', 'Silenciosa', 'Compacta', 'Roupa sai quase seca'],
     contras: ['Pequena para famílias grandes', 'Escolher o ciclo certo pode confundir no início'],
-    opiniao: {
-      elogios: ['Muito silenciosa', 'Roupa sai quase seca', 'Econômica'],
-      criticas: ['Há quem ache os ciclos pouco intuitivos no começo'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/A02YLdRfw',
     mercadoLivreUrl: 'https://meli.la/2JX7f8K',
   },
@@ -436,7 +389,7 @@ const dados: MaquinaDados[] = [
     extras: 'Sistema antimanchas, filtro duplo de fiapos, centrifugação extra',
     idealPara: 'Quem quer uma automática de 12 kg gastando o mínimo na compra.',
     resumo:
-      'A Colormaq LCA12 é a opção de entrada da lista: automática de 12 kg, simples, com 6 programas e o menor consumo de energia por ciclo da tabela do Inmetro entre as que comparamos (0,31 kWh). Tem mais de mil avaliações na Amazon.',
+      'A Colormaq LCA12 é a opção de entrada da lista: automática de 12 kg, simples, com 6 programas e o menor consumo de energia por ciclo da tabela do Inmetro entre as que comparamos (0,31 kWh).',
     caracteristicas: [
       'Capacidade de 12 kg',
       '6 programas',
@@ -449,14 +402,9 @@ const dados: MaquinaDados[] = [
       'Lava edredom e cobertor pesado.',
       'Gasta pouca energia.',
     ],
-    vantagens: ['Opção mais acessível da lista', 'Mais de mil avaliações na Amazon'],
+    vantagens: ['Opção mais acessível da lista'],
     pros: ['Barata', 'Simples', 'Econômica em energia', 'Silenciosa'],
     contras: ['Só 6 programas', 'Menos recursos que as Electrolux e Panasonic', 'Gasta mais água que as Panasonic'],
-    opiniao: {
-      elogios: ['Lava edredom e cobertores pesados', 'Silenciosa', 'Chegou sem avarias'],
-      criticas: ['Parece menor do que se espera de uma 12 kg'],
-      observacao: 'Tem mais de mil avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B0aKEx1Fb',
     mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },

@@ -1,6 +1,6 @@
 // Cafeteira elétrica (coada, de gotejamento).
 // Fontes: comparativos do Paixão por Café, do Promobit e da Casa dos Eletrodomésticos (seleção), guia do Rei do Café,
-// anúncios da Amazon (especificações e opiniões dos compradores) e fichas das lojas para conferir dados divergentes (out/2026).
+// anúncios da Amazon (especificações) e fichas das lojas para conferir dados divergentes (out/2026).
 // Medidas: largura x altura x profundidade, conforme o anúncio. Dados divergentes ficam de fora.
 // Links de afiliado: '' = sem link ainda (botão leva à busca); null = não vendido na loja (botão some).
 import type { Produto } from './tipos';
@@ -38,7 +38,7 @@ const dados: CafeteiraEletricaDados[] = [
     extras: 'Ajuste de intensidade (Aroma Strength), manter aquecido, corta-pingos, desligamento automático após 2 horas',
     idealPara: 'Famílias que querem acordar com o café pronto e preparar bastante de uma vez.',
     resumo:
-      'A Electrolux ECM30 é a cafeteira elétrica mais completa e mais bem avaliada da lista. Faz até 38 cafezinhos, tem timer de 24 horas para o café ficar pronto na hora em que você acorda e ajuste de intensidade para um café mais forte. Desliga sozinha depois de 2 horas.',
+      'A Electrolux ECM30 é a cafeteira elétrica mais completa da lista. Faz até 38 cafezinhos, tem timer de 24 horas para o café ficar pronto na hora em que você acorda e ajuste de intensidade para um café mais forte. Desliga sozinha depois de 2 horas.',
     caracteristicas: [
       'Jarra de 1,5 litro',
       'Timer programável de 24 horas',
@@ -51,14 +51,9 @@ const dados: CafeteiraEletricaDados[] = [
       'Dá conta da família toda e das visitas.',
       'Dispensa filtro de papel.',
     ],
-    vantagens: ['A mais bem avaliada da lista, com nota 4,8 e milhares de avaliações', 'Timer e ajuste de intensidade juntos'],
+    vantagens: ['Timer e ajuste de intensidade juntos'],
     pros: ['Timer de 24 horas', 'Grande capacidade', 'Ajuste de intensidade', 'Bonita e fácil de usar'],
-    contras: ['Desliga após 2 horas, e o café esfria depois disso', 'Alguns sentiram cheiro de plástico nos primeiros usos', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Programar o café é muito prático', 'Café sai quente e rápido', 'Fácil de usar', 'Bonita e bem-acabada'],
-      criticas: ['Desliga sozinha depois de 2 horas', 'Há relatos de cheiro de plástico nos primeiros usos', 'Para alguns, o café não fica tão quente quanto o coado no fogão'],
-      observacao: 'Tem milhares de avaliações na Amazon, com nota 4,8. Um comprador sugere deixar a tampa e a jarra abertas depois de lavar para tirar o cheiro de plástico.',
-    },
+    contras: ['Desliga após 2 horas, e o café esfria depois disso', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B08oeLH4w',
     mercadoLivreUrl: 'https://meli.la/23rhnHE',
   },
@@ -94,14 +89,9 @@ const dados: CafeteiraEletricaDados[] = [
       'Dispensa filtro de papel.',
       'Ocupa pouco espaço (16,5 cm de largura).',
     ],
-    vantagens: ['Uma das mais baratas da lista', 'Uma das cafeteiras elétricas mais avaliadas da Amazon'],
+    vantagens: ['Uma das mais baratas da lista'],
     pros: ['Preço muito baixo', 'Compacta', 'Mantém o café quente', 'Filtro permanente'],
     contras: ['Jarra de vidro fina e frágil', 'Menor do que as 18 xícaras sugerem', 'Sem desligamento automático'],
-    opiniao: {
-      elogios: ['Fácil de usar', 'Mantém a temperatura do café', 'Cumpre o que promete pelo preço'],
-      criticas: ['Há relatos de jarra que quebrou nas primeiras semanas', 'Alguns acharam pequena para 18 xícaras', 'Há relatos de defeito após alguns meses'],
-      observacao: 'Tem milhares de avaliações na Amazon, somando as versões, com nota 4,6.',
-    },
     amazonUrl: 'https://link.amazon/B00Y4SuZb',
     mercadoLivreUrl: 'https://meli.la/2GcSREB',
   },
@@ -138,14 +128,9 @@ const dados: CafeteiraEletricaDados[] = [
       'Desliga sozinha: mais segurança e economia.',
       'Dispensa filtro de papel.',
     ],
-    vantagens: ['Timer de 24 horas por menos que a ECM30', 'Nota 4,8 na Amazon com milhares de avaliações'],
+    vantagens: ['Timer de 24 horas por menos que a ECM30'],
     pros: ['Timer de 24 horas', 'Compacta', 'Café quente', 'Fácil de programar'],
-    contras: ['Desliga após 2 horas', 'Há relatos de defeito nos primeiros meses'],
-    opiniao: {
-      elogios: ['Fácil de programar', 'Café bem quente', 'Não derrama ao servir', 'Bonita e de bom tamanho'],
-      criticas: ['Há relatos de unidades que pararam de funcionar em poucos meses', 'Alguns queriam que mantivesse aquecido por mais tempo'],
-      observacao: 'Tem milhares de avaliações na Amazon, com nota 4,8.',
-    },
+    contras: ['Desliga após 2 horas'],
     amazonUrl: 'https://link.amazon/B0cWBFBs4',
     mercadoLivreUrl: 'https://meli.la/1aERcNM',
   },
@@ -168,7 +153,7 @@ const dados: CafeteiraEletricaDados[] = [
     extras: 'Manter aquecido na base, antigotejamento',
     idealPara: 'Quem já quebrou jarra de vidro e quer uma cafeteira estreita para servir à mesa.',
     resumo:
-      'A Oster OCAF650 troca a jarra de vidro por uma de aço inox, que não quebra e vai bonita à mesa. Tem só 15 cm de largura e é a cafeteira elétrica com mais avaliações da lista. A jarra não é térmica: o café fica quente enquanto está na base ligada.',
+      'A Oster OCAF650 troca a jarra de vidro por uma de aço inox, que não quebra e vai bonita à mesa. Tem só 15 cm de largura. A jarra não é térmica: o café fica quente enquanto está na base ligada.',
     caracteristicas: [
       'Jarra de aço inox de 1,2 litro',
       '15 cm de largura',
@@ -180,14 +165,9 @@ const dados: CafeteiraEletricaDados[] = [
       'Cabe em bancadas estreitas.',
       'Vai direto à mesa.',
     ],
-    vantagens: ['A mais avaliada da lista na Amazon', 'Jarra de inox numa cafeteira estreita'],
+    vantagens: ['Jarra de inox numa cafeteira estreita'],
     pros: ['Jarra de inox', 'Estreita', 'Rápida', 'Fácil de limpar'],
-    contras: ['Jarra não é térmica', 'A tampa da jarra solta com facilidade ao lavar', 'Para alguns, o café não sai tão quente'],
-    opiniao: {
-      elogios: ['Rápida e fácil de limpar', 'Jarra bonita para levar à mesa', 'Café quente'],
-      criticas: ['A tampa da jarra se solta ao lavar', 'Há relato de vazamento quando a jarra não aciona bem o antigotejamento', 'Alguns acharam o material frágil'],
-      observacao: 'Tem milhares de avaliações na Amazon, com nota 4,6.',
-    },
+    contras: ['Jarra não é térmica', 'A tampa da jarra solta com facilidade ao lavar'],
     amazonUrl: 'https://link.amazon/B07sTyOqS',
     mercadoLivreUrl: 'https://meli.la/1uDTkUa',
   },
@@ -209,7 +189,7 @@ const dados: CafeteiraEletricaDados[] = [
     extras: 'Manter aquecido, corta-pingos, indicador de nível de água',
     idealPara: 'Quem mora sozinho ou a dois e tem pouco espaço na bancada.',
     resumo:
-      'A Electrolux ECM10 é pequena e baixa: 15 cm de largura e 22,6 cm de altura, cabe até embaixo de armário. Faz até 15 xícaras, tem filtro permanente e mantém o café quente. A jarra de vidro é o ponto fraco, segundo os compradores.',
+      'A Electrolux ECM10 é pequena e baixa: 15 cm de largura e 22,6 cm de altura, cabe até embaixo de armário. Faz até 15 xícaras, tem filtro permanente e mantém o café quente. A jarra de vidro é o ponto fraco.',
     caracteristicas: [
       'Jarra de vidro de 600 ml',
       '15 cm de largura e 22,6 cm de altura',
@@ -221,14 +201,9 @@ const dados: CafeteiraEletricaDados[] = [
       'Dispensa filtro de papel.',
       'Preço baixo.',
     ],
-    vantagens: ['A mais baixa da lista', 'Uma das cafeteiras elétricas mais avaliadas da Amazon'],
+    vantagens: ['A mais baixa da lista'],
     pros: ['Muito compacta', 'Preço baixo', 'Bonita', 'Filtro permanente'],
-    contras: ['Jarra de vidro frágil', 'Capacidade pequena para família', 'Há relatos de vazamento'],
-    opiniao: {
-      elogios: ['Compacta e elegante', 'Café quente e saboroso', 'Bom custo-benefício'],
-      criticas: ['Há relatos de jarra que quebrou em poucos meses', 'Há relato de vazamento de água', 'Se encher pouco o reservatório, o pó pode passar para o café'],
-      observacao: 'Tem milhares de avaliações na Amazon, somando as versões, com nota 4,6.',
-    },
+    contras: ['Jarra de vidro frágil', 'Capacidade pequena para família'],
     amazonUrl: 'https://link.amazon/B0e3KPyU7',
     mercadoLivreUrl: 'https://meli.la/2Gj14t9',
   },
@@ -249,7 +224,7 @@ const dados: CafeteiraEletricaDados[] = [
     extras: 'Seletor de intensidade, aviso sonoro quando o café fica pronto, painel em aço inox',
     idealPara: 'Quem quer timer e escolher entre café forte e suave, com visual vermelho ou inox.',
     resumo:
-      'A Oster Flavor é programável, tem seletor de intensidade e avisa com um bipe quando o café fica pronto. O contador mostra há quanto tempo o café foi feito. Faz até 36 cafezinhos. Os compradores elogiam o café sem resíduo de pó, mas há relatos de defeito depois de um ano de uso.',
+      'A Oster Flavor é programável, tem seletor de intensidade e avisa com um bipe quando o café fica pronto. O contador mostra há quanto tempo o café foi feito. Faz até 36 cafezinhos.',
     caracteristicas: [
       'Jarra de 1,5 litro',
       'Timer programável',
@@ -264,12 +239,7 @@ const dados: CafeteiraEletricaDados[] = [
     ],
     vantagens: ['Contador do tempo desde o preparo, raro na categoria', 'Disponível em vermelho'],
     pros: ['Timer', 'Seletor de intensidade', 'Grande capacidade', 'Bonita'],
-    contras: ['Há relatos de defeito com pouco mais de um ano de uso', 'O filtro de papel compatível é redondo, mais difícil de achar', 'Mais cara que as básicas'],
-    opiniao: {
-      elogios: ['Fácil de programar', 'Café sem resíduo de pó', 'Acordar com cheiro de café pronto', 'Rápida'],
-      criticas: ['Vários relatos de defeito entre 1 e 2 anos de uso', 'O filtro de papel compatível não é o comum'],
-      observacao: 'Tem mais de mil avaliações na Amazon, com nota 4,6.',
-    },
+    contras: ['O filtro de papel compatível é redondo, mais difícil de achar', 'Mais cara que as básicas'],
     amazonUrl: 'https://link.amazon/B055jv0aJ',
     mercadoLivreUrl: 'https://meli.la/2yJBtrj',
   },
@@ -307,11 +277,6 @@ const dados: CafeteiraEletricaDados[] = [
     vantagens: ['Jarra térmica por preço de cafeteira simples'],
     pros: ['Jarra térmica', 'Boa capacidade', 'Bonita'],
     contras: ['Conserva menos com pouco café na jarra', 'Jarra difícil de lavar e escorrer', 'Não desliga sozinha'],
-    opiniao: {
-      elogios: ['Mantém a temperatura do café', 'Bom tamanho para a família', 'Bonita'],
-      criticas: ['Com pouco café, ele esfria rápido', 'A jarra retém líquido ao lavar e o bico derrama fácil', 'Não desliga sozinha'],
-      observacao: 'Tem mais de mil avaliações na Amazon, com nota 4,6.',
-    },
     amazonUrl: 'https://link.amazon/B00fOX7HR',
     mercadoLivreUrl: 'https://meli.la/2YXJ5vU',
   },
@@ -332,7 +297,7 @@ const dados: CafeteiraEletricaDados[] = [
     extras: 'Manter aquecido na base, antigotejamento, acabamento em inox',
     idealPara: 'Casais e famílias de até 3 pessoas que querem uma compacta com acabamento em inox.',
     resumo:
-      'A Oster Inox Compacta faz até 19 cafezinhos e tem acabamento em inox, mais bonito que o das básicas. Mantém o café quente na base e tem filtro permanente. A jarra de vidro é fina, e alguns compradores relatam que o antigotejamento perde a eficiência com o tempo.',
+      'A Oster Inox Compacta faz até 19 cafezinhos e tem acabamento em inox, mais bonito que o das básicas. Mantém o café quente na base e tem filtro permanente. A jarra de vidro é fina e pede cuidado.',
     caracteristicas: [
       'Jarra de vidro de 700 ml',
       'Acabamento em inox',
@@ -344,14 +309,9 @@ const dados: CafeteiraEletricaDados[] = [
       'Visual mais caprichado que o das básicas.',
       'Dispensa filtro de papel.',
     ],
-    vantagens: ['Acabamento em inox numa compacta', 'Milhares de avaliações na Amazon'],
+    vantagens: ['Acabamento em inox numa compacta'],
     pros: ['Compacta', 'Acabamento em inox', 'Café quente', 'Rápida'],
-    contras: ['Jarra de vidro fina', 'Antigotejamento perde eficiência com o tempo, segundo alguns', 'Há relatos de defeito logo após a garantia'],
-    opiniao: {
-      elogios: ['Café sai quente', 'Ideal para casal ou até 4 pessoas', 'Rápida', 'Durável, segundo quem usa há anos'],
-      criticas: ['Jarra de vidro fina e frágil', 'O corta-pingos continua gotejando em algumas unidades', 'Há relatos de defeito depois da garantia'],
-      observacao: 'Tem milhares de avaliações na Amazon, somando as versões, com nota 4,5.',
-    },
+    contras: ['Jarra de vidro fina'],
     amazonUrl: 'https://link.amazon/B0gsk7xoG',
     mercadoLivreUrl: 'https://meli.la/2Wa164Z',
   },
@@ -375,7 +335,7 @@ const dados: CafeteiraEletricaDados[] = [
     extras: 'Modos normal, forte e gelado, suporte para café gelado, desligamento após 2 horas, corta-pingos, placa antiaderente',
     idealPara: 'Quem quer timer e gosta de café gelado no verão.',
     resumo:
-      'A WAP Digital Aroma é a única da lista com modo para café gelado, com suporte próprio. Também tem timer de 24 horas, opção de café forte e jarra de 1,5 litro. A nota é a mais baixa da lista, com relatos de painel que falha depois de alguns meses.',
+      'A WAP Digital Aroma é a única da lista com modo para café gelado, com suporte próprio. Também tem timer de 24 horas, opção de café forte e jarra de 1,5 litro. A jarra é de vidro.',
     caracteristicas: [
       'Modos normal, forte e gelado',
       'Timer de 24 horas',
@@ -389,12 +349,7 @@ const dados: CafeteiraEletricaDados[] = [
     ],
     vantagens: ['A única da lista com modo café gelado'],
     pros: ['Modo gelado', 'Timer de 24 horas', 'Grande capacidade', 'Fácil de limpar'],
-    contras: ['Relatos de painel que apaga ou falha após alguns meses', 'Café não sai tão quente, segundo alguns', 'Nota mais baixa da lista'],
-    opiniao: {
-      elogios: ['Funções de café forte e gelado', 'Fácil de programar', 'Fácil de limpar', 'Aguenta vários cafés por dia'],
-      criticas: ['Números do painel que começam a apagar depois de alguns meses', 'Café sai menos quente do que o esperado', 'O reservatório derrama se encher demais'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota 4,4.',
-    },
+    contras: ['Desliga após 2 horas', 'Jarra de vidro, que pede cuidado', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B0eKDnlFr',
     mercadoLivreUrl: 'https://meli.la/31V3rzJ',
   },
@@ -415,7 +370,7 @@ const dados: CafeteiraEletricaDados[] = [
     extras: 'Base com aquecimento, indicadores de nível de água e de café, livre de BPA',
     idealPara: 'Quem quer uma cafeteira barata e de visual colorido para duas pessoas.',
     resumo:
-      'A Cadence Desperta Contrast é barata, compacta e tem visual preto com laranja. Faz até 18 cafés, tem filtro permanente e base que mantém o café aquecido. É a mais simples da lista, e alguns compradores reclamam de café morno.',
+      'A Cadence Desperta Contrast é barata, compacta e tem visual preto com laranja. Faz até 18 cafés, tem filtro permanente e base que mantém o café aquecido. É a mais simples da lista.',
     caracteristicas: [
       'Jarra de vidro de 750 ml',
       'Filtro reutilizável',
@@ -429,12 +384,7 @@ const dados: CafeteiraEletricaDados[] = [
     ],
     vantagens: ['Visual diferente das cafeteiras pretas e inox'],
     pros: ['Barata', 'Compacta', 'Visual colorido'],
-    contras: ['Café morno para alguns compradores', 'Há relatos de vazamento', 'Sem corta-pingos informado'],
-    opiniao: {
-      elogios: ['Charmosa', 'Tamanho bom para duas pessoas', 'Prática'],
-      criticas: ['Café sai morno, segundo alguns', 'Há relatos de vazamento após um mês', 'Um pouco barulhenta'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota 4,7.',
-    },
+    contras: ['Sem corta-pingos informado'],
     amazonUrl: 'https://link.amazon/B0b74IwvI',
     mercadoLivreUrl: 'https://meli.la/2qwbRcE',
   },

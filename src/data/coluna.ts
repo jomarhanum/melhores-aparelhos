@@ -1,6 +1,6 @@
 // Ventilador de coluna.
 // Fontes: comparativos do TechTudo, do Zoom e da Casa dos Eletrodomésticos (seleção), anúncios da Amazon
-// e das lojas (especificações e opiniões dos compradores) e os dados do registro do Inmetro citados pela
+// e das lojas (especificações) e os dados do registro do Inmetro citados pela
 // Casa dos Eletrodomésticos (vazão, classe de eficiência e consumo mensal), out/2026.
 // Links de afiliado: '' = sem link ainda (botão leva à busca); null = não vendido na loja (botão some).
 import type { Produto } from './tipos';
@@ -44,7 +44,7 @@ const dados: ColunaDados[] = [
     peso: '5,3 kg',
     idealPara: 'Quem quer um ventilador de coluna forte, firme e fácil de achar, para quarto ou sala.',
     resumo:
-      'O Mondial Super Power VSP-40C aparece nos três comparativos que analisamos e é um dos ventiladores de coluna com mais avaliações na Amazon. Tem 6 pás, 140 W, 3 velocidades, base pesada e coluna que regula de 1,19 a 1,50 m.',
+      'O Mondial Super Power VSP-40C aparece nos três comparativos que analisamos. Tem 6 pás, 140 W, 3 velocidades, base pesada e coluna que regula de 1,19 a 1,50 m.',
     caracteristicas: [
       'Hélice de 40 cm com 6 pás',
       'Motor de 140 W',
@@ -57,14 +57,9 @@ const dados: ColunaDados[] = [
       'Base pesada que deixa o ventilador firme no chão.',
       'Altura regulável para mirar o vento em quem está deitado ou sentado.',
     ],
-    vantagens: ['Presente nos três principais comparativos', 'Um dos mais avaliados da Amazon'],
+    vantagens: ['Presente nos três principais comparativos'],
     pros: ['Potente', 'Base firme', 'Altura até 1,50 m', 'Grade removível para limpar'],
     contras: ['Faz barulho nas velocidades mais altas', 'Classe de eficiência C na velocidade máxima', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Muito potente', 'Base pesada e estável', 'Fácil de montar'],
-      criticas: ['Na velocidade máxima faz barulho', 'Silencioso mesmo só na velocidade mais baixa'],
-      observacao: 'Tem milhares de avaliações na Amazon, somando as versões de 127 V e 220 V, com nota alta.',
-    },
     amazonUrl: 'https://www.amazon.com.br/dp/B09B15B85N?tag=jhos08-20',
     mercadoLivreUrl: 'https://meli.la/1H3kgbe',
   },
@@ -89,9 +84,9 @@ const dados: ColunaDados[] = [
     consumo: '3,66 kWh/mês',
     extras: 'Grade TS (turbina silenciosa), classe A nas 3 velocidades, desmontável',
     peso: '6,05 kg',
-    idealPara: 'Quem quer vento forte gastando pouco, com um modelo testado por milhares de compradores.',
+    idealPara: 'Quem quer vento forte gastando pouco.',
     resumo:
-      'O Mallory Delfos TS+ é o ventilador de coluna com mais avaliações entre os da lista. Tem classe A de eficiência nas três velocidades, boa vazão de ar e a grade TS, feita para ventilar mais com menos ruído.',
+      'O Mallory Delfos TS+ é um ventilador de coluna econômico. Tem classe A de eficiência nas três velocidades, boa vazão de ar e a grade TS, feita para ventilar mais com menos ruído.',
     caracteristicas: [
       'Hélice de 40 cm com 6 pás',
       'Motor de 126 W',
@@ -104,14 +99,9 @@ const dados: ColunaDados[] = [
       'Desmonta inteiro para limpar.',
       'Base pesada e estável.',
     ],
-    vantagens: ['Classe A em todas as velocidades', 'Mais avaliações entre os modelos da lista'],
+    vantagens: ['Classe A em todas as velocidades'],
     pros: ['Econômico', 'Boa vazão de ar', 'Fácil de montar', 'Estável'],
-    contras: ['Altura máxima menor (1,30 m)', 'Há relatos de barulho na velocidade máxima', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Fácil de montar, com instruções na caixa', 'Base pesada e firme', 'Ventila bem'],
-      criticas: ['Alguns acham barulhento no máximo', 'Cabo de extensão frágil'],
-      observacao: 'É o modelo com mais avaliações na Amazon entre os 10 da lista, somando as versões de 127 V e 220 V.',
-    },
+    contras: ['Altura máxima menor (1,30 m)', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B09WHNRCE',
     mercadoLivreUrl: 'https://meli.la/2GD4Afa',
   },
@@ -153,11 +143,6 @@ const dados: ColunaDados[] = [
     vantagens: ['Maior vazão de ar da lista', 'Eficiente e silencioso para o tamanho'],
     pros: ['Muito vento', 'Silencioso para o porte', 'Classe A', 'Robusto e estável'],
     contras: ['Grande e pesado para quartos pequenos', 'Costuma custar mais que os de 40 cm', 'Há queixas sobre a qualidade do plástico'],
-    opiniao: {
-      elogios: ['Venta bastante', 'Silencioso', 'Fácil de montar'],
-      criticas: ['Plástico poderia ser de melhor qualidade', 'Grande demais para alguns ambientes'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B06rqv40D',
     mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
@@ -200,11 +185,6 @@ const dados: ColunaDados[] = [
     vantagens: ['8 pás', 'Classe A em todas as velocidades'],
     pros: ['Potente', '8 pás', 'Econômico', 'Oscilação ampla'],
     contras: ['A hélice tem 40 cm, não 50 cm', 'Barulho perceptível no turbo', 'Montagem pode dar trabalho'],
-    opiniao: {
-      elogios: ['Muito forte e ventila o ambiente todo', 'Bom custo-benefício', 'Silencioso nas velocidades baixas'],
-      criticas: ['Alguns acham barulhento', 'Montagem difícil para alguns', 'Hélice menor que a grade sugere'],
-      observacao: 'Tem milhares de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://www.amazon.com.br/dp/B0BT4YZZKK?tag=jhos08-20',
     mercadoLivreUrl: 'https://meli.la/2Va2daM',
   },
@@ -245,13 +225,8 @@ const dados: ColunaDados[] = [
       'Ventila forte já na velocidade 1.',
     ],
     vantagens: ['Presente nos três principais comparativos', 'O mais alto da lista'],
-    pros: ['Econômico', 'Muito alto', 'Forte', 'Boa nota dos compradores'],
+    pros: ['Econômico', 'Muito alto', 'Forte'],
     contras: ['Manual e organização das peças confusos', 'Peças de encaixe plástico', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Ventila forte até na velocidade 1', 'Econômico', 'Silencioso para a potência'],
-      criticas: ['Manual confuso', 'A fixação da hélice é de plástico'],
-      observacao: 'Tem milhares de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B04L1mHi8',
     mercadoLivreUrl: 'https://meli.la/12nvMjm',
   },
@@ -292,12 +267,7 @@ const dados: ColunaDados[] = [
     ],
     vantagens: ['Único da lista com controle remoto e timer', 'Hélice de 15 pás'],
     pros: ['Controle remoto', 'Timer de 7 h', 'Silencioso', 'Bonito'],
-    contras: ['Há relatos de velocidade que muda sozinha', 'Altura máxima menor (1,30 m)', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Silencioso e potente', 'Controle remoto prático', 'Montagem simples'],
-      criticas: ['Há relato de aparelho que aumenta a velocidade sozinho', 'Barulho razoável no máximo'],
-      observacao: 'Tem milhares de avaliações na Amazon, com nota alta.',
-    },
+    contras: ['Altura máxima menor (1,30 m)', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B01qsCSaB',
     mercadoLivreUrl: 'https://meli.la/1m4AVbb',
   },
@@ -337,13 +307,8 @@ const dados: ColunaDados[] = [
       'Pé firme, fácil de mudar de cômodo.',
     ],
     vantagens: ['Presente nos três principais comparativos', '8 pás'],
-    pros: ['Bom fluxo de ar', 'Altura ajustável', 'Estável', 'Boa nota dos compradores'],
-    contras: ['Consumo acima da média da lista', 'Há relatos de ruído que aumenta com o tempo', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Ventila bastante', 'Fácil de ajustar a altura', 'Pé firme'],
-      criticas: ['Pode ficar mais barulhento com o uso'],
-      observacao: 'Tem milhares de avaliações na Amazon, com nota alta.',
-    },
+    pros: ['Bom fluxo de ar', 'Altura ajustável', 'Estável'],
+    contras: ['Consumo acima da média da lista', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B04myvu3D',
     mercadoLivreUrl: 'https://meli.la/2zHd9Af',
   },
@@ -386,11 +351,6 @@ const dados: ColunaDados[] = [
     vantagens: ['Presente nos três principais comparativos', 'Menor consumo da lista'],
     pros: ['Econômico', 'Leve', 'Fácil de montar', 'Venta bastante'],
     contras: ['Menor vazão de ar da lista', 'Altura máxima mais baixa', 'Não é dos mais silenciosos'],
-    opiniao: {
-      elogios: ['Venta bastante', 'Fácil de montar', 'Bom custo-benefício'],
-      criticas: ['Não é silencioso', 'Altura máxima baixa e pouca inclinação para cima'],
-      observacao: 'Tem milhares de avaliações na Amazon, a maioria positiva.',
-    },
     amazonUrl: 'https://link.amazon/B08QbTPvl',
     mercadoLivreUrl: 'https://meli.la/22sNZhS',
   },
@@ -432,11 +392,6 @@ const dados: ColunaDados[] = [
     vantagens: ['7 pás com alcance de 11 m', 'Modo sono tranquilo'],
     pros: ['Alcance longo', 'Modo noturno', 'Altura até 1,50 m', 'Marca conhecida'],
     contras: ['Pode fazer barulho na velocidade máxima', 'Vazão e classe não publicadas no Inmetro', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Vento muito forte e com bom alcance', 'Silencioso para dormir', 'Robusto e bonito'],
-      criticas: ['Há relato de aparelho que parou de funcionar no primeiro dia'],
-      observacao: 'Ainda tem poucas avaliações na Amazon, a maioria positiva.',
-    },
     amazonUrl: 'https://link.amazon/B04RGeUHm',
     mercadoLivreUrl: 'https://meli.la/13E67hf',
   },
@@ -475,12 +430,7 @@ const dados: ColunaDados[] = [
     ],
     vantagens: ['Grade que amplia a área de vento', 'Desmontagem fácil'],
     pros: ['Potente', 'Fácil de limpar', 'Altura até 1,51 m'],
-    contras: ['Nota dos compradores menor que a dos outros da lista', 'Há relatos de hélice desbalanceada e de problemas de encaixe', 'Barulhento nas velocidades 2 e 3'],
-    opiniao: {
-      elogios: ['Motor potente', 'Silencioso na velocidade baixa', 'Montagem fácil'],
-      criticas: ['Há relatos de hélice desbalanceada e trepidação', 'Barulhento nas velocidades mais altas', 'Durabilidade questionada por alguns'],
-      observacao: 'Tem centenas de avaliações na Amazon, com opiniões mais divididas que as dos outros modelos.',
-    },
+    contras: ['Barulhento nas velocidades 2 e 3'],
     amazonUrl: 'https://link.amazon/B0cD48KX6',
     mercadoLivreUrl: 'https://meli.la/1NVri6W',
   },

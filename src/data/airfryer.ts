@@ -1,6 +1,6 @@
 // Air fryer.
 // Fontes: comparativos do TechTudo (testes), do Zoom e do blog do Sam's Club (seleção), anúncios da Amazon
-// (especificações e opiniões dos compradores) e fichas das lojas para conferir dados divergentes (out/2026).
+// (especificações) e fichas das lojas para conferir dados divergentes (out/2026).
 // Links de afiliado: '' = sem link ainda (botão leva à busca); null = não vendido na loja (botão some).
 import type { Produto } from './tipos';
 
@@ -36,7 +36,7 @@ const dados: AirFryerDados[] = [
     extras: 'Tecnologia Rapid Air, peças que vão à lava-louças, 2 anos de garantia',
     idealPara: 'Famílias de 3 a 5 pessoas que querem uma air fryer grande, silenciosa e fácil de limpar.',
     resumo:
-      'A Philips Walita Série 2000 XL junta o que mais pesa no dia a dia: cesto de 6,2 litros, janela com luz para acompanhar o preparo sem abrir, painel touch e peças que vão à lava-louças. É silenciosa, segundo os compradores, e tem 2 anos de garantia.',
+      'A Philips Walita Série 2000 XL junta o que mais pesa no dia a dia: cesto de 6,2 litros, janela com luz para acompanhar o preparo sem abrir, painel touch e peças que vão à lava-louças. Tem 2 anos de garantia.',
     caracteristicas: [
       'Cesto de 6,2 litros',
       'Janela com luz interna',
@@ -49,14 +49,9 @@ const dados: AirFryerDados[] = [
       'Você vê o ponto sem abrir o cesto.',
       'Limpeza fácil.',
     ],
-    vantagens: ['2 anos de garantia', 'Nota alta com milhares de avaliações'],
+    vantagens: ['2 anos de garantia'],
     pros: ['Grande', 'Silenciosa', 'Janela com luz', 'Fácil de limpar'],
     contras: ['Precisa de espaço livre em volta para ventilar', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Silenciosa', 'Espaçosa', 'Boa construção e acabamento', 'Fácil de limpar'],
-      criticas: ['Há relato de unidade com defeito na luz, trocada pela loja', 'Precisa ficar em superfície plana com espaço em volta'],
-      observacao: 'Tem milhares de avaliações na Amazon, somando as versões de 127 V e 220 V, com nota muito alta.',
-    },
     amazonUrl: 'https://link.amazon/B0aGh4vYC',
     mercadoLivreUrl: 'https://meli.la/1SYbHd1',
   },
@@ -79,7 +74,7 @@ const dados: AirFryerDados[] = [
     extras: 'Cesto quadrado antiaderente, timer de 60 minutos, desligamento automático',
     idealPara: 'Famílias que querem uma air fryer grande e potente pagando pouco.',
     resumo:
-      'A Mondial Grand Family AFN-50 é uma das air fryers mais avaliadas do Brasil, com dezenas de milhares de avaliações na Amazon. Tem cesto quadrado de 5 litros, que aproveita melhor o espaço, e 1.900 W de potência, a mais alta entre os modelos de cesto da lista.',
+      'A Mondial Grand Family AFN-50 é a opção para quem quer potência gastando menos. Tem cesto quadrado de 5 litros, que aproveita melhor o espaço, e 1.900 W de potência, a mais alta entre os modelos de cesto da lista.',
     caracteristicas: [
       'Cesto quadrado de 5 litros',
       '1.900 W de potência',
@@ -92,14 +87,9 @@ const dados: AirFryerDados[] = [
       'Esquenta rápido.',
       'Simples de usar, sem menus.',
     ],
-    vantagens: ['Uma das air fryers mais avaliadas do Brasil', 'Potente para o preço'],
+    vantagens: ['Potente para o preço'],
     pros: ['Ótimo preço', 'Cesto quadrado', 'Potente', 'Simples'],
-    contras: ['Sem painel digital', 'Sem janela', 'Há relato de fusível térmico queimado nos primeiros dias'],
-    opiniao: {
-      elogios: ['Tamanho bom para famílias de até 5 pessoas', 'Funciona muito bem', 'Muitos compram de novo para presentear'],
-      criticas: ['Há relato de fusível térmico que queimou com poucos dias de uso'],
-      observacao: 'Tem dezenas de milhares de avaliações na Amazon, somando as versões, com nota alta.',
-    },
+    contras: ['Sem painel digital', 'Sem janela'],
     amazonUrl: 'https://link.amazon/B0d3mvRli',
     mercadoLivreUrl: 'https://meli.la/1AFE643',
   },
@@ -123,7 +113,7 @@ const dados: AirFryerDados[] = [
     extras: 'RapidAir Plus, peças que vão à lava-louças',
     idealPara: 'Quem usa a air fryer todo dia e quer a mais completa, sem economizar.',
     resumo:
-      'A Philips Walita Série 3000 XL é a mais completa da lista: cesto de 7,2 litros, painel touch com programas automáticos, janela com luz e funcionamento silencioso, segundo os compradores. Pesa quase 8 kg e ocupa bastante espaço.',
+      'A Philips Walita Série 3000 XL é a mais completa da lista: cesto de 7,2 litros, painel touch com programas automáticos e janela com luz. Pesa quase 8 kg e ocupa bastante espaço.',
     caracteristicas: [
       'Cesto de 7,2 litros',
       'Painel touch com programas automáticos',
@@ -136,14 +126,9 @@ const dados: AirFryerDados[] = [
       'Programas prontos para os pratos mais comuns.',
       'Limpeza fácil, com peças na lava-louças.',
     ],
-    vantagens: ['A mais completa da lista', 'Nota muito alta entre os compradores'],
+    vantagens: ['A mais completa da lista'],
     pros: ['Muito espaço', 'Silenciosa', 'Programas automáticos', 'Fácil de limpar'],
     contras: ['Cara', 'Grande e pesada (7,9 kg)', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Silenciosa', 'Cesto grande', 'Fácil de limpar', 'Vale o investimento, segundo muitos'],
-      criticas: ['O preço não é acessível'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota muito alta.',
-    },
     amazonUrl: 'https://link.amazon/B0gSInjof',
     mercadoLivreUrl: 'https://meli.la/1R7CXxN',
   },
@@ -165,7 +150,7 @@ const dados: AirFryerDados[] = [
     extras: 'Cesto antiaderente removível, timer com desligamento automático',
     idealPara: 'Casais e famílias pequenas que querem uma air fryer simples, bonita e econômica.',
     resumo:
-      'A Electrolux EAF30, da linha assinada pela Rita Lobo, é compacta, tem 4 litros e potência de 1.400 W, a menor da lista, o que ajuda na conta de luz. Tem milhares de avaliações na Amazon, com nota muito alta, e é elogiada pelo design e pela limpeza fácil.',
+      'A Electrolux EAF30, da linha assinada pela Rita Lobo, é compacta, tem 4 litros e potência de 1.400 W, a menor da lista, o que ajuda na conta de luz. O design é o diferencial.',
     caracteristicas: [
       'Cesto de 4 litros',
       '1.400 W de potência',
@@ -178,14 +163,9 @@ const dados: AirFryerDados[] = [
       'Fácil de limpar.',
       'Ocupa pouco espaço.',
     ],
-    vantagens: ['Nota muito alta com milhares de avaliações', 'Menor potência da lista'],
+    vantagens: ['Menor potência da lista'],
     pros: ['Bonita', 'Fácil de limpar', 'Econômica', 'Compacta'],
     contras: ['Pequena para famílias grandes', 'Sem painel digital', 'Sem janela'],
-    opiniao: {
-      elogios: ['Design bonito', 'Muito fácil de limpar', 'Boa qualidade'],
-      criticas: ['Capacidade limitada para muitas pessoas'],
-      observacao: 'Tem milhares de avaliações na Amazon, com nota muito alta.',
-    },
     amazonUrl: 'https://link.amazon/B0iYvBWs4',
     mercadoLivreUrl: 'https://meli.la/1gkj71b',
   },
@@ -208,7 +188,7 @@ const dados: AirFryerDados[] = [
     extras: 'Cesto antiaderente Duraflon, timer de 60 minutos com alerta sonoro, desligamento automático',
     idealPara: 'Quem mora sozinho ou a dois e quer a air fryer mais testada do Brasil.',
     resumo:
-      'A Mondial New Pratic AF-31 tem um dos anúncios de air fryer com mais avaliações da Amazon, mais de 15 mil. Compacta, com 3,5 litros e 1.500 W, é simples de usar e tem cesto com antiaderente Duraflon. Os compradores elogiam o silêncio e a praticidade.',
+      'A Mondial New Pratic AF-31 é compacta, com 3,5 litros e 1.500 W, simples de usar e tem cesto com antiaderente Duraflon.',
     caracteristicas: [
       'Cesto de 3,5 litros',
       '1.500 W de potência',
@@ -219,16 +199,10 @@ const dados: AirFryerDados[] = [
     beneficios: [
       'Cabe em qualquer cozinha.',
       'Simples de usar.',
-      'Silenciosa, segundo os compradores.',
     ],
-    vantagens: ['Mais de 15 mil avaliações num só anúncio da Amazon', 'Simples de usar'],
+    vantagens: ['Simples de usar'],
     pros: ['Barata', 'Compacta', 'Simples', 'Silenciosa'],
-    contras: ['Pequena para famílias', 'Sem painel digital', 'Há relato de pintura do cesto descascada na chegada'],
-    opiniao: {
-      elogios: ['Silenciosa', 'Prática e simples', 'Boa qualidade'],
-      criticas: ['Há relato de cesto com pintura descascada na chegada'],
-      observacao: 'Tem dezenas de milhares de avaliações na Amazon, com nota muito alta.',
-    },
+    contras: ['Pequena para famílias', 'Sem painel digital'],
     amazonUrl: 'https://link.amazon/B0injlLQ7',
     mercadoLivreUrl: 'https://meli.la/23g18cu',
   },
@@ -251,7 +225,7 @@ const dados: AirFryerDados[] = [
     extras: 'Funções de forno, air fryer e desidratador; bandejas, grelha e cesto giratório',
     idealPara: 'Quem quer trocar o forninho e a air fryer por um aparelho só.',
     resumo:
-      'A Philco Oven PFR2200P é uma air fryer em formato de forno, com 12 litros, painel digital com 9 funções pré-definidas e funções de forno, air fryer e desidratador. Tem milhares de avaliações na Amazon, com nota alta, e ocupa bastante espaço na bancada.',
+      'A Philco Oven PFR2200P é uma air fryer em formato de forno, com 12 litros, painel digital com 9 funções pré-definidas e funções de forno, air fryer e desidratador. Ocupa bastante espaço na bancada.',
     caracteristicas: [
       'Formato forno com 12 litros',
       'Painel digital com 9 funções pré-definidas',
@@ -263,14 +237,9 @@ const dados: AirFryerDados[] = [
       'Receitas prontas no painel, sem precisar pesquisar o tempo.',
       'Espaço para receitas de forno para a família toda.',
     ],
-    vantagens: ['Mais avaliada entre as air fryers forno', 'Muito versátil'],
-    pros: ['Versátil', 'Grande', '9 funções pré-definidas', 'Bem avaliada'],
+    vantagens: ['Muito versátil'],
+    pros: ['Versátil', 'Grande', '9 funções pré-definidas'],
     contras: ['Ocupa bastante espaço na bancada', 'Limpeza mais trabalhosa que a de um cesto', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Versátil: forno, air fryer e desidratador', 'Espaçosa', 'Funções programadas facilitam'],
-      criticas: ['Grande e volumosa na bancada', 'Alguns sentiram falta de instruções mais detalhadas'],
-      observacao: 'Tem dezenas de milhares de avaliações na Amazon, somando as versões, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B0b55nqXL',
     mercadoLivreUrl: 'https://meli.la/22vYiRq',
   },
@@ -293,7 +262,7 @@ const dados: AirFryerDados[] = [
     extras: 'Grelha antiaderente Easy Clean',
     idealPara: 'Quem quer acompanhar o preparo pelo visor numa air fryer compacta.',
     resumo:
-      'A Oster Digital Clear tem visor transparente com luz para ver o alimento sem abrir o cesto, painel digital touch e 4,6 litros. É compacta, silenciosa e fácil de limpar, segundo os compradores.',
+      'A Oster Digital Clear tem visor transparente com luz para ver o alimento sem abrir o cesto, painel digital touch e 4,6 litros. É compacta para a capacidade que oferece.',
     caracteristicas: [
       'Visor transparente com luz',
       'Cesto de 4,6 litros',
@@ -308,12 +277,7 @@ const dados: AirFryerDados[] = [
     ],
     vantagens: ['Visor transparente', 'Compacta com painel digital'],
     pros: ['Visor com luz', 'Silenciosa', 'Compacta', 'Painel digital'],
-    contras: ['Capacidade média', 'Menos avaliações que as mais vendidas da lista', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Poder ver o alimento sem abrir', 'Silenciosa e fácil de limpar', 'Cesto maior do que parece'],
-      criticas: ['Tamanho médio para famílias grandes'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
-    },
+    contras: ['Capacidade média', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B01yWN5lZ',
     mercadoLivreUrl: 'https://meli.la/1qUr8qA',
   },
@@ -333,9 +297,9 @@ const dados: AirFryerDados[] = [
     versoes: true,
     medidas: '30,5 x 26,5 x 32,7 cm, 4,1 kg',
     extras: 'Circulação de ar 360°',
-    idealPara: 'Casais que querem uma air fryer simples, barata e bem avaliada em teste.',
+    idealPara: 'Casais que querem uma air fryer simples e barata.',
     resumo:
-      'A Britânia BFR21P é uma air fryer simples e acessível: 4 litros, 1.500 W, circulação de ar 360° e controles manuais de tempo e temperatura. Os compradores elogiam o tamanho para casal e o preço.',
+      'A Britânia BFR21P é uma air fryer simples e acessível: 4 litros, 1.500 W, circulação de ar 360° e controles manuais de tempo e temperatura. O tamanho serve bem a um casal.',
     caracteristicas: [
       'Cesto de 4 litros',
       '1.500 W de potência',
@@ -351,11 +315,6 @@ const dados: AirFryerDados[] = [
     vantagens: ['Simples e acessível', 'Compacta para casais'],
     pros: ['Barata', 'Compacta', 'Fácil de usar', 'Simples'],
     contras: ['Sem painel digital', 'Sem janela', 'Pequena para famílias'],
-    opiniao: {
-      elogios: ['Compacta, ideal para casal', 'Preço acessível', 'Boa qualidade'],
-      criticas: ['Poucas reclamações nas avaliações mais recentes'],
-      observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B071QrUil',
     mercadoLivreUrl: 'https://meli.la/1pdN3kM',
   },
@@ -378,7 +337,7 @@ const dados: AirFryerDados[] = [
     extras: 'Air fryer, forno, chapa, grill sem fumaça e panela de cozimento lento; peças na lava-louças',
     idealPara: 'Quem quer grelhar carnes sem fumaça e substituir vários aparelhos.',
     resumo:
-      'A WAP Barbecue é uma air fryer multifuncional de 10 litros com 12 modos: air fryer, forno, chapa, grill sem fumaça e cozimento lento. Os compradores confirmam que quase não faz fumaça. É pesada (10,4 kg) e leva um tempo para aprender a usar.',
+      'A WAP Barbecue é uma air fryer multifuncional de 10 litros com 12 modos: air fryer, forno, chapa, grill sem fumaça e cozimento lento. É pesada (10,4 kg) e leva um tempo para aprender a usar.',
     caracteristicas: [
       '12 modos de preparo',
       '10 litros',
@@ -394,11 +353,6 @@ const dados: AirFryerDados[] = [
     vantagens: ['Mais funções da lista', 'Grill quase sem fumaça'],
     pros: ['Muito versátil', 'Pouca fumaça', 'Grande', 'Fácil de limpar'],
     contras: ['Cara', 'Pesada (10,4 kg)', 'Mais difícil de aprender a usar'],
-    opiniao: {
-      elogios: ['Quase não faz fumaça', 'Carnes ficam muito boas', 'Fácil de limpar'],
-      criticas: ['Um pouco mais difícil de usar que uma air fryer comum'],
-      observacao: 'Tem mais de mil avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B0fU9c9UH',
     mercadoLivreUrl: 'https://meli.la/2BN89Md',
   },
@@ -420,7 +374,7 @@ const dados: AirFryerDados[] = [
     extras: 'Cuba quadrada, Air Circuit 360°, grelha removível, antiaderente Black Resist',
     idealPara: 'Famílias grandes que querem o maior cesto pagando menos que as premium.',
     resumo:
-      'A Elgin Gran Fry tem o maior cesto da lista, com 8 litros em formato quadrado. Os compradores elogiam o tamanho e o resultado, mas ainda são poucas avaliações e há relato de defeito.',
+      'A Elgin Gran Fry tem o maior cesto da lista, com 8 litros em formato quadrado. Os controles são manuais e o preço é competitivo para o tamanho.',
     caracteristicas: [
       'Cuba quadrada de 8 litros',
       'Air Circuit 360°',
@@ -430,17 +384,11 @@ const dados: AirFryerDados[] = [
     ],
     beneficios: [
       'Cabe muita comida de uma vez.',
-      'Assa bem, segundo os compradores.',
       'Preço abaixo das grandes premium.',
     ],
     vantagens: ['Maior cesto da lista', 'Preço competitivo para o tamanho'],
-    pros: ['Muito espaço', 'Bom preço', 'Assa bem'],
-    contras: ['Ainda tem poucas avaliações', 'Há relato de defeito em menos de 6 meses', 'Demora mais em porções pequenas, segundo compradores'],
-    opiniao: {
-      elogios: ['Cesto muito grande', 'Assa bem'],
-      criticas: ['Demora mais para fritar porções pequenas', 'Há relato de aparelho que parou em menos de 6 meses'],
-      observacao: 'Ainda tem poucas avaliações na Amazon, com opiniões mais divididas.',
-    },
+    pros: ['Muito espaço', 'Bom preço'],
+    contras: ['Sem painel digital', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B03imLbq0',
     mercadoLivreUrl: 'https://meli.la/1DGo6s8',
   },

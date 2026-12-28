@@ -3,7 +3,7 @@
 //
 // Especificações: ranking do my-best + fichas dos anúncios oficiais nas lojas (out/2026).
 // Voltagem: nenhum destes modelos é bivolt; "versoes" indica venda em 127 V e 220 V separadas.
-// "opiniao" resume, com palavras nossas, os temas mais citados por compradores em lojas online.
+// Não publicar notas nem resumos de avaliações da Amazon: as Políticas do Programa de Associados proíbem sem a API.
 
 import { type Produto, amazonLink, mercadoLivreLink, fotoProduto } from './tipos';
 export { amazonLink, mercadoLivreLink, fotoProduto };
@@ -35,7 +35,6 @@ interface PortatilDados {
   vantagens: string[];
   pros: string[];
   contras: string[];
-  opiniao: { elogios: string[]; criticas: string[]; observacao?: string };
   amazonUrl: string;
   mercadoLivreUrl: string;
 }
@@ -90,19 +89,6 @@ const dados: PortatilDados[] = [
       'Não aquece: não serve para o inverno',
       'Não é bivolt: escolha a versão certa da sua tomada',
     ],
-    opiniao: {
-      elogios: [
-        'Gela bem quartos pequenos e médios',
-        'Modo dormir ajuda a tornar o barulho aceitável à noite',
-        'Fácil de instalar e de mudar de cômodo',
-        'Atendimento da Electrolux elogiado ao resolver problemas',
-      ],
-      criticas: [
-        'Faz barulho parecido com o de um ventilador forte',
-        'Há relatos de que não dá conta de cômodos de 12 m² ou mais em dias muito quentes',
-        'Consumo de energia maior que o de um split',
-      ],
-    },
     amazonUrl: 'https://link.amazon/B075uq2Gd',
     mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
@@ -152,18 +138,6 @@ const dados: PortatilDados[] = [
       'Compacto para 12.000 BTUs (69 cm de altura)',
     ],
     contras: ['Apenas 127 V', 'No volume máximo chega a 56 dB', 'Não aquece'],
-    opiniao: {
-      elogios: [
-        'Tamanho compacto e boa refrigeração em ambientes pequenos',
-        'Vento forte e bom custo-benefício',
-        'Muitos dizem que, com a expectativa certa, o resultado agrada',
-      ],
-      criticas: [
-        'Barulho no modo normal, comparado a um ar de janela antigo',
-        'Em dias quentes, a temperatura real fica acima da programada (relatos de 19 °C a 24 °C)',
-      ],
-      observacao: 'É o modelo com mais avaliações entre os 12.000 BTUs com Wi-Fi.',
-    },
     amazonUrl: 'https://link.amazon/B08NvaM7n',
     mercadoLivreUrl: 'https://meli.la/2GSQTSt',
   },
@@ -201,26 +175,13 @@ const dados: PortatilDados[] = [
       'Fácil de usar mesmo para quem não gosta de tecnologia.',
       'Quase não é preciso esvaziar o reservatório de água.',
     ],
-    vantagens: ['Oscilação automática da saída de ar', 'Um dos modelos mais vendidos e avaliados do Brasil'],
+    vantagens: ['Oscilação automática da saída de ar'],
     pros: ['Eficiência nível A', 'Oscilação de ar', 'Rodinhas e painel digital', 'Peso razoável (25 kg)'],
     contras: [
       'Costuma custar mais que concorrentes com recursos parecidos',
       'Sem Wi-Fi',
       'Não aquece',
     ],
-    opiniao: {
-      elogios: [
-        'Bom acabamento e controle simples de usar',
-        'Gela bem e é prático de mudar de lugar',
-        'Raramente é preciso esvaziar o tanque de água',
-      ],
-      criticas: [
-        'Ruído típico de portátil, que exige adaptação',
-        'Aumento perceptível na conta de luz com uso diário',
-        'Kit de janela pequeno para algumas janelas',
-      ],
-      observacao: 'É o modelo da lista com mais avaliações de compradores.',
-    },
     amazonUrl: 'https://link.amazon/B07jPirZw',
     mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
@@ -262,17 +223,6 @@ const dados: PortatilDados[] = [
     vantagens: ['Quente e frio com custo próximo ao de modelos só frio', 'Autoevaporação'],
     pros: ['Aquece e refrigera', 'Autoevaporação', 'Eficiência nível A', 'Bom custo-benefício'],
     contras: ['Sem Wi-Fi', 'Sem tecnologia inverter', 'Duto de saída curto, que limita a posição'],
-    opiniao: {
-      elogios: [
-        'Vento bem gelado e boa refrigeração em quartos pequenos e médios',
-        'Supera a expectativa de quem esperava "só um ventilador"',
-      ],
-      criticas: [
-        'Encaixe da saída de ar na janela pouco firme',
-        'Duto curto: precisa ficar perto da janela',
-        'Barulho e aquecimento do gabinete durante o uso',
-      ],
-    },
     amazonUrl: 'https://link.amazon/B0fhkN9r9',
     mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
@@ -313,15 +263,6 @@ const dados: PortatilDados[] = [
     vantagens: ['Um dos mais em conta da lista', 'Mais leve e mais estreito da lista'],
     pros: ['Mais em conta', 'Leve e compacto', 'Gás R32', 'Resfriamento rápido'],
     contras: ['Só serve para ambientes pequenos', 'Apenas 127 V', 'Chega a 55 dB'],
-    opiniao: {
-      elogios: [
-        'Refrigera mais do que o esperado em espaços pequenos',
-        'Compacto e fácil de instalar',
-        'Barulho descrito como "ruído branco", parecido com ventilador',
-      ],
-      criticas: ['Em cômodos do tamanho de um quarto, refresca mais do que gela'],
-      observacao: 'Tem a melhor média de satisfação entre os modelos com muitas avaliações.',
-    },
     amazonUrl: 'https://link.amazon/B0dB2BESc',
     mercadoLivreUrl: 'https://meli.la/11xFpRT',
   },
@@ -363,13 +304,6 @@ const dados: PortatilDados[] = [
     vantagens: ['Inverter + quente e frio + eficiência A', 'Ruído máximo baixo para 14.000 BTUs'],
     pros: ['Inverter econômico', 'Aquece e refrigera', 'Eficiência nível A', 'Kit de janela incluso'],
     contras: ['Marca com menos assistências que as grandes', 'Sem Wi-Fi', 'Kit de janela curto (cerca de 1 m)'],
-    opiniao: {
-      elogios: [
-        'Climatiza de verdade, acima da média dos portáteis',
-        'Vários compradores não acharam barulhento',
-      ],
-      criticas: ['Adaptador de janela curto e sem fixação na esquadria', 'Ruído incomoda no começo'],
-    },
     amazonUrl: 'https://link.amazon/B09gvsUCi',
     mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
@@ -410,11 +344,6 @@ const dados: PortatilDados[] = [
     vantagens: ['Compressor Dual Inverter da LG', 'Ecossistema de casa inteligente ThinQ'],
     pros: ['Muito econômico', 'App e comando de voz', 'Silencioso no modo dormir', 'Marca forte'],
     contras: ['Mais caro da lista', 'Mais pesado (32,2 kg)', 'Apenas 127 V', 'Não aquece'],
-    opiniao: {
-      elogios: ['Mantém uma sala de 20 m² entre 20 °C e 21 °C mesmo com sol na janela'],
-      criticas: [],
-      observacao: 'Ainda há poucas avaliações de compradores deste modelo nas lojas brasileiras.',
-    },
     amazonUrl: 'https://link.amazon/B05HZP1Lz',
     mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
@@ -454,14 +383,6 @@ const dados: PortatilDados[] = [
     vantagens: ['Autolimpeza antibacteriana', 'Ruído máximo de apenas 51 dB'],
     pros: ['Quente e frio', 'Autolimpeza', 'Silencioso para a categoria', 'Kit de instalação completo'],
     contras: ['Somente 220 V', 'Sem Wi-Fi', 'Fluxo de ar concentrado, circula pouco pelo cômodo'],
-    opiniao: {
-      elogios: ['Bonito e fácil de operar pelo controle remoto', 'Refrigera bem quartos'],
-      criticas: [
-        'Barulho citado com frequência',
-        'Consumo de energia alto (há relato de conta de luz dobrando)',
-        'Precisa de saída de ar e de água para refrigerar e aquecer',
-      ],
-    },
     amazonUrl: 'https://link.amazon/B0bKfmVEl',
     mercadoLivreUrl: 'https://meli.la/27mdTZn',
   },
@@ -502,15 +423,6 @@ const dados: PortatilDados[] = [
     vantagens: ['Marca italiana especialista em portáteis', 'Vazão de ar alta'],
     pros: ['Fluxo de ar forte', 'Bom acabamento', 'Timer de 24 h', 'Compacto em largura (40 cm)'],
     contras: ['Sem Wi-Fi', 'Não aquece', 'Duto de ar quente curto e com rosca invertida'],
-    opiniao: {
-      elogios: ['Esfria bem quartos de 10 a 15 m²', 'Relativamente compacto'],
-      criticas: [
-        'Mangueira de saída de ar curta',
-        'Gera bastante água em dias úmidos',
-        'Barulho citado por parte dos compradores',
-      ],
-      observacao: 'Ainda há poucas avaliações nas lojas brasileiras.',
-    },
     amazonUrl: 'https://link.amazon/B0hrAz5cA',
     mercadoLivreUrl: 'https://meli.la/2GEcMPY',
   },
@@ -550,11 +462,6 @@ const dados: PortatilDados[] = [
     vantagens: ['Autolimpeza em um modelo de entrada', 'Ergonomia para transporte'],
     pros: ['Autolimpeza', 'Alças e rodinhas', 'Bom custo-benefício', 'Filtro lavável'],
     contras: ['Não aquece', 'Sem Wi-Fi', 'Régua de janela pequena para janelas grandes'],
-    opiniao: {
-      elogios: ['Gela bem', 'Barulho aceitável para a categoria'],
-      criticas: ['Tubo de saída de ar difícil de encaixar', 'Régua da janela pequena'],
-      observacao: 'Ainda há poucas avaliações deste modelo nas lojas brasileiras.',
-    },
     amazonUrl: 'https://link.amazon/B0aEgZ1F0',
     mercadoLivreUrl: 'https://meli.la/1kbJLVS',
   },

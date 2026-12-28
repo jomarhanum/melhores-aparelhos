@@ -10,8 +10,8 @@ const philco = produtoPorSlug('philco-pac12000f5');
 const faq = [
   { q: 'O Electrolux SP12F é bivolt?', a: 'Não. Ele é vendido em duas versões separadas, uma de 127 V e outra de 220 V. Confira a voltagem da sua tomada e escolha a versão certa na loja antes de finalizar a compra.' },
   { q: 'O Electrolux SP12F tem Wi-Fi?', a: 'Sim. Ele pode ser controlado pelo aplicativo da Electrolux e é compatível com assistentes de voz, além do controle remoto que acompanha o aparelho.' },
-  { q: 'Para quantos m² serve o Electrolux SP12F?', a: 'Com 12.000 BTUs, ele atende bem cômodos de até cerca de 15 m² em condições normais. Em quartos que pegam muito sol à tarde, o rendimento cai, e há compradores relatando dificuldade em dias muito quentes.' },
-  { q: 'O Electrolux SP12F faz muito barulho?', a: 'O fabricante informa entre 49 e 52 dB. Compradores comparam o som ao de um ventilador forte e dizem que o modo Dormir Bem deixa o ruído aceitável à noite.' },
+  { q: 'Para quantos m² serve o Electrolux SP12F?', a: 'Com 12.000 BTUs, ele atende bem cômodos de até cerca de 15 m² em condições normais. Em quartos que pegam muito sol à tarde, o rendimento cai, principalmente em dias muito quentes.' },
+  { q: 'O Electrolux SP12F faz muito barulho?', a: 'O fabricante informa entre 49 e 52 dB. O som lembra o de um ventilador forte. À noite, o modo Dormir Bem reduz a ventilação.' },
   { q: 'Qual gás o Electrolux SP12F usa?', a: 'As fichas técnicas publicadas pelas lojas divergem entre R-32 e R-410A. Se isso for importante para você, confira a etiqueta do aparelho ou o manual no site da Electrolux.' },
 ];
 
@@ -69,7 +69,7 @@ const specs: [string, string][] = [
   <h3>Wi-Fi e comando de voz</h3>
   <p>É o grande diferencial nessa faixa. Pelo aplicativo você liga o ar antes de chegar em casa, ajusta a temperatura da cama ou programa horários. A compatibilidade com assistentes de voz permite ligar e desligar sem procurar o controle.</p>
   <h3>Modo Dormir Bem</h3>
-  <p>Ajusta a temperatura ao longo da noite e reduz a ventilação. Nas avaliações de compradores, é citado como o recurso que torna o barulho aceitável para dormir.</p>
+  <p>Ajusta a temperatura ao longo da noite e reduz a ventilação. É o recurso certo para usar à noite.</p>
   <h3>Eficiência nível A e filtro lavável</h3>
   <p>A classificação de eficiência nível A ajuda na conta de luz, e o filtro ionizador lavável dispensa reposição. Veja <a href="/guias/como-limpar-ar-condicionado-portatil/">como limpar o filtro</a>.</p>
 
@@ -85,14 +85,6 @@ const specs: [string, string][] = [
     <div class="pc-col pros"><p class="pc-tit">👍 Prós</p><ul>{p.pros.map((c) => <li>{c}</li>)}</ul></div>
     <div class="pc-col contras"><p class="pc-tit">👎 Contras</p><ul>{p.contras.map((c) => <li>{c}</li>)}</ul></div>
   </div>
-
-  <h2 id="compradores">O que dizem os compradores</h2>
-  <p>Resumimos os temas que mais aparecem nas avaliações publicadas em lojas online:</p>
-  <ul>
-    {p.opiniao.elogios.map((c) => <li>👍 {c}</li>)}
-    {p.opiniao.criticas.map((c) => <li>👎 {c}</li>)}
-  </ul>
-  <p>Na média, a percepção é positiva para quartos pequenos e médios, sobretudo entre quem já sabia que um portátil não rende como um split. As notas mais baixas vêm de quem tentou climatizar um cômodo maior ou muito quente.</p>
 
   <h2 id="comparacao">Electrolux SP12F x concorrentes</h2>
   <div class="tabela-wrap">
@@ -122,7 +114,7 @@ const specs: [string, string][] = [
     {amazonLink(p) && <a class="btn btn-amazon" href={amazonLink(p)!} target="_blank" rel="sponsored nofollow noopener" data-loja="amazon" data-produto={p.slug} data-posicao={p.rank}>Ver preço na Amazon</a>}
     {mercadoLivreLink(p) && <a class="btn btn-ml" href={mercadoLivreLink(p)!} target="_blank" rel="sponsored nofollow noopener" data-loja="mercadolivre" data-produto={p.slug} data-posicao={p.rank}>Ver no Mercado Livre</a>}
   </div>
-  <p class="nota">Review baseado em pesquisa (especificações oficiais e avaliações de compradores), sem teste em laboratório. Nota: opinião editorial de {author.name}.</p>
+  <p class="nota">Review baseado em pesquisa (especificações oficiais), sem teste em laboratório. Nota: opinião editorial de {author.name}.</p>
 </Artigo>
 
 <style>

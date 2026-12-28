@@ -1,6 +1,6 @@
 // Cafeteira com moedor de grãos (máquinas de espresso superautomáticas e semiautomáticas com moedor integrado).
 // Fontes: comparativos do Paixão por Café, do Xícara de Café, do Prosa Cozinha, do TechTudo e do Cozinha do Profissional
-// (seleção), anúncios da Amazon (especificações e opiniões dos compradores) e fichas das lojas para conferir dados
+// (seleção), anúncios da Amazon (especificações) e fichas das lojas para conferir dados
 // divergentes (out/2026). Medidas: largura x altura x profundidade. Dados divergentes ficam de fora.
 // Links de afiliado: '' = sem link ainda (botão leva à busca); null = não vendido na loja (botão some).
 import type { Produto } from './tipos';
@@ -57,12 +57,7 @@ const dados: CafeteiraMoedorDados[] = [
     ],
     vantagens: ['Leite automático pelo menor preço entre as superautomáticas da lista', '2 anos de garantia'],
     pros: ['Cappuccino automático', 'LatteGo fácil de limpar', 'Moedor de cerâmica', 'Fácil de usar'],
-    contras: ['Só 4 bebidas no painel', 'Os primeiros dias pedem ajuste de moagem e dose', 'O café longo pode sair fraco para alguns'],
-    opiniao: {
-      elogios: ['Substituiu as cápsulas com vantagem', 'Limpeza mais fácil do que o esperado', 'Café consistente', 'Bom custo-benefício na promoção'],
-      criticas: ['Há relatos de itens faltando na caixa, como colher medidora e fita de dureza da água', 'O café que não é espresso sai fraco para alguns', 'Alguns esperavam um espresso mais encorpado'],
-      observacao: 'Tem mais de mil avaliações na Amazon, com nota 4,5, num anúncio dividido com a Série 1200.',
-    },
+    contras: ['Só 4 bebidas no painel', 'Os primeiros dias pedem ajuste de moagem e dose'],
     amazonUrl: 'https://link.amazon/B0848Qdej',
     mercadoLivreUrl: 'https://meli.la/1P4dUDm',
   },
@@ -102,11 +97,6 @@ const dados: CafeteiraMoedorDados[] = [
     vantagens: ['A superautomática mais barata da lista', 'Mesmo moedor das séries 2300, 4400 e 5500'],
     pros: ['Preço de entrada', 'Moedor de cerâmica', 'Simples de usar', 'Reservatório grande'],
     contras: ['Só 2 bebidas automáticas', 'Leite no vaporizador manual', 'O filtro AquaClean não vem na caixa'],
-    opiniao: {
-      elogios: ['Espresso forte com a moagem mais fina', 'Ótimo custo-benefício depois de anos de uso', 'Fácil de usar'],
-      criticas: ['No começo, o café pode sair aguado até acertar a moagem', 'Há relatos de itens faltando na embalagem'],
-      observacao: 'Tem mais de mil avaliações na Amazon, com nota 4,5, num anúncio dividido com a Série 2300.',
-    },
     amazonUrl: 'https://link.amazon/B0cauXbwb',
     mercadoLivreUrl: 'https://meli.la/1hfhcJj',
   },
@@ -129,7 +119,7 @@ const dados: CafeteiraMoedorDados[] = [
     extras: 'Aceita grãos ou café moído, botão de intensidade, acompanha descalcificante e fita de dureza da água, 9 kg',
     idealPara: 'Quem quer uma superautomática tradicional, com muitos níveis de moagem e café em pó como opção.',
     resumo:
-      "A De'Longhi Magnifica S é uma das superautomáticas mais vendidas do mundo. Tem moedor de 13 níveis, botão para ajustar a intensidade e aceita café moído, útil para o descafeinado. O leite é feito no vaporizador manual. Há relatos de café fraco e de defeito no moedor.",
+      "A De'Longhi Magnifica S é uma das superautomáticas mais vendidas do mundo. Tem moedor de 13 níveis, botão para ajustar a intensidade e aceita café moído, útil para o descafeinado. O leite é feito no vaporizador manual.",
     caracteristicas: [
       'Moedor com 13 níveis',
       'Botão de intensidade do café',
@@ -142,14 +132,9 @@ const dados: CafeteiraMoedorDados[] = [
       'Usa café em pó quando você quer descafeinado.',
       'Vapor para cappuccino feito à mão.',
     ],
-    vantagens: ['Uma das máquinas com moedor mais avaliadas da Amazon', 'Aceita café em pó além dos grãos'],
+    vantagens: ['Aceita café em pó além dos grãos'],
     pros: ['Muitos níveis de moagem', 'Aceita café em pó', 'Café cremoso', 'Fácil de usar'],
-    contras: ['Café fraco para quem gosta de muito forte, segundo alguns', 'Há relatos de defeito no moedor', 'Pesada (9 kg)'],
-    opiniao: {
-      elogios: ['Café cremoso e encorpado', 'Muito fácil de usar', 'Boa para casa e escritório'],
-      criticas: ['Há relato de moedor que quebrou em 4 meses', 'Alguns acham o café fraco mesmo no ajuste mais forte', 'Há relatos de defeito repetido depois da garantia'],
-      observacao: 'É um dos modelos com mais avaliações na Amazon, com nota 4,4.',
-    },
+    contras: ['Pesada (9 kg)'],
     amazonUrl: 'https://link.amazon/B09u4jJBE',
     mercadoLivreUrl: 'https://meli.la/33PpCZZ',
   },
@@ -188,12 +173,7 @@ const dados: CafeteiraMoedorDados[] = [
     ],
     vantagens: ['Café gelado e perfis de usuário', 'Mais silenciosa que as Philips de entrada, segundo a fabricante'],
     pros: ['12 bebidas', 'Perfis de usuário', 'Cappuccino automático', 'SilentBrew'],
-    contras: ['Bem mais cara que a Série 2300, com o mesmo moedor', 'Há relatos de defeito logo na chegada'],
-    opiniao: {
-      elogios: ['Fácil de usar', 'Resultado de cafeteria', 'Melhorias que justificam a diferença para a Série 2300, segundo quem teve as duas'],
-      criticas: ['Alguns tiveram dificuldade para acertar o café mais forte no começo', 'Há relatos de unidades com defeito no moedor ou com erro ao ligar'],
-      observacao: 'Tem cerca de cem avaliações na Amazon, com nota 4,5.',
-    },
+    contras: ['Bem mais cara que a Série 2300, com o mesmo moedor'],
     amazonUrl: 'https://link.amazon/B0ah09Drn',
     mercadoLivreUrl: 'https://meli.la/173zAgJ',
   },
@@ -233,12 +213,7 @@ const dados: CafeteiraMoedorDados[] = [
     ],
     vantagens: ['O moedor com mais níveis da lista', 'O maior reservatório da lista'],
     pros: ['30 níveis de moagem', 'Reservatório grande', 'Vaporizador bom para latte art', 'Bonita'],
-    contras: ['Curva de aprendizado', 'Dá mais trabalho que uma superautomática', 'Há relatos de café fraco difícil de acertar'],
-    opiniao: {
-      elogios: ['Espressos excelentes depois de acertar', 'Latte art sai bem', 'Bom custo-benefício', 'Bonita'],
-      criticas: ['Alguns não conseguiram acertar a extração e o café saiu fraco', 'O vaporizador não espuma como o esperado, para alguns', 'Há relato de defeito em poucos meses'],
-      observacao: 'Tem centenas de avaliações na Amazon, somando as versões, com nota 4,6.',
-    },
+    contras: ['Curva de aprendizado', 'Dá mais trabalho que uma superautomática'],
     amazonUrl: 'https://link.amazon/B074POEDY',
     mercadoLivreUrl: 'https://meli.la/1gY8VSi',
   },
@@ -278,12 +253,7 @@ const dados: CafeteiraMoedorDados[] = [
     ],
     vantagens: ['A maior pressão da lista', 'Uma das mais estreitas da lista'],
     pros: ['Compacta', 'Espresso de boa qualidade', 'Fácil de usar', 'Preço de entrada'],
-    contras: ['Reservatório de 1 L e pouco espaço para grãos', 'Só 5 níveis de moagem', 'Manual fraco, segundo compradores'],
-    opiniao: {
-      elogios: ['Espresso de ótima qualidade', 'Fácil de usar', 'Cumpre o que promete'],
-      criticas: ['Há relatos de unidade com defeito na bomba e de peça faltando', 'O manual impresso é fraco'],
-      observacao: 'Tem dezenas de avaliações na Amazon, com nota 4,6.',
-    },
+    contras: ['Reservatório de 1 L e pouco espaço para grãos', 'Só 5 níveis de moagem'],
     amazonUrl: 'https://link.amazon/B0gaMTBJJ',
     mercadoLivreUrl: 'https://meli.la/1kYgPMq',
   },
@@ -323,12 +293,7 @@ const dados: CafeteiraMoedorDados[] = [
     ],
     vantagens: ['O maior cardápio da lista', 'Até 4 perfis de usuário'],
     pros: ['20 bebidas', '4 perfis', 'Cappuccino automático', 'SilentBrew'],
-    contras: ['A mais cara da lista', 'Mesmo moedor das Philips mais baratas', 'Há relatos de unidades com riscos ou defeito'],
-    opiniao: {
-      elogios: ['Muito fácil de usar', 'Café moído na hora em menos de um minuto', 'Livra das cápsulas'],
-      criticas: ['Há relatos de máquinas que chegaram riscadas ou com defeito', 'Quem gosta de café muito forte achou a moagem mais fina insuficiente', 'Alguns acharam o resultado abaixo do preço'],
-      observacao: 'Tem pouco mais de cem avaliações na Amazon, com nota 4,5.',
-    },
+    contras: ['A mais cara da lista', 'Mesmo moedor das Philips mais baratas'],
     amazonUrl: 'https://link.amazon/B0f9FTm1f',
     mercadoLivreUrl: 'https://meli.la/1u84ZHg',
   },
@@ -367,12 +332,7 @@ const dados: CafeteiraMoedorDados[] = [
     ],
     vantagens: ['Corpo todo em aço inox', 'Controle de temperatura, raro na lista'],
     pros: ['Acabamento em inox', 'Espresso excelente', 'Controle de temperatura', 'Vaporizador potente'],
-    contras: ['A mais cara entre as semiautomáticas', 'Relatos de moedor com defeito e de assistência difícil', 'Exige prática'],
-    opiniao: {
-      elogios: ['Faz um ótimo café', 'Acabamento elegante em inox', 'Melhor que outras máquinas que o comprador já teve'],
-      criticas: ['Há relatos de moedor que parou com meses de uso', 'Reclamações sobre a assistência técnica', 'Há relato de dosagem difícil de regular'],
-      observacao: 'Tem dezenas de avaliações na Amazon, com nota 4,5.',
-    },
+    contras: ['A mais cara entre as semiautomáticas', 'Exige prática'],
     amazonUrl: 'https://link.amazon/B0boslkW4',
     mercadoLivreUrl: 'https://meli.la/26wY6m8',
   },
@@ -398,7 +358,7 @@ const dados: CafeteiraMoedorDados[] = [
     extras: 'Aceita café moído, 3 intensidades, 3 tamanhos e 3 temperaturas, 2 anos de garantia',
     idealPara: 'Quem quer moer o grão na hora para espresso e também para café coado, num espaço pequeno.',
     resumo:
-      'A Krups Coffee Crush tem só 15 cm de largura e é a única da lista que faz, a partir do grão, espresso, café filtrado e café gelado. Aceita café moído, para o descafeinado. É lançamento recente, com poucas avaliações, e alguns compradores reclamam das luzes fracas do painel.',
+      'A Krups Coffee Crush tem só 15 cm de largura e é a única da lista que faz, a partir do grão, espresso, café filtrado e café gelado. Aceita café moído, para o descafeinado. É lançamento recente.',
     caracteristicas: [
       '15 cm de largura',
       'Espresso, café filtrado e cold brew',
@@ -412,12 +372,7 @@ const dados: CafeteiraMoedorDados[] = [
     ],
     vantagens: ['A mais estreita da lista', 'A única que faz café filtrado e gelado a partir do grão'],
     pros: ['Muito compacta', 'Faz coado e gelado', 'Aceita café moído', 'Reservatório grande para o tamanho'],
-    contras: ['Lançamento com poucas avaliações', 'Luzes do painel fracas', 'A gaveta de borra precisa ser esvaziada a cada café'],
-    opiniao: {
-      elogios: ['Café consistente depois de regular', 'Bonita e compacta', 'Aguenta vários cafés por dia'],
-      criticas: ['As luzes dos botões são fracas e difíceis de ver', 'Uma compradora achou a temperatura baixa e devolveu'],
-      observacao: 'Tem poucas dezenas de avaliações na Amazon, com nota entre 4,1 e 4,6, conforme a versão.',
-    },
+    contras: ['Luzes do painel fracas', 'A gaveta de borra precisa ser esvaziada a cada café'],
     amazonUrl: 'https://link.amazon/B0hkdXtz5',
     mercadoLivreUrl: 'https://meli.la/26o9e7r',
   },
@@ -439,7 +394,7 @@ const dados: CafeteiraMoedorDados[] = [
     extras: 'Caldeira em aço inox, avisos de falta de água e de recipiente de borra cheio, volume programável',
     idealPara: 'Quem quer uma superautomática italiana simples para espresso puro.',
     resumo:
-      'A Gaggia Besana é a superautomática mais simples da marca italiana: moedor de cerâmica com 5 níveis, uma ou duas xícaras por vez e vaporizador manual. O reservatório de 1 L acaba rápido, segundo os compradores, e o manual em português é confuso.',
+      'A Gaggia Besana é a superautomática mais simples da marca italiana: moedor de cerâmica com 5 níveis, uma ou duas xícaras por vez e vaporizador manual. O reservatório de 1 L acaba rápido, e o manual em português é confuso.',
     caracteristicas: [
       'Moedor de cerâmica com 5 níveis',
       '1 ou 2 xícaras por vez',
@@ -453,12 +408,7 @@ const dados: CafeteiraMoedorDados[] = [
     ],
     vantagens: ['Marca italiana tradicional em espresso'],
     pros: ['Moedor de cerâmica', '2 cafés por vez', 'Avisos úteis'],
-    contras: ['Reservatório de 1 L acaba rápido', 'Manual em português confuso', 'Poucas avaliações'],
-    opiniao: {
-      elogios: ['Vários níveis de moagem', 'Avisa quando falta água e quando a borra enche'],
-      criticas: ['O reservatório de água termina rápido', 'Manual difícil de entender', 'Há relato de peça faltando e de dificuldade com o suporte'],
-      observacao: 'Tem poucas dezenas de avaliações na Amazon, com nota 4,3.',
-    },
+    contras: ['Reservatório de 1 L acaba rápido', 'Manual em português confuso'],
     amazonUrl: 'https://link.amazon/B00kPAdop',
     mercadoLivreUrl: 'https://meli.la/2gmfcUw',
   },

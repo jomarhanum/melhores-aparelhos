@@ -1,6 +1,6 @@
 // Geladeira.
 // Fontes: comparativos do Promobit, do Zoom e da Casa dos Eletrodomésticos (seleção), anúncios da Amazon
-// (especificações e opiniões dos compradores) e a tabela oficial do Inmetro (PBE) de 31/12/2025.
+// (especificações) e a tabela oficial do Inmetro (PBE) de 31/12/2025.
 // Consumo e classe: colunas do "Padrão 2025" da tabela do Inmetro (método mais recente, comparável entre
 // os modelos). Só a Philco PRF535ID não declara esse padrão; para ela vale o "Padrão 2022".
 // Links de afiliado: '' = sem link ainda (botão leva à busca); null = não vendido na loja (botão some).
@@ -53,12 +53,7 @@ const dados: GeladeiraDados[] = [
     ],
     vantagens: ['Consumo baixo para o tamanho', 'Bivolt de verdade, raro nessa categoria'],
     pros: ['Grande', 'Econômica para o tamanho', 'Bivolt', 'Inverter'],
-    contras: ['Larga e alta: meça o espaço e as portas antes', 'Acabamento Inox Look é pintura, não aço inox', 'Há relatos de ruídos ocasionais'],
-    opiniao: {
-      elogios: ['Muito espaçosa, no freezer e no refrigerador', 'Bonita', 'Entrega dentro do prazo'],
-      criticas: ['Maior do que muitos esperavam: confira as medidas', 'Faz alguns ruídos de vez em quando', 'Há relato de unidade com defeito de fábrica'],
-      observacao: 'Tem mais de uma centena de avaliações na Amazon, com nota alta.',
-    },
+    contras: ['Larga e alta: meça o espaço e as portas antes', 'Acabamento Inox Look é pintura, não aço inox'],
     amazonUrl: 'https://link.amazon/B01Cn3mwZ',
     mercadoLivreUrl: 'https://meli.la/2n7kfQw',
   },
@@ -82,7 +77,7 @@ const dados: GeladeiraDados[] = [
     extras: 'Prateleiras com altura ajustável',
     idealPara: 'Casais e famílias pequenas que querem gastar pouco na compra e na conta de luz.',
     resumo:
-      'A Consul CRM44 é uma das geladeiras mais avaliadas do Brasil: duplex frost free de 377 litros, com compressor inverter e um dos menores consumos da lista (24,9 kWh/mês). Cabe em cozinhas menores, com 63 cm de largura.',
+      'A Consul CRM44 é uma duplex frost free de 377 litros, com compressor inverter e um dos menores consumos da lista (24,9 kWh/mês). Cabe em cozinhas menores, com 63 cm de largura.',
     caracteristicas: [
       '377 litros (283 L de refrigerador e 94 L de freezer)',
       'Compressor inverter',
@@ -93,16 +88,10 @@ const dados: GeladeiraDados[] = [
     beneficios: [
       'Um dos menores consumos da lista.',
       'Cabe em cozinhas menores.',
-      'Silenciosa, segundo os compradores.',
     ],
-    vantagens: ['Uma das geladeiras mais avaliadas das lojas', 'Inverter num modelo de entrada'],
+    vantagens: ['Inverter num modelo de entrada'],
     pros: ['Econômica', 'Silenciosa', 'Compacta', 'Bom preço'],
     contras: ['Freezer pequeno para quem congela muito', 'Espaço interno parece menor do que o tamanho externo sugere', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Gela bem e é silenciosa', 'Econômica', 'Bonita e funcional'],
-      criticas: ['Espaço interno menor do que parece por fora'],
-      observacao: 'Tem milhares de avaliações nas lojas, somando as versões, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B06iLZXQC',
     mercadoLivreUrl: 'https://meli.la/1eMSire',
   },
@@ -142,11 +131,6 @@ const dados: GeladeiraDados[] = [
     vantagens: ['Inverse com AutoSense', 'Freezer de 167 litros'],
     pros: ['Inverse', 'Freezer grande', 'Inverter', 'Não resseca os alimentos'],
     contras: ['Não é bivolt: escolha a versão certa', 'Inox Look é pintura, não aço inox', 'Consome um pouco mais que as duplex da lista'],
-    opiniao: {
-      elogios: ['Muito espaço interno', 'Silenciosa', 'Não resseca os alimentos'],
-      criticas: ['Há relatos de pequenas avarias na entrega'],
-      observacao: 'Tem mais de uma centena de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B0f01XIeW',
     mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
@@ -186,11 +170,6 @@ const dados: GeladeiraDados[] = [
     vantagens: ['Menor consumo da lista', 'Abertura das portas reversível'],
     pros: ['Mais econômica', 'Silenciosa', 'Espaçosa', 'Portas reversíveis'],
     contras: ['Nem todas as versões têm Wi-Fi: confira no anúncio', 'Frente arranha com facilidade', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Muito silenciosa', 'Espaço interno muito bom', 'Opção de trocar o lado de abertura das portas'],
-      criticas: ['Há queixa de comprador que esperava Wi-Fi e o modelo não tinha', 'A frente arranha fácil'],
-      observacao: 'Tem dezenas de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B04KfiacT',
     mercadoLivreUrl: 'https://meli.la/1gqgbUo',
   },
@@ -230,11 +209,6 @@ const dados: GeladeiraDados[] = [
     vantagens: ['Mais espaço por centímetro de largura da lista', 'Presente em dois dos três comparativos'],
     pros: ['Estreita', 'Econômica', 'Inverter', 'Bonita'],
     contras: ['Sem painel externo de temperatura', 'Menos espaço que as inverse de 70 cm', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Gela muito bem', 'Design moderno', 'Tamanho ideal para cozinhas estreitas'],
-      criticas: ['Controle de temperatura manual, sem painel na porta'],
-      observacao: 'A versão atual ainda tem poucas avaliações na Amazon, a maioria positiva.',
-    },
     amazonUrl: 'https://link.amazon/B0hOmMUM3',
     mercadoLivreUrl: 'https://meli.la/1HExuwJ',
   },
@@ -257,7 +231,7 @@ const dados: GeladeiraDados[] = [
     acabamento: 'Inox (MK) ou branco (MB)',
     idealPara: 'Famílias grandes que querem uma geladeira premium, com duas portas no refrigerador.',
     resumo:
-      'A Brastemp BRO85 aparece nos três comparativos que analisamos. É French Door: duas portas no refrigerador e o freezer em gaveta embaixo, somando 559 litros, com compressor inverter. Tem nota quase máxima entre centenas de compradores.',
+      'A Brastemp BRO85 aparece nos três comparativos que analisamos. É French Door: duas portas no refrigerador e o freezer em gaveta embaixo, somando 559 litros, com compressor inverter.',
     caracteristicas: [
       '559 litros (381 L de refrigerador e 178 L de freezer)',
       'French Door: 2 portas no refrigerador e freezer em gaveta',
@@ -270,14 +244,9 @@ const dados: GeladeiraDados[] = [
       'Cabe travessa grande de festa.',
       'Visual premium.',
     ],
-    vantagens: ['Presente nos três comparativos', 'Nota alta entre os compradores'],
+    vantagens: ['Presente nos três comparativos'],
     pros: ['Muito espaço', 'Premium', 'Inverter', 'Silenciosa'],
     contras: ['Larga (83,6 cm): meça o espaço e as portas da casa', 'Há quem ache o freezer apertado', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Bonita e moderna', 'Refrigerador espaçoso', 'Silenciosa'],
-      criticas: ['Freezer considerado apertado por alguns', 'Exige atenção às medidas para passar nas portas'],
-      observacao: 'Tem centenas de avaliações nas lojas, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B05byUOEQ',
     mercadoLivreUrl: 'https://meli.la/17v5niK',
   },
@@ -316,12 +285,7 @@ const dados: GeladeiraDados[] = [
     ],
     vantagens: ['Maior capacidade da lista', 'Presente nos três comparativos'],
     pros: ['Enorme', 'Freezer de 200 L', 'Inverter', 'Bonita'],
-    contras: ['Larga e pesada (98 kg): confira o acesso', 'Há relatos de portas desalinhadas', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Muito espaçosa, inclusive no freezer', 'Bonita'],
-      criticas: ['Há relato de portas que ficam desalinhadas', 'Difícil de levar até a cozinha em alguns prédios'],
-      observacao: 'Tem mais de uma centena de avaliações na Amazon, com nota alta.',
-    },
+    contras: ['Larga e pesada (98 kg): confira o acesso', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B0eNTnNb9',
     mercadoLivreUrl: 'https://meli.la/2bEGsXV',
   },
@@ -359,12 +323,7 @@ const dados: GeladeiraDados[] = [
     ],
     vantagens: ['Duplex grande com consumo baixo', 'Mesma família da CRM44'],
     pros: ['Grande', 'Econômica', 'Inverter', 'Bom preço para o tamanho'],
-    contras: ['Ainda tem poucas avaliações nas lojas', 'Freezer menor que o das inverse', 'Não é bivolt: escolha a versão certa'],
-    opiniao: {
-      elogios: ['Boa qualidade'],
-      criticas: ['Há relato de peça faltando na entrega'],
-      observacao: 'Ainda tem poucas avaliações na Amazon; em outras lojas, a versão inox soma milhares, com nota alta.',
-    },
+    contras: ['Freezer menor que o das inverse', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B0gZWFE2b',
     mercadoLivreUrl: 'https://meli.la/1tp7QSS',
   },
@@ -401,14 +360,9 @@ const dados: GeladeiraDados[] = [
       'Freezer na altura dos olhos.',
       'Visual de geladeira premium.',
     ],
-    vantagens: ['Side by side com dispenser', 'Nota alta entre os compradores'],
+    vantagens: ['Side by side com dispenser'],
     pros: ['Dispenser de água', 'Visual side by side', 'Inverter', 'Painel touch'],
     contras: ['A mais larga da lista (91 cm)', 'Dispenser abastecido à mão, sem ligação na rede', 'Consumo não declarado no padrão mais recente do Inmetro'],
-    opiniao: {
-      elogios: ['Grande e bem dividida', 'Chegou bem embalada', 'Ótimo custo-benefício'],
-      criticas: ['Rastreamento da entrega pouco claro em alguns casos'],
-      observacao: 'Tem mais de uma centena de avaliações na Amazon, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B05BGN5ks',
     mercadoLivreUrl: 'https://meli.la/1gWPFrR',
   },
@@ -444,14 +398,9 @@ const dados: GeladeiraDados[] = [
       'Tamanho certo para 1 ou 2 pessoas.',
       'Frost free: sem degelo manual.',
     ],
-    vantagens: ['Compacta e bem avaliada', 'Opção mais acessível da lista'],
+    vantagens: ['Opção mais acessível da lista'],
     pros: ['Compacta', 'Frost free', 'Bonita', 'Gela rápido'],
     contras: ['Sem inverter: classe C no padrão 2025', 'Pouco espaço para famílias', 'Freezer pequeno'],
-    opiniao: {
-      elogios: ['Tamanho ideal para casais', 'Gela bem e rápido', 'Silenciosa para a maioria'],
-      criticas: ['Pouco espaço interno', 'Alguns relatam ruído ocasional'],
-      observacao: 'Tem milhares de avaliações nas lojas, com nota alta.',
-    },
     amazonUrl: 'https://link.amazon/B0iBKPqay',
     mercadoLivreUrl: 'https://meli.la/2EBXNUX',
   },

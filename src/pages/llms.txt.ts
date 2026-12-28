@@ -16,7 +16,7 @@ export const GET: APIRoute = () => {
   });
   const texto = `# ${site.name}
 
-> ${site.description} Comparativos com 10 modelos por categoria, prós e contras, resumo das opiniões de compradores e dados oficiais do Inmetro (consumo de energia e de água) quando disponíveis.
+> ${site.description} Comparativos com 10 modelos por categoria, prós e contras e dados oficiais do Inmetro (consumo de energia e de água) quando disponíveis.
 
 Escrito por ${author.name} (${author.role}). Os comparativos são baseados em pesquisa: especificações dos fabricantes e das lojas, tabelas do Inmetro e os principais guias de compra do Brasil. Não são testes de laboratório. Preços não são publicados porque mudam com frequência. O site participa dos programas de afiliados da Amazon e do Mercado Livre.
 

@@ -55,17 +55,17 @@ const buscaAmazon = (q: string) => `https://www.amazon.com.br/s?k=${encodeURICom
 
   <h2 id="ranking">Os 3 melhores portáteis quente e frio</h2>
 
-  <ProdutoMini tipo="Ar-condicionado portátil" slug="philco-pac12000qf5" posicao={1} titulo="Philco PAC12000QF5: melhor custo-benefício" destaque="Entrega quente e frio com custo próximo ao de muitos modelos só frio. O grande diferencial é a autoevaporação: quase nunca é preciso esvaziar água. É o quente e frio com mais avaliações na Amazon. Compradores elogiam o vento bem gelado; as críticas mais comuns são o duto curto e o encaixe na janela pouco firme." specs={[['Capacidade', '12.000 BTUs'], ['Potência', '1.200 W'], ['Eficiência', 'Nível A'], ['Peso', '25 kg']]} />
+  <ProdutoMini tipo="Ar-condicionado portátil" slug="philco-pac12000qf5" posicao={1} titulo="Philco PAC12000QF5: melhor custo-benefício" destaque="Entrega quente e frio com custo próximo ao de muitos modelos só frio. O grande diferencial é a autoevaporação: quase nunca é preciso esvaziar água. O ponto de atenção é o duto de saída curto, que limita a posição do aparelho." specs={[['Capacidade', '12.000 BTUs'], ['Potência', '1.200 W'], ['Eficiência', 'Nível A'], ['Peso', '25 kg']]} />
 
   <ProdutoMini tipo="Ar-condicionado portátil" slug="eos-eap14iqf" posicao={2} titulo="EOS Slim Inverter EAP14IQF: o mais completo" destaque="É o único quente e frio da lista com tecnologia inverter, que ajusta a velocidade do compressor em vez de ligar e desligar e reduz o consumo no uso diário. Com 14.000 BTUs, atende cômodos de até 18 m², e o ruído máximo de 50 dB é o mais baixo da lista. Atenção ao kit de janela, que tem cerca de 1 m." specs={[['Capacidade', '14.000 BTUs'], ['Potência', '1.100 W'], ['Inverter', 'Sim'], ['Peso', '26,8 kg']]} />
 
-  <ProdutoMini tipo="Ar-condicionado portátil" slug="rheem-rb1hp12k220" posicao={3} titulo="Rheem RB1HP12K220: autolimpeza e kit completo" destaque="Tem sistema de autolimpeza antibacteriana e vem com kit de instalação completo: duto, régua de janela de 100 cm e tubo de drenagem. É só 220 V, e compradores citam consumo de energia alto e barulho." specs={[['Capacidade', '12.000 BTUs'], ['Ruído', '49 a 51 dB'], ['Voltagem', '220 V'], ['Peso', '27 kg']]} />
+  <ProdutoMini tipo="Ar-condicionado portátil" slug="rheem-rb1hp12k220" posicao={3} titulo="Rheem RB1HP12K220: autolimpeza e kit completo" destaque="Tem sistema de autolimpeza antibacteriana e vem com kit de instalação completo: duto, régua de janela de 100 cm e tubo de drenagem. É só 220 V e não tem Wi-Fi." specs={[['Capacidade', '12.000 BTUs'], ['Ruído', '49 a 51 dB'], ['Voltagem', '220 V'], ['Peso', '27 kg']]} />
 
   <h2 id="outros">Outros portáteis quente e frio à venda</h2>
-  <p>Numa busca na Amazon em novembro de 2026, só mais dois portáteis com ciclo quente e frio de verdade apareceram. Ficaram fora do ranking porque ainda têm poucas avaliações ou ficha técnica incompleta:</p>
+  <p>Numa busca na Amazon em novembro de 2026, só mais dois portáteis com ciclo quente e frio de verdade apareceram. Ficaram fora do ranking porque são recentes ou têm ficha técnica incompleta:</p>
   <ul>
-    <li><strong>KaBuM! smart AC700 (12.000 BTUs):</strong> 4 em 1 (aquece, refrigera, ventila e desumidifica), gás R32, ruído a partir de 48 dB, 28,9 kg e controle pelo app, em 127 V ou 220 V. Lançamento com só duas avaliações até agora, ambas positivas, uma delas preocupada com o consumo de energia. <a href={buscaAmazon('KaBuM smart AC700 quente e frio')} target="_blank" rel="sponsored nofollow noopener">Ver na Amazon</a>.</li>
-    <li><strong>Hulter HT9ACP-12K (12.000 BTUs):</strong> quente e frio com Wi-Fi, ainda sem avaliações nem preço estável na Amazon.</li>
+    <li><strong>KaBuM! smart AC700 (12.000 BTUs):</strong> 4 em 1 (aquece, refrigera, ventila e desumidifica), gás R32, ruído a partir de 48 dB, 28,9 kg e controle pelo app, em 127 V ou 220 V. É lançamento. <a href={buscaAmazon('KaBuM smart AC700 quente e frio')} target="_blank" rel="sponsored nofollow noopener">Ver na Amazon</a>.</li>
+    <li><strong>Hulter HT9ACP-12K (12.000 BTUs):</strong> quente e frio com Wi-Fi, com ficha técnica ainda incompleta.</li>
   </ul>
 
   <h2 id="tamanho">Quantos BTUs escolher</h2>
@@ -130,7 +130,7 @@ const buscaAmazon = (q: string) => `https://www.amazon.com.br/s?k=${encodeURICom
   <h2 id="dicas">Dicas para usar no inverno</h2>
   <ul>
     <li><strong>A mangueira continua obrigatória</strong> no modo aquecer: é por ela que sai o ar frio. Veja <a href="/guias/como-instalar-ar-condicionado-portatil/">como instalar o ar-condicionado portátil</a>.</li>
-    <li><strong>Cuide da drenagem:</strong> em vários modelos o aquecimento exige o dreno conectado, como relatam compradores do Rheem.</li>
+    <li><strong>Cuide da drenagem:</strong> em vários modelos o aquecimento exige o dreno conectado; confira no manual.</li>
     <li><strong>Vede bem a janela:</strong> no inverno, a fresta em volta da régua deixa entrar o ar frio da rua.</li>
     <li><strong>Use entre 20 °C e 22 °C:</strong> é confortável e evita consumo alto.</li>
     <li><strong>Feche portas e cortinas</strong> à noite para segurar o calor.</li>
@@ -139,7 +139,7 @@ const buscaAmazon = (q: string) => `https://www.amazon.com.br/s?k=${encodeURICom
 
   <h2>Quente e frio ou só frio?</h2>
   <p>Se o inverno na sua cidade é ameno, um modelo só frio costuma custar menos e você tem mais opções, como o <a href="/melhor-ar-condicionado-portatil/#electrolux-sp12f">Electrolux SP12F</a> com Wi-Fi ou os <a href="/melhor-ar-condicionado-portatil-silencioso/">portáteis mais silenciosos</a>. Se você passa frio alguns meses do ano, o quente e frio evita comprar um aquecedor separado. Compare todos os modelos no <a href="/melhor-ar-condicionado-portatil/">ranking completo de portáteis</a>.</p>
-  <p class="nota">Ranking e notas: opinião editorial de {author.name}, com base nas especificações oficiais e no resumo de avaliações de compradores.</p>
+  <p class="nota">Ranking e notas: opinião editorial de {author.name}, com base nas especificações oficiais.</p>
 </Artigo>
 
 <style>
