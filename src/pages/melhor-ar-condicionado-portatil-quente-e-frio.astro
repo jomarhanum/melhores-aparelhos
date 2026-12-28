@@ -1,4 +1,5 @@
 ---
+import ComoAvaliamos from '../components/ComoAvaliamos.astro';
 import Artigo from '../layouts/Artigo.astro';
 import ProdutoMini from '../components/ProdutoMini.astro';
 import { produtos } from '../data/produtos';
@@ -32,6 +33,8 @@ const buscaAmazon = (q: string) => `https://www.amazon.com.br/s?k=${encodeURICom
 ---
 <Artigo faq={faq} jsonLd={jsonLd} relacionados={['/melhor-ar-condicionado-portatil/', '/guias/como-instalar-ar-condicionado-portatil/', '/guias/ar-condicionado-portatil-gasta-muita-energia/', '/guias/climatizador-ou-ar-condicionado-portatil/']}>
   <p>Mora no Sul, na Serra ou em qualquer lugar onde o inverno é de verdade? Um ar-condicionado portátil <strong>quente e frio</strong> resolve o calor do verão e o frio do inverno com um único aparelho, sem obra e sem unidade externa. O problema é que há poucos modelos assim no Brasil, e muita coisa vendida como "portátil quente e frio" é climatizador ou aquecedor. Aqui você vê os que realmente aquecem, quanto gastam no inverno e como escolher.</p>
+
+  <ComoAvaliamos criterios="/melhor-ar-condicionado-portatil/#metodologia" />
 
   <div class="destaque-box">
     <p><strong>Resposta rápida:</strong> o melhor custo-benefício é o <a href="#mini-philco-pac12000qf5">Philco PAC12000QF5</a>, com autoevaporação. Para cômodos maiores e menor consumo, escolha o <a href="#mini-eos-eap14iqf">EOS Slim Inverter EAP14IQF</a>, o único inverter da lista. Para tomada 220 V e quem valoriza autolimpeza, o <a href="#mini-rheem-rb1hp12k220">Rheem RB1HP12K220</a>.</p>

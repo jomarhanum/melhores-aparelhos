@@ -1,4 +1,5 @@
 ---
+import ComoAvaliamos from '../components/ComoAvaliamos.astro';
 import Base from '../layouts/Base.astro';
 import ProductCard from '../components/ProductCard.astro';
 import ShareButtons from '../components/ShareButtons.astro';
@@ -115,6 +116,8 @@ const jsonLd = [
     <p>A geladeira é o único aparelho que fica ligado 24 horas por dia, todos os dias, por 10 anos ou mais. Por isso a escolha certa pesa duas vezes: no preço e na conta de luz. E é justamente no consumo que os anúncios mais confundem.</p>
     <p>Para este comparativo, usamos a <strong>tabela oficial do Inmetro</strong> (atualizada em 31/12/2025) e comparamos todas as geladeiras pelo mesmo padrão de medição. Assim, os números de consumo abaixo podem ser comparados entre si, o que nem sempre acontece nas lojas.</p>
 
+    <ComoAvaliamos />
+
     <div class="caixa resposta">
       <p class="caixa-tit">⚡ Resposta rápida: as melhores de 2026</p>
       <ol class="lista-destaques">
@@ -196,7 +199,7 @@ const jsonLd = [
       <p>Neste comparativo usamos o padrão 2025 para todas as geladeiras que o declaram. Exemplo de conta com tarifa de R$ 0,90 por kWh (valor ilustrativo): a Consul CRM44, com 24,9 kWh/mês, custa cerca de <strong>R$ 22 por mês</strong>; a Electrolux IM8S, com 32,6 kWh/mês, cerca de <strong>R$ 29</strong>. Mais detalhes em <a href="/guias/geladeira-gasta-muita-energia/">geladeira gasta muita energia?</a></p>
 
       <h2 id="metodologia">Como fizemos este ranking</h2>
-      <p>Este é um comparativo baseado em pesquisa, não em testes de laboratório. Partimos das geladeiras mais recomendadas pelos os principais guias de compra e comparativos do Brasil, conferimos as especificações nos anúncios das lojas e tiramos o consumo e a classe de eficiência da <a href="https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/refrigeradores-frigobares-combinados-combinados-frost-free" rel="noopener"><strong>tabela oficial do Inmetro</strong></a>. Quando as fontes divergem, vale o dado oficial ou deixamos de fora.</p>
+      <p>Este é um comparativo baseado em pesquisa, não em testes de laboratório. Partimos das geladeiras mais recomendadas pelos principais guias de compra e comparativos do Brasil, conferimos as especificações nos anúncios das lojas e tiramos o consumo e a classe de eficiência da <a href="https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/refrigeradores-frigobares-combinados-combinados-frost-free" rel="noopener"><strong>tabela oficial do Inmetro</strong></a>. Quando as fontes divergem, vale o dado oficial ou deixamos de fora.</p>
       <p>Comparamos os modelos em cinco critérios: <strong>espaço e organização</strong>, <strong>consumo</strong>, <strong>medidas</strong>, <strong>recursos</strong> (inverter, bivolt, controle de temperatura) e <strong>opinião dos compradores</strong>. A nota de cada geladeira é a opinião editorial de {author.name}. Nenhuma marca pagou para aparecer nesta lista.</p>
     </section>
 

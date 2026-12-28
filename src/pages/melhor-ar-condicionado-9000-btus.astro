@@ -1,4 +1,5 @@
 ---
+import ComoAvaliamos from '../components/ComoAvaliamos.astro';
 import Artigo from '../layouts/Artigo.astro';
 import ProdutoMini from '../components/ProdutoMini.astro';
 import { inverters } from '../data/inverter';
@@ -32,6 +33,8 @@ const largura = (p: (typeof de9)[number]) => p.evaporadora?.split(' ')[0] ? `${p
 ---
 <Artigo faq={faq} jsonLd={jsonLd} relacionados={['/melhor-ar-condicionado-inverter/', '/melhor-ar-condicionado-12000-btus/', '/guias/quantos-btus-preciso/', '/guias/selo-procel-e-consumo-ar-condicionado/']}>
   <p>Para a maioria dos quartos, o ar-condicionado de <strong>9.000 BTUs</strong> é a medida certa: gela bem, ocupa pouco espaço e gasta menos que os modelos maiores. Estes são os melhores modelos inverter dessa capacidade no nosso <a href="/melhor-ar-condicionado-inverter/">ranking de 2026</a>, com a conta de quanto gastam, as medidas e o que muda entre eles.</p>
+
+  <ComoAvaliamos criterios="/melhor-ar-condicionado-inverter/#metodologia" />
 
   <div class="destaque-box">
     <p><strong>Resposta rápida:</strong> o melhor é o <a href="#mini-midea-ai-ecomaster-9000">Midea AI Ecomaster</a>; o mais em conta, o <a href="#mini-elgin-eco-iii-9000-qf">Elgin Eco III</a>, que também aquece; e, com tripla filtragem, o <a href="#mini-electrolux-color-adapt-9000-qf">Electrolux Color Adapt quente e frio</a>. Os três são inverter, usam gás R-32 e funcionam em 220 V.</p>

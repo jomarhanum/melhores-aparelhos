@@ -1,4 +1,5 @@
 ---
+import ComoAvaliamos from '../components/ComoAvaliamos.astro';
 import Base from '../layouts/Base.astro';
 import ProductCard from '../components/ProductCard.astro';
 import ShareButtons from '../components/ShareButtons.astro';
@@ -115,6 +116,8 @@ const jsonLd = [
     <p>A máquina de lavar é das compras que mais pesam na rotina: ela trabalha várias vezes por semana, por muitos anos, e cada lavagem gasta água e energia. A diferença entre os modelos é grande: uma máquina de 14 kg pode gastar <strong>97 litros</strong> por ciclo, e outra de tamanho parecido, mais de <strong>150</strong>.</p>
     <p>Reunimos as <strong>10 melhores de 2026</strong> a partir dos modelos mais recomendados pelos principais guias do Brasil e conferimos o consumo de água e energia na <strong>tabela oficial do Inmetro</strong> sempre que o modelo aparece nela.</p>
 
+    <ComoAvaliamos />
+
     <div class="caixa resposta">
       <p class="caixa-tit">⚡ Resposta rápida: as melhores de 2026</p>
       <ol class="lista-destaques">
@@ -201,7 +204,7 @@ const jsonLd = [
       <p>A roupa saiu encharcada? Veja o que fazer quando a <a href="/guias/maquina-de-lavar-nao-centrifuga/">máquina de lavar não centrifuga</a> ou está <a href="/guias/maquina-de-lavar-vazando-agua/">vazando água</a>.</p>
 
       <h2 id="metodologia">Como fizemos este ranking</h2>
-      <p>Este é um comparativo baseado em pesquisa, não em testes próprios de laboratório. Partimos dos modelos mais recomendados pelos os principais guias de compra e comparativos do Brasil, conferimos as especificações nos anúncios e o consumo de água e energia na <a href="https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/lavadoras-de-roupa" rel="noopener">tabela do Inmetro</a>, e resumimos o que dizem os compradores. Quando as fontes divergem, vale o dado oficial ou deixamos de fora.</p>
+      <p>Este é um comparativo baseado em pesquisa, não em testes próprios de laboratório. Partimos dos modelos mais recomendados pelos principais guias de compra e comparativos do Brasil, conferimos as especificações nos anúncios e o consumo de água e energia na <a href="https://www.gov.br/inmetro/pt-br/assuntos/regulamentacao/avaliacao-da-conformidade/programa-brasileiro-de-etiquetagem/tabelas-de-eficiencia-energetica/lavadoras-de-roupa" rel="noopener">tabela do Inmetro</a>, e resumimos o que dizem os compradores. Quando as fontes divergem, vale o dado oficial ou deixamos de fora.</p>
       <p>Comparamos os modelos em cinco critérios: <strong>capacidade</strong>, <strong>consumo de água e energia</strong>, <strong>recursos</strong> (programas, centrifugação, cesto), <strong>ruído</strong> e <strong>opinião dos compradores</strong>. A nota de cada máquina é a opinião editorial de {author.name}. Nenhuma marca pagou para aparecer nesta lista.</p>
     </section>
 

@@ -1,4 +1,5 @@
 ---
+import ComoAvaliamos from '../components/ComoAvaliamos.astro';
 import Artigo from '../layouts/Artigo.astro';
 import ProdutoMini from '../components/ProdutoMini.astro';
 import { fornos } from '../data/forno';
@@ -31,6 +32,8 @@ const destaques: Record<string, string> = {
 ---
 <Artigo faq={faq} jsonLd={jsonLd} relacionados={['/melhor-forno-eletrico-de-embutir/', '/guias/como-instalar-forno-eletrico-de-embutir/', '/guias/forno-eletrico-gasta-muita-energia/', '/guias/forno-eletrico-ou-a-gas/']}>
   <p>Cozinha pequena, apartamento ou família de duas ou três pessoas? Um <strong>forno de embutir compacto</strong>, de 47 a 50 litros, ocupa menos espaço no móvel, costuma ser mais barato e gasta menos energia. Separamos os melhores do nosso <a href="/melhor-forno-eletrico-de-embutir/">ranking geral de 2026</a> e explicamos medidas, instalação elétrica e o que muda em relação aos fornos de 60 cm.</p>
+
+  <ComoAvaliamos criterios="/melhor-forno-eletrico-de-embutir/#metodologia" />
 
   <div class="destaque-box">
     <p><strong>Resposta rápida:</strong> o mais completo é o <a href="#mini-fischer-infinity-50-air-fryer">Fischer Infinity 50L com air fryer</a>; o mais equilibrado, o <a href="#mini-consul-cob47">Consul COB47BE</a>; e o mais em conta, o <a href="#mini-continental-oc4em">Continental OC4EM</a>. Nenhum é bivolt: escolha a versão certa para a sua tomada.</p>

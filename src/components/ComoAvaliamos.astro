@@ -1,0 +1,7 @@
+---
+// Linha curta no topo dos rankings. "criterios" aponta para a seção completa do método.
+import { author } from '../data/site';
+interface Props { criterios?: string }
+const { criterios = '#metodologia' } = Astro.props;
+---
+<p class="como-avaliamos"><strong>Como avaliamos:</strong> comparamos fichas técnicas e anúncios, sem teste em laboratório. A nota é a opinião editorial de {author.name}, e nenhuma marca pagou para aparecer. <a href={criterios}>Veja os critérios</a>.</p>

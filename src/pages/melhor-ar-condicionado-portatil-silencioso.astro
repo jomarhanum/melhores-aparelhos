@@ -1,4 +1,5 @@
 ---
+import ComoAvaliamos from '../components/ComoAvaliamos.astro';
 import Artigo from '../layouts/Artigo.astro';
 import ProdutoMini from '../components/ProdutoMini.astro';
 import { produtos } from '../data/produtos';
@@ -25,6 +26,8 @@ const jsonLd = [{
 ---
 <Artigo faq={faq} jsonLd={jsonLd} relacionados={['/melhor-ar-condicionado-portatil/', '/melhor-ar-condicionado-portatil-quente-e-frio/', '/guias/como-funciona-ar-condicionado-portatil/', '/guias/como-instalar-ar-condicionado-portatil/']}>
   <p>O barulho é a reclamação número um de quem compra ar-condicionado portátil. Não tem jeito: o compressor fica dentro do quarto. Mas a diferença entre um modelo e outro é grande, principalmente <strong>no modo dormir</strong>. Selecionamos os 5 portáteis mais silenciosos do nosso <a href="/melhor-ar-condicionado-portatil/">ranking geral</a>.</p>
+
+  <ComoAvaliamos criterios="/melhor-ar-condicionado-portatil/#metodologia" />
 
   <div class="destaque-box">
     <p><strong>Resposta rápida:</strong> o ar-condicionado portátil mais silencioso para dormir é o <a href="#mini-hisense-ap-12cwbrnps01">Hisense AP-12CWBRNPS01</a>, com modo noturno a partir de 19 dB. Para quartos maiores, o <a href="#mini-lg-lp1419ivsm">LG Dual Inverter</a> combina 14.000 BTUs com modo dormir a partir de 44 dB.</p>
