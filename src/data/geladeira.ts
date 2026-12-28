@@ -148,7 +148,7 @@ const dados: GeladeiraDados[] = [
       observacao: 'Tem mais de uma centena de avaliações na Amazon, com nota alta.',
     },
     amazonUrl: 'https://link.amazon/B0f01XIeW',
-    mercadoLivreUrl: 'https://meli.la/1jywcu2',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
   {
     slug: 'lg-gc-b569',
@@ -279,7 +279,7 @@ const dados: GeladeiraDados[] = [
       observacao: 'Tem centenas de avaliações nas lojas, com nota alta.',
     },
     amazonUrl: 'https://link.amazon/B05byUOEQ',
-    mercadoLivreUrl: 'https://meli.la/1wFAeQm',
+    mercadoLivreUrl: 'https://meli.la/17v5niK',
   },
   {
     slug: 'electrolux-im8s',
@@ -453,7 +453,7 @@ const dados: GeladeiraDados[] = [
       observacao: 'Tem milhares de avaliações nas lojas, com nota alta.',
     },
     amazonUrl: 'https://link.amazon/B0iBKPqay',
-    mercadoLivreUrl: 'https://meli.la/2zcE7Uo',
+    mercadoLivreUrl: 'https://meli.la/2EBXNUX',
   },
 ];
 

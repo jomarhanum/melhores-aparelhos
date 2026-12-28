@@ -54,7 +54,7 @@ const dados: BancadaDados[] = [
     pros: ['65 litros', 'Dourador', 'Timer de 2 horas', 'Luz interna'],
     contras: ['Ocupa bastante espaço na bancada', 'Sem convecção', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B0hYtNMoX',
-    mercadoLivreUrl: 'https://meli.la/2VPdpj3',
+    mercadoLivreUrl: 'https://meli.la/27zpHis',
   },
   {
     slug: 'oster-ofor455',
@@ -245,7 +245,7 @@ const dados: BancadaDados[] = [
     pros: ['52 litros', 'Grill', 'Timer de 90 min', 'Acabamento inox'],
     contras: ['Sem convecção', 'Medidas e peso não confirmados para esta versão', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B08enc8Iu',
-    mercadoLivreUrl: 'https://meli.la/33Rd5pD',
+    mercadoLivreUrl: 'https://meli.la/1RzwBu3',
   },
   {
     slug: 'nardelli-smart-60s',
@@ -358,7 +358,7 @@ const dados: BancadaDados[] = [
     pros: ['Leve (6,3 kg)', 'Compacto', 'Grill', 'Fácil de limpar'],
     contras: ['Timer de só 60 minutos', '42 litros', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B01cTQMpa',
-    mercadoLivreUrl: 'https://meli.la/2N568eH',
+    mercadoLivreUrl: 'https://meli.la/145U1kV',
   },
   {
     slug: 'mondial-pratic-cook',

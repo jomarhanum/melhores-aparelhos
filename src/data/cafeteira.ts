@@ -100,7 +100,7 @@ const dados: CafeteiraDados[] = [
       observacao: 'Tem milhares de avaliações na Amazon, somando as versões, com nota 4,7.',
     },
     amazonUrl: 'https://link.amazon/B02tv6dPJ',
-    mercadoLivreUrl: 'https://meli.la/2htRe5w',
+    mercadoLivreUrl: 'https://meli.la/1d9L9of',
   },
   {
     slug: 'nespresso-essenza-mini',
@@ -429,7 +429,7 @@ const dados: CafeteiraDados[] = [
       observacao: 'Tem mais de mil avaliações na Amazon, com nota 4,4.',
     },
     amazonUrl: 'https://link.amazon/B03HoQtwd',
-    mercadoLivreUrl: 'https://meli.la/11eYzHC',
+    mercadoLivreUrl: 'https://meli.la/1krGZao',
   },
 ];
 

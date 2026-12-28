@@ -113,7 +113,7 @@ const dados: ColunaDados[] = [
       observacao: 'É o modelo com mais avaliações na Amazon entre os 10 da lista, somando as versões de 127 V e 220 V.',
     },
     amazonUrl: 'https://link.amazon/B09WHNRCE',
-    mercadoLivreUrl: 'https://meli.la/2EwkvUZ',
+    mercadoLivreUrl: 'https://meli.la/2GD4Afa',
   },
   {
     slug: 'arno-xtreme-force-breeze-vb52',
@@ -159,7 +159,7 @@ const dados: ColunaDados[] = [
       observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
     },
     amazonUrl: 'https://link.amazon/B06rqv40D',
-    mercadoLivreUrl: 'https://meli.la/1QB9TxC',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
   {
     slug: 'wap-flow-turbo',
@@ -299,7 +299,7 @@ const dados: ColunaDados[] = [
       observacao: 'Tem milhares de avaliações na Amazon, com nota alta.',
     },
     amazonUrl: 'https://link.amazon/B01qsCSaB',
-    mercadoLivreUrl: 'https://meli.la/298JYPB',
+    mercadoLivreUrl: 'https://meli.la/1m4AVbb',
   },
   {
     slug: 'mondial-vtx-40c-8p',
@@ -392,7 +392,7 @@ const dados: ColunaDados[] = [
       observacao: 'Tem milhares de avaliações na Amazon, a maioria positiva.',
     },
     amazonUrl: 'https://link.amazon/B08QbTPvl',
-    mercadoLivreUrl: 'https://meli.la/1bajEX1',
+    mercadoLivreUrl: 'https://meli.la/22sNZhS',
   },
   {
     slug: 'arno-x-treme-7',
@@ -438,7 +438,7 @@ const dados: ColunaDados[] = [
       observacao: 'Ainda tem poucas avaliações na Amazon, a maioria positiva.',
     },
     amazonUrl: 'https://link.amazon/B04RGeUHm',
-    mercadoLivreUrl: 'https://meli.la/1YzhuiA',
+    mercadoLivreUrl: 'https://meli.la/13E67hf',
   },
   {
     slug: 'oster-power-fresh',
@@ -482,7 +482,7 @@ const dados: ColunaDados[] = [
       observacao: 'Tem centenas de avaliações na Amazon, com opiniões mais divididas que as dos outros modelos.',
     },
     amazonUrl: 'https://link.amazon/B0cD48KX6',
-    mercadoLivreUrl: 'https://meli.la/12GfQGj',
+    mercadoLivreUrl: 'https://meli.la/1NVri6W',
   },
 ];
 

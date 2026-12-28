@@ -289,7 +289,7 @@ const dados: ClimatizadorDados[] = [
       observacao: 'Nota 4,2 de 5 em mais de 2.600 avaliações no Mercado Livre.',
     },
     amazonUrl: 'https://www.amazon.com.br/dp/B07XQR2WNZ?tag=jhos08-20',
-    mercadoLivreUrl: 'https://meli.la/1s2KGLE',
+    mercadoLivreUrl: 'https://meli.la/22jmTKR',
   },
   {
     slug: 'ventisol-clin-60-pro',
@@ -377,7 +377,7 @@ const dados: ClimatizadorDados[] = [
       observacao: 'Nota 4,2 de 5 em cerca de 100 avaliações no Mercado Livre.',
     },
     amazonUrl: 'https://www.amazon.com.br/dp/B07SVFNSXQ?tag=jhos08-20',
-    mercadoLivreUrl: 'https://meli.la/2mMEgmC',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
 ];
 

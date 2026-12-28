@@ -107,7 +107,7 @@ const dados: VentiladorDados[] = [
       observacao: 'É um dos ventiladores de teto com mais avaliações na Amazon, com nota alta.',
     },
     amazonUrl: 'https://link.amazon/B03I9JHpF',
-    mercadoLivreUrl: 'https://meli.la/289Kn91',
+    mercadoLivreUrl: 'https://meli.la/1FNZjaH',
   },
   {
     slug: 'arno-vx15',
@@ -236,7 +236,7 @@ const dados: VentiladorDados[] = [
       observacao: 'Tem centenas de avaliações na Amazon, a maioria positiva.',
     },
     amazonUrl: 'https://link.amazon/B03q4F0A2',
-    mercadoLivreUrl: 'https://meli.la/1z3rKdi',
+    mercadoLivreUrl: 'https://meli.la/2WrjG4u',
   },
   {
     slug: 'aliseu-terral',
@@ -367,7 +367,7 @@ const dados: VentiladorDados[] = [
       observacao: 'É um dos ventiladores de teto com mais avaliações e nota alta nas lojas.',
     },
     amazonUrl: 'https://link.amazon/B0ienX90c',
-    mercadoLivreUrl: 'https://meli.la/2yiBFPo',
+    mercadoLivreUrl: 'https://meli.la/13JvmZk',
   },
   {
     slug: 'tron-marbella-new',
@@ -449,7 +449,7 @@ const dados: VentiladorDados[] = [
     pros: ['4 pás de MDF', 'Lustre com 3 tulipas', 'Reversível', 'Até 20 m²'],
     contras: ['Barulhento nas velocidades média e máxima', 'Sem controle remoto', 'Não é bivolt: escolha a versão certa'],
     amazonUrl: 'https://link.amazon/B065LPZJd',
-    mercadoLivreUrl: 'https://meli.la/11L32rm',
+    mercadoLivreUrl: 'https://meli.la/29yzUxG',
   },
 ];
 

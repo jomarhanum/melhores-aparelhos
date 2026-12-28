@@ -315,7 +315,7 @@ const dados: AirFryerDados[] = [
       observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
     },
     amazonUrl: 'https://link.amazon/B01yWN5lZ',
-    mercadoLivreUrl: 'https://meli.la/2U1oFGZ',
+    mercadoLivreUrl: 'https://meli.la/1qUr8qA',
   },
   {
     slug: 'britania-bfr21p',

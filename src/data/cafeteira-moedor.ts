@@ -151,7 +151,7 @@ const dados: CafeteiraMoedorDados[] = [
       observacao: 'É um dos modelos com mais avaliações na Amazon, com nota 4,4.',
     },
     amazonUrl: 'https://link.amazon/B09u4jJBE',
-    mercadoLivreUrl: 'https://meli.la/1J3uSbp',
+    mercadoLivreUrl: 'https://meli.la/33PpCZZ',
   },
   {
     slug: 'philips-walita-ep4441',

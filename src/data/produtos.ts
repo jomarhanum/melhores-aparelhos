@@ -104,7 +104,7 @@ const dados: PortatilDados[] = [
       ],
     },
     amazonUrl: 'https://link.amazon/B075uq2Gd',
-    mercadoLivreUrl: 'https://meli.la/25Q9SWn',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
   {
     slug: 'hisense-ap-12cwbrnps01',
@@ -222,7 +222,7 @@ const dados: PortatilDados[] = [
       observacao: 'É o modelo da lista com mais avaliações de compradores.',
     },
     amazonUrl: 'https://link.amazon/B07jPirZw',
-    mercadoLivreUrl: 'https://meli.la/1YHf1PY',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
   {
     slug: 'philco-pac12000qf5',
@@ -274,7 +274,7 @@ const dados: PortatilDados[] = [
       ],
     },
     amazonUrl: 'https://link.amazon/B0fhkN9r9',
-    mercadoLivreUrl: 'https://meli.la/1H7eKPf',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
   {
     slug: 'gree-aovia-gpc10ap',
@@ -371,7 +371,7 @@ const dados: PortatilDados[] = [
       criticas: ['Adaptador de janela curto e sem fixação na esquadria', 'Ruído incomoda no começo'],
     },
     amazonUrl: 'https://link.amazon/B09gvsUCi',
-    mercadoLivreUrl: 'https://meli.la/2ewKzfZ',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
   {
     slug: 'lg-lp1419ivsm',
@@ -416,7 +416,7 @@ const dados: PortatilDados[] = [
       observacao: 'Ainda há poucas avaliações de compradores deste modelo nas lojas brasileiras.',
     },
     amazonUrl: 'https://link.amazon/B05HZP1Lz',
-    mercadoLivreUrl: 'https://meli.la/1y6VU7x',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
   {
     slug: 'rheem-rb1hp12k220',
@@ -512,7 +512,7 @@ const dados: PortatilDados[] = [
       observacao: 'Ainda há poucas avaliações nas lojas brasileiras.',
     },
     amazonUrl: 'https://link.amazon/B0hrAz5cA',
-    mercadoLivreUrl: 'https://meli.la/1Z6YYcF',
+    mercadoLivreUrl: 'https://meli.la/2GEcMPY',
   },
   {
     slug: 'rheem-rb1cc12k220',

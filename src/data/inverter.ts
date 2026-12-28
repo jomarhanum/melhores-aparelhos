@@ -105,7 +105,7 @@ const dados: InverterDados[] = [
     pros: ['Controle de consumo em níveis', 'Wi-Fi e voz integrados', '10 anos de garantia no compressor', 'Proteção contra picos'],
     contras: ['Não aquece', 'Versão 127 V tem código diferente: confira antes de comprar'],
     amazonUrl: 'https://link.amazon/B05YnxZCr',
-    mercadoLivreUrl: 'https://meli.la/2Hh59KT',
+    mercadoLivreUrl: 'https://meli.la/1SzvvqC',
   },
   {
     slug: 'samsung-windfree-ai-12000',
@@ -145,7 +145,7 @@ const dados: InverterDados[] = [
     pros: ['Conforto sem vento direto', 'Muito silencioso', 'Integração com vários assistentes', 'Limpeza automática'],
     contras: ['Evaporadora larga (82 cm)', 'Não aquece', 'Costuma custar mais que concorrentes de 12.000 BTUs'],
     amazonUrl: 'https://link.amazon/B0g3S8Ibh',
-    mercadoLivreUrl: 'https://meli.la/2zz5FnF',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
   {
     slug: 'gree-g-side-auto-12000',
@@ -267,7 +267,7 @@ const dados: InverterDados[] = [
     pros: ['Aquece e refrigera', 'Consumo baixo', 'Gás R-32', 'Serpentina de cobre'],
     contras: ['Garantia de apenas 12 meses', 'Wi-Fi não informado no anúncio', 'Rede de assistência menor que a das líderes'],
     amazonUrl: 'https://link.amazon/B03uFuG2Q',
-    mercadoLivreUrl: 'https://meli.la/1iqt5r7',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
   {
     slug: 'electrolux-color-adapt-12000',
@@ -429,7 +429,7 @@ const dados: InverterDados[] = [
       criticas: ['Condensadora barulhenta, segundo parte dos compradores', 'Preço alto'],
     },
     amazonUrl: 'https://link.amazon/B0bl4q9cj',
-    mercadoLivreUrl: 'https://meli.la/2LfjgrU',
+    mercadoLivreUrl: 'https://meli.la/2e3XsHG',
   },
 ];
 

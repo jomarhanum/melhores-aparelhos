@@ -240,7 +240,7 @@ const dados: MaquinaDados[] = [
       observacao: 'Tem centenas de avaliações na Amazon, com nota alta.',
     },
     amazonUrl: 'https://link.amazon/B00hv384l',
-    mercadoLivreUrl: 'https://meli.la/29MimGm',
+    mercadoLivreUrl: 'https://meli.la/216tNjX',
   },
   {
     slug: 'electrolux-led17',
@@ -458,7 +458,7 @@ const dados: MaquinaDados[] = [
       observacao: 'Tem mais de mil avaliações na Amazon, com nota alta.',
     },
     amazonUrl: 'https://link.amazon/B0aKEx1Fb',
-    mercadoLivreUrl: 'https://meli.la/1bUyA7W',
+    mercadoLivreUrl: null, // sem estoque no ML em 28/12/2026
   },
 ];
 

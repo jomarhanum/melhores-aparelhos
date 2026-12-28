@@ -60,7 +60,7 @@ const dados: CafeteiraEletricaDados[] = [
       observacao: 'Tem milhares de avaliações na Amazon, com nota 4,8. Um comprador sugere deixar a tampa e a jarra abertas depois de lavar para tirar o cheiro de plástico.',
     },
     amazonUrl: 'https://link.amazon/B08oeLH4w',
-    mercadoLivreUrl: 'https://meli.la/2YfDcua',
+    mercadoLivreUrl: 'https://meli.la/23rhnHE',
   },
   {
     slug: 'mondial-c-30-18x',
@@ -313,7 +313,7 @@ const dados: CafeteiraEletricaDados[] = [
       observacao: 'Tem mais de mil avaliações na Amazon, com nota 4,6.',
     },
     amazonUrl: 'https://link.amazon/B00fOX7HR',
-    mercadoLivreUrl: 'https://meli.la/1QNEVyD',
+    mercadoLivreUrl: 'https://meli.la/2YXJ5vU',
   },
   {
     slug: 'oster-ocaf300',
