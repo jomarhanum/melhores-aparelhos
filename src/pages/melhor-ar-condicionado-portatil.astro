@@ -7,10 +7,12 @@ import SigaMA from '../components/SigaMA.astro';
 import GuiasDaCategoria from '../components/GuiasDaCategoria.astro';
 import { produtos, fotoProduto } from '../data/produtos';
 import { site, author } from '../data/site';
+import { artigoPorUrl } from '../data/artigos.mjs';
 
-const publicado = '2026-10-19T09:00:00-03:00';
-const atualizado = '2026-10-19T09:00:00-03:00';
-const dataExibida = '19 de outubro de 2026';
+const meta = artigoPorUrl('/melhor-ar-condicionado-portatil/')!;
+const publicado = `${meta.publicado}T09:00:00-03:00`;
+const atualizado = `${meta.atualizado}T09:00:00-03:00`;
+const dataExibida = new Date(`${meta.atualizado}T12:00:00-03:00`).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
 
 const title = 'Melhor Ar-Condicionado Portátil 2026: 10 Modelos Comparados';
 const description =
