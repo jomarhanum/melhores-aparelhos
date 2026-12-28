@@ -7,7 +7,6 @@ import AuthorBox from '../components/AuthorBox.astro';
 import SigaMA from '../components/SigaMA.astro';
 import GuiasDaCategoria from '../components/GuiasDaCategoria.astro';
 import { cafeteiras } from '../data/cafeteira';
-import { fotoProduto } from '../data/tipos';
 import { site, author } from '../data/site';
 import { artigoPorUrl } from '../data/artigos.mjs';
 
@@ -77,7 +76,6 @@ const jsonLd = [
         model: x.modelo,
         url: `${pageUrl}#${x.slug}`,
         description: x.resumo,
-        image: `${site.url}${fotoProduto(x)}`,
         review: {
           '@type': 'Review',
           author: { '@type': 'Person', name: author.name },

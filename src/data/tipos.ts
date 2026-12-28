@@ -47,4 +47,5 @@ export const mercadoLivreLink = (p: Pick<Produto, 'mercadoLivreUrl' | 'busca'>):
     : p.mercadoLivreUrl ||
       `https://lista.mercadolivre.com.br/${encodeURIComponent(p.busca.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, '-'))}`;
 
-export const fotoProduto = (p: Pick<Produto, 'slug'>) => `/images/produtos/${p.slug}.webp`;
+/** Ilustração do tipo de aparelho (scripts/gerar-ilustracoes.mjs), não foto do modelo. O ?v= evita a imagem antiga do cache de 1 ano. */
+export const fotoProduto = (p: Pick<Produto, 'slug'>) => `/images/produtos/${p.slug}.webp?v=2`;

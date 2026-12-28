@@ -18,7 +18,7 @@ const top = cat
     <p class="qc-titulo">Vai comprar {cat.nome.toLowerCase()}? Os mais indicados no nosso comparativo:</p>
     {top.map((p) => (
       <div class="qc-item">
-        <img src={fotoProduto(p)} alt={p.nome} width="88" height="88" loading="lazy" decoding="async" />
+        <img src={fotoProduto(p)} alt="" width="88" height="88" loading="lazy" decoding="async" />
         <div class="qc-info">
           {p.selo && <span class="qc-selo">{p.selo}</span>}
           <strong>{p.nome}</strong>

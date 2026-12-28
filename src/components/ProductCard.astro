@@ -19,7 +19,8 @@ const specs = p.ficha;
 
   <div class="produto-grid">
     <figure class="produto-img">
-      <img src={fotoProduto(p)} alt={`${tipo} ${p.marca} ${p.modelo}`} width="600" height="600" loading={p.rank <= 1 ? 'eager' : 'lazy'} decoding="async" />
+      <img src={fotoProduto(p)} alt={`Ilustração: ${tipo.toLowerCase()}`} width="600" height="600" loading={p.rank <= 1 ? 'eager' : 'lazy'} decoding="async" />
+      <figcaption>Imagem ilustrativa</figcaption>
     </figure>
     <div>
       <p>{p.resumo}</p>

@@ -20,7 +20,7 @@ const p = buscarProduto(slug);
     <h3>{titulo ?? p.nome}</h3>
   </div>
   <div class="mini-grid">
-    <img src={fotoProduto(p)} alt={`${tipo} ${p.marca} ${p.modelo}`} width="600" height="600" loading="lazy" decoding="async" />
+    <img src={fotoProduto(p)} alt={`Ilustração: ${tipo.toLowerCase()}`} width="600" height="600" loading="lazy" decoding="async" />
     <div>
       <p>{destaque}</p>
       <ul class="mini-specs">{specs.map(([k, v]) => <li><span>{k}</span><strong>{v}</strong></li>)}</ul>

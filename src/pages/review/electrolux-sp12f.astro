@@ -22,7 +22,6 @@ const jsonLd = [{
   name: p.nome,
   brand: { '@type': 'Brand', name: p.marca },
   model: p.modelo,
-  image: `${site.url}${fotoProduto(p)}`,
   description: p.resumo,
   url: pageUrl,
   review: {
@@ -43,7 +42,7 @@ const specs: [string, string][] = [
 ---
 <Artigo faq={faq} jsonLd={jsonLd} relacionados={['/melhor-ar-condicionado-portatil/', '/melhor-ar-condicionado-portatil-silencioso/', '/guias/quantos-btus-preciso/', '/guias/como-instalar-ar-condicionado-portatil/']}>
   <div class="veredito">
-    <img src={fotoProduto(p)} alt="Ar-condicionado portátil Electrolux SP12F 12.000 BTUs" width="600" height="600" fetchpriority="high" />
+    <img src={fotoProduto(p)} alt="Ilustração de um ar-condicionado portátil" width="600" height="600" fetchpriority="high" />
     <div>
       <p class="v-tit">Veredito</p>
       <p class="v-nota"><strong>{p.nota.toLocaleString('pt-BR')}</strong>/10</p>

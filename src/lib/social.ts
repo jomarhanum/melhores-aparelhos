@@ -81,9 +81,9 @@ const pilula = (texto: string, x: number, y: number, fundoCor: string, cor: stri
 };
 const site = (y = 1222) => pilula('melhoresaparelhos.com.br', W / 2, y, 'rgba(255,255,255,.16)', '#fff', 28, 'middle');
 
-/** Foto do produto (WebP do site) encaixada numa caixa, como PNG embutido no SVG. */
+/** Ilustração do aparelho (WebP do site) encaixada numa caixa, como PNG embutido no SVG. */
 async function foto(caminho: string, w: number, h: number, x: number, y: number) {
-  const buf = await sharp(join(raiz, 'public', caminho)).resize(w, h, { fit: 'contain', background: '#ffffff' }).png().toBuffer();
+  const buf = await sharp(join(raiz, 'public', caminho.split('?')[0])).resize(w, h, { fit: 'contain', background: '#ffffff' }).png().toBuffer();
   return `<image x="${x}" y="${y}" width="${w}" height="${h}" href="data:image/png;base64,${buf.toString('base64')}"/>`;
 }
 
@@ -103,16 +103,18 @@ async function capa(a: Artigo, ranking: Produto[]) {
   y += 32 + (r.linhas.length - 1) * 32 * 1.32 + 44;
   const topo = Math.round(y), base = 1180, alt = base - topo;
   if (ranking.length >= 4) {
-    const g = 20, cw = (maxW - g) / 2, ch = (alt - g) / 2;
-    for (let i = 0; i < 4; i++) {
-      const p = ranking[i], cx = M + (i % 2) * (cw + g), cy = topo + Math.floor(i / 2) * (ch + g);
-      partes.push(`<rect x="${cx}" y="${cy}" width="${cw}" height="${ch}" rx="26" fill="#fff" filter="url(#s)"/>`);
-      const fh = Math.max(80, ch - 110);
-      partes.push(await foto(fotoProduto(p), Math.round(cw - 60), Math.round(fh), Math.round(cx + 30), Math.round(cy + 22)));
-      partes.push(`<text x="${cx + cw / 2}" y="${cy + ch - 56}" text-anchor="middle" font-family="Figtree" font-size="22" font-weight="800" letter-spacing="1.5" fill="#0b5cab">${esc((p.selo || `Nº ${p.rank} no ranking`).toUpperCase())}</text>`);
-      const n = quebra(nomeCurto(p), 25, 800, cw - 40, 1);
-      partes.push(textoSvg(n.linhas, cx + cw / 2, cy + ch - 22, 25, 800, '#1b2430', 1.1, 'middle'));
-    }
+    // Um cartão só: a ilustração do aparelho à esquerda e os 4 primeiros à direita.
+    const lado = 340, xl = M + lado + 60, wl = maxW - lado - 90, passo = (alt - 40) / 4;
+    partes.push(`<rect x="${M}" y="${topo}" width="${maxW}" height="${alt}" rx="30" fill="#fff" filter="url(#s)"/>`);
+    partes.push(await foto(fotoProduto(ranking[0]), lado, Math.min(lado, alt - 60), M + 24, Math.round(topo + (alt - Math.min(lado, alt - 60)) / 2)));
+    ranking.forEach((p, i) => {
+      const meio = topo + 20 + passo * (i + 0.5);
+      if (i) partes.push(`<rect x="${xl}" y="${Math.round(meio - passo / 2)}" width="${wl}" height="2" fill="#dbe6f1"/>`);
+      partes.push(`<circle cx="${xl + 30}" cy="${meio}" r="30" fill="#ffd84d"/><text x="${xl + 30}" y="${meio + 10}" text-anchor="middle" font-family="Figtree" font-size="28" font-weight="800" fill="#3a2a00">${p.rank}º</text>`);
+      const selo = quebra((p.selo || `Nº ${p.rank} no ranking`).toUpperCase(), 21, 800, wl - 110, 1);
+      partes.push(textoSvg(selo.linhas, xl + 80, meio - 10, 21, 800, '#0b5cab'));
+      partes.push(textoSvg(quebra(nomeCurto(p), 28, 800, wl - 80, 1).linhas, xl + 80, meio + 24, 28, 800, '#1b2430'));
+    });
   } else {
     partes.push(`<rect x="${M}" y="${topo}" width="${maxW}" height="${alt}" rx="30" fill="#fff" filter="url(#s)"/>`);
     if (a.imagem) partes.push(await foto(a.imagem, maxW - 120, alt - 80, M + 60, topo + 40));
@@ -128,6 +130,7 @@ async function slideProduto(a: Artigo, p: Produto) {
   if (p.selo) partes.push(pilula(p.selo.toUpperCase(), M + 136, 190, 'rgba(255,255,255,.16)', '#fff', 22));
   partes.push(`<rect x="${M}" y="300" width="${maxW}" height="520" rx="30" fill="#fff" filter="url(#s)"/>`);
   partes.push(await foto(fotoProduto(p), maxW - 120, 440, M + 60, 340));
+  partes.push(`<text x="${W - M - 28}" y="796" text-anchor="end" font-family="Figtree" font-size="22" font-weight="500" fill="#5b6b7c">Imagem ilustrativa</text>`);
   const n = quebra(p.nome, 52, 800, maxW, 2);
   let y = 900;
   partes.push(textoSvg(n.linhas, M, y, 52, 800, '#fff', 1.1));

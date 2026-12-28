@@ -6,7 +6,8 @@ Blog de reviews (Astro, estático) — https://melhoresaparelhos.com.br
 - `npm run dev` — ambiente local
 - `npm run build` — gera `dist/`
 - `npm run og` — regenera favicons e imagem de compartilhamento
-- `node scripts/otimizar-produtos.mjs <pasta>` — converte fotos de produto para WebP em `public/images/produtos/`
+- `node scripts/gerar-ilustracoes.mjs` — desenha as ilustrações próprias por tipo de aparelho em `public/images/produtos/` (rodar ao incluir produto)
+- `node scripts/otimizar-produtos.mjs <pasta>` — converte fotos **autorizadas pela marca** para WebP (incluir o slug em `AUTORIZADAS` no gerar-ilustracoes)
 - `npm run indexnow` — depois do build e do deploy, avisa Bing/Yandex (IndexNow) das páginas novas ou alteradas (compara o `lastmod` do sitemap com `indexnow-estado.json`). `-- --todas` reenvia tudo.
 
 - `node scripts/virar-ano.mjs 2026 2027` — mostra onde o ano "de vitrine" (títulos, H1, descrições) seria trocado; com `--gravar`, troca e atualiza a data dos comparativos. Rodar na última semana de dezembro.
@@ -40,6 +41,6 @@ Preencha `amazonUrl` e `mercadoLivreUrl` de cada produto no arquivo da categoria
 3. Adicione a categoria em `src/data/categorias.mjs` e o item no menu (`src/data/site.ts`).
 4. Crie o hub `src/pages/melhor-airfryer.astro` (copie `melhor-ar-condicionado-inverter.astro`) e registre-o em `artigos.mjs` com `secao: 'airfryer'`.
 5. Artigos de apoio usam o layout `Artigo.astro` e precisam estar em `artigos.mjs`.
-6. Fotos em `public/images/produtos/<slug>.webp` e fotos do hub em `astro.config.mjs` (`fotosDoHub`).
+6. Imagem: rodar `node scripts/gerar-ilustracoes.mjs`. Não usar fotos de lojas (Amazon, Mercado Livre etc.).
 
 Desenvolvido por [JH Online Solutions](https://jhonlinesolutions.com.br).
