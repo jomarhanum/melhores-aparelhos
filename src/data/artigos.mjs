@@ -335,7 +335,7 @@ artigos.push(
     categoria: 'Comparativo',
     secao: 'forno-embutir',
     publicado: '2026-10-20',
-    atualizado: '2026-10-27',
+    atualizado: '2026-12-28',
     imagem: '/images/produtos/electrolux-oe8ea.webp',
     resumo: 'Electrolux, Brastemp, Fischer, Panasonic, Consul, Continental e Mueller lado a lado: qual forno de embutir comprar.',
     minutos: 15,
