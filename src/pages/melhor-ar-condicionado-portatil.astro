@@ -1,5 +1,6 @@
 ---
 import ComoAvaliamos from '../components/ComoAvaliamos.astro';
+import RespostaRapida from '../components/RespostaRapida.astro';
 import Base from '../layouts/Base.astro';
 import ProductCard from '../components/ProductCard.astro';
 import ShareButtons from '../components/ShareButtons.astro';
@@ -167,11 +168,7 @@ const jsonLd = [
 
     <div class="caixa resposta">
       <p class="caixa-tit">⚡ Resposta rápida: os melhores de 2026</p>
-      <ol class="lista-destaques">
-        {destaques.map((d) => (
-          <li><strong>{d.rotulo}:</strong> <a href={`#${d.p.slug}`}>{d.p.nome}</a></li>
-        ))}
-      </ol>
+      <RespostaRapida itens={destaques.map((d) => ({ rotulo: d.rotulo, x: d.p }))} />
     </div>
 
     <nav class="caixa sumario" aria-label="Sumário">
@@ -368,7 +365,6 @@ const jsonLd = [
 <style>
   .artigo { padding-top: 28px; }
   .resposta { background: var(--azul-claro); border-color: #bcd7f3; }
-  .lista-destaques { padding-left: 1.2rem; margin: 0; }
   .nota-preco { font-size: .92rem; color: var(--texto-2); }
   .tab-btu { min-width: 0; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

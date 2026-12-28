@@ -1,0 +1,38 @@
+---
+// Lista "Resposta rápida" dos rankings: cada destaque com link para a análise e botões de loja.
+// Sem preço nos botões: a Amazon só permite exibir preço vindo da API dela.
+import { amazonLink, mercadoLivreLink, type Produto } from '../data/tipos';
+
+interface Props {
+  itens: { rotulo: string; x: Produto }[];
+}
+const { itens } = Astro.props;
+---
+<ol class="resposta-rapida">
+  {itens.map(({ rotulo, x }) => (
+    <li>
+      <div class="rr-item">
+        <span class="rr-texto"><strong>{rotulo}:</strong> <a href={`#${x.slug}`}>{x.nome}</a></span>
+        <span class="rr-botoes">
+          {amazonLink(x) && <a class="btn btn-amazon btn-sm" href={amazonLink(x)!} target="_blank" rel="sponsored nofollow noopener" aria-label={`Ver preço de ${x.nome} na Amazon`} data-loja="amazon" data-produto={x.slug} data-posicao={x.rank}>Ver preço na Amazon</a>}
+          {mercadoLivreLink(x) && <a class="btn btn-ml btn-sm" href={mercadoLivreLink(x)!} target="_blank" rel="sponsored nofollow noopener" aria-label={`Ver preço de ${x.nome} no Mercado Livre`} data-loja="mercadolivre" data-produto={x.slug} data-posicao={x.rank}>Mercado Livre</a>}
+        </span>
+      </div>
+    </li>
+  ))}
+</ol>
+
+<style>
+  .resposta-rapida { padding-left: 1.2rem; margin: 0; }
+  .resposta-rapida li { margin: 0; padding: 10px 0; }
+  .resposta-rapida li + li { border-top: 1px solid var(--borda); }
+  .rr-item { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; }
+  .rr-texto { min-width: 0; line-height: 1.4; }
+  .rr-botoes { display: flex; gap: 8px; flex-shrink: 0; }
+  .rr-botoes .btn { padding: 9px 12px; font-size: .88rem; white-space: nowrap; }
+  @media (max-width: 760px) {
+    .rr-item { flex-direction: column; align-items: stretch; }
+    .rr-botoes { flex-wrap: wrap; gap: 6px; margin-left: -1.2rem; }
+    .rr-botoes .btn { flex: 1 1 auto; padding: 10px 8px; font-size: .84rem; }
+  }
+</style>
