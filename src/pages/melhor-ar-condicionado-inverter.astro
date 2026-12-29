@@ -21,7 +21,7 @@ const pageUrl = `${site.url}${meta.url}`;
 const p = (slug: string) => inverters.find((x) => x.slug === slug)!;
 
 const faq = [
-  { q: 'Qual o melhor ar-condicionado inverter de 2026?', a: 'Para a maioria das pessoas, o Midea AI Ecomaster é a melhor escolha: tem Wi-Fi, comando de voz, consumo anual baixo e 10 anos de garantia no compressor. Para quem precisa de 12.000 BTUs, o LG Dual Inverter AI Voice é o mais completo.' },
+  { q: 'Qual o melhor ar-condicionado inverter de 2027?', a: 'Para a maioria das pessoas, o Midea AI Ecomaster é a melhor escolha: tem Wi-Fi, comando de voz, consumo anual baixo e 10 anos de garantia no compressor. Para quem precisa de 12.000 BTUs, o LG Dual Inverter AI Voice é o mais completo.' },
   { q: 'Ar-condicionado inverter economiza quanto?', a: 'Os fabricantes falam em economia de 30% a 70% em relação ao convencional, dependendo do modelo e do uso. A economia é maior quando o aparelho fica ligado muitas horas por dia, porque o compressor inverter reduz a velocidade em vez de ficar ligando e desligando.' },
   { q: 'Quantos BTUs eu preciso?', a: 'Como regra geral, use 600 BTUs por m² e some 600 para cada pessoa a mais e cada aparelho que esquenta. Na prática: até 12 m² → 9.000 BTUs; até 18 m² → 12.000 BTUs; até 25 m² → 18.000 BTUs. Sol forte à tarde pede a faixa de cima.' },
   { q: 'Ar-condicionado inverter pode ser instalado por qualquer pessoa?', a: 'Não é recomendado. A instalação de um split envolve tubulação de cobre, vácuo, carga de gás e parte elétrica. Vários fabricantes só mantêm a garantia, principalmente a estendida do compressor, se a instalação for feita por técnico credenciado.' },
@@ -65,7 +65,7 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Melhores ar-condicionados inverter de 2026',
+    name: 'Melhores ar-condicionados inverter de 2027',
     numberOfItems: inverters.length,
     itemListElement: inverters.map((x) => ({
       '@type': 'ListItem',
@@ -91,7 +91,7 @@ const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo dos melhores ar-condicionados inverter de 2026">
+<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo dos melhores ar-condicionados inverter de 2027">
   <section class="hero">
     <div class="leitura">
       <nav class="migalhas" aria-label="Você está em">
@@ -113,13 +113,13 @@ const jsonLd = [
   <div class="leitura artigo">
     <p class="aviso-afiliado" data-pagefind-ignore><strong>Transparência:</strong> este artigo tem links de afiliado da Amazon e do Mercado Livre. Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas. Também recebo comissão do Mercado Livre. Você não paga nada a mais por isso. Isso não muda a nossa opinião. <a href="/divulgacao-de-afiliados/">Saiba mais</a>.</p>
 
-    <p>Se você vai instalar um ar-condicionado em casa para usar todos os dias, o <strong>split inverter</strong> é a escolha certa em 2026. Ele gela mais rápido, faz menos barulho e, principalmente, <strong>gasta bem menos energia</strong> que os modelos convencionais.</p>
-    <p>Mas com dezenas de marcas e siglas como IDRS, R-32 e Procel, escolher não é simples. Reunimos aqui os <strong>10 melhores ar-condicionados inverter de 2026</strong>, com a ficha técnica de cada um explicada em linguagem simples.</p>
+    <p>Se você vai instalar um ar-condicionado em casa para usar todos os dias, o <strong>split inverter</strong> é a escolha certa em 2027. Ele gela mais rápido, faz menos barulho e, principalmente, <strong>gasta bem menos energia</strong> que os modelos convencionais.</p>
+    <p>Mas com dezenas de marcas e siglas como IDRS, R-32 e Procel, escolher não é simples. Reunimos aqui os <strong>10 melhores ar-condicionados inverter de 2027</strong>, com a ficha técnica de cada um explicada em linguagem simples.</p>
 
     <ComoAvaliamos />
 
     <div class="caixa resposta">
-      <p class="caixa-tit">⚡ Resposta rápida: os melhores de 2026</p>
+      <p class="caixa-tit">⚡ Resposta rápida: os melhores de 2027</p>
       <RespostaRapida itens={destaques} />
     </div>
 
@@ -144,7 +144,7 @@ const jsonLd = [
   <div class="wrap">
     <div class="tabela-wrap">
       <table>
-        <caption class="sr-only">Comparativo dos 10 melhores ar-condicionados inverter de 2026</caption>
+        <caption class="sr-only">Comparativo dos 10 melhores ar-condicionados inverter de 2027</caption>
         <thead><tr><th>#</th><th>Modelo</th><th>BTUs</th><th>Ciclo</th><th>Wi-Fi</th><th>Gás</th><th>Eficiência</th><th>Garantia do compressor</th></tr></thead>
         <tbody>
           {inverters.map((x) => (
@@ -206,7 +206,7 @@ const jsonLd = [
       <li><strong>Sem vento direto:</strong> o WindFree da Samsung é o diferencial para quem não suporta vento gelado no corpo.</li>
     </ul>
 
-    <h2 id="ranking">Os 10 melhores ar-condicionados inverter de 2026</h2>
+    <h2 id="ranking">Os 10 melhores ar-condicionados inverter de 2027</h2>
     <p>Análise completa de cada modelo, do 1º ao 10º lugar, com ficha técnica, benefícios e o quadro de prós e contras.</p>
 
     {inverters.map((x) => <ProductCard p={x} tipo="Ar-condicionado split inverter" />)}
@@ -240,7 +240,7 @@ const jsonLd = [
           </tbody>
         </table>
       </div>
-      <p>Mora de aluguel ou o condomínio não permite unidade externa? Veja os <a href="/melhor-ar-condicionado-portatil/">10 melhores ar-condicionados portáteis de 2026</a>.</p>
+      <p>Mora de aluguel ou o condomínio não permite unidade externa? Veja os <a href="/melhor-ar-condicionado-portatil/">10 melhores ar-condicionados portáteis de 2027</a>.</p>
 
       <h2 id="marcas">E qual a melhor marca?</h2>
       <p>Não existe uma única resposta. A Daikin é referência em durabilidade, a LG e a Samsung em tecnologia, a Gree em garantia, a Midea em custo-benefício e a Elgin em preço e peças. Compare todas em <a href="/melhores-marcas-de-ar-condicionado/">melhores marcas de ar-condicionado</a>.</p>

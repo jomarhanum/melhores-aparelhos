@@ -8,7 +8,7 @@ import { site, author } from '../data/site';
 const faq = [
   { q: 'Ar-condicionado de 9.000 BTUs serve para quantos m²?', a: 'Para cômodos de até cerca de 12 m² com duas pessoas e uma TV, como a maioria dos quartos. Sem sol forte e com uma pessoa, pode atender até cerca de 15 m².' },
   { q: '9.000 BTUs gela bem?', a: 'Gela bem quando o cômodo está dentro da faixa recomendada. Em quartos maiores ou muito ensolarados, o aparelho trabalha no limite e gasta mais. Nesse caso, prefira 12.000 BTUs.' },
-  { q: 'Qual o melhor ar-condicionado 9.000 BTUs de 2026?', a: 'O Midea AI Ecomaster é o melhor do nosso ranking: Wi-Fi, comando de voz, consumo anual de 276,3 kWh e 10 anos de garantia no compressor. O Elgin Eco III é o mais em conta.' },
+  { q: 'Qual o melhor ar-condicionado 9.000 BTUs de 2027?', a: 'O Midea AI Ecomaster é o melhor do nosso ranking: Wi-Fi, comando de voz, consumo anual de 276,3 kWh e 10 anos de garantia no compressor. O Elgin Eco III é o mais em conta.' },
   { q: 'Existe 9.000 BTUs quente e frio?', a: 'Sim. Na nossa lista, dois são quente e frio: o Elgin Eco III, o mais em conta, e o Electrolux Color Adapt, com tripla filtragem.' },
   { q: 'Ar-condicionado 9.000 BTUs é 110 V ou 220 V?', a: 'Os três modelos do nosso ranking são 220 V. Se a sua casa só tem 127 V no ponto, será preciso puxar um circuito 220 V até o local. Peça esse serviço ao eletricista junto com a instalação.' },
   { q: 'Quanto gasta um ar-condicionado de 9.000 BTUs por mês?', a: 'Depende das horas de uso e da sua tarifa. Pela etiqueta, o Midea AI Ecomaster consome 276,3 kWh por ano no padrão de teste do Inmetro, cerca de 23 kWh por mês. Usado todas as noites no verão, o gasto real tende a ser maior. Veja a conta passo a passo na página.' },
@@ -21,7 +21,7 @@ const pageUrl = `${site.url}/melhor-ar-condicionado-9000-btus/`;
 const jsonLd = [{
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Melhores ar-condicionados 9.000 BTUs de 2026',
+  name: 'Melhores ar-condicionados 9.000 BTUs de 2027',
   itemListElement: de9.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${pageUrl}#mini-${p.slug}`, name: p.nome })),
 }];
 const destaques: Record<string, string> = {
@@ -32,7 +32,7 @@ const destaques: Record<string, string> = {
 const largura = (p: (typeof de9)[number]) => p.evaporadora?.split(' ')[0] ? `${p.evaporadora.split(' ')[0]} cm` : '—';
 ---
 <Artigo faq={faq} jsonLd={jsonLd} relacionados={['/melhor-ar-condicionado-inverter/', '/melhor-ar-condicionado-12000-btus/', '/guias/quantos-btus-preciso/', '/guias/selo-procel-e-consumo-ar-condicionado/']}>
-  <p>Para a maioria dos quartos, o ar-condicionado de <strong>9.000 BTUs</strong> é a medida certa: gela bem, ocupa pouco espaço e gasta menos que os modelos maiores. Estes são os melhores modelos inverter dessa capacidade no nosso <a href="/melhor-ar-condicionado-inverter/">ranking de 2026</a>, com a conta de quanto gastam, as medidas e o que muda entre eles.</p>
+  <p>Para a maioria dos quartos, o ar-condicionado de <strong>9.000 BTUs</strong> é a medida certa: gela bem, ocupa pouco espaço e gasta menos que os modelos maiores. Estes são os melhores modelos inverter dessa capacidade no nosso <a href="/melhor-ar-condicionado-inverter/">ranking de 2027</a>, com a conta de quanto gastam, as medidas e o que muda entre eles.</p>
 
   <ComoAvaliamos criterios="/melhor-ar-condicionado-inverter/#metodologia" />
 
@@ -112,7 +112,7 @@ const largura = (p: (typeof de9)[number]) => p.evaporadora?.split(' ')[0] ? `${p
   <p>O passo a passo e os custos estão no guia de <a href="/guias/instalacao-ar-condicionado-split/">instalação de ar-condicionado split</a>.</p>
 
   <h2>9.000 BTUs split ou portátil?</h2>
-  <p>Se você não pode instalar um split (aluguel, condomínio, fachada), o portátil de 10.000 BTUs é a alternativa sem obra para quartos pequenos. Ele gasta mais e faz mais barulho, mas dispensa instalador. Veja o <a href="/melhor-ar-condicionado-portatil/#gree-aovia-gpc10ap">Gree Aovia 10.000 BTUs</a> e os <a href="/melhor-ar-condicionado-portatil/">melhores portáteis de 2026</a>.</p>
+  <p>Se você não pode instalar um split (aluguel, condomínio, fachada), o portátil de 10.000 BTUs é a alternativa sem obra para quartos pequenos. Ele gasta mais e faz mais barulho, mas dispensa instalador. Veja o <a href="/melhor-ar-condicionado-portatil/#gree-aovia-gpc10ap">Gree Aovia 10.000 BTUs</a> e os <a href="/melhor-ar-condicionado-portatil/">melhores portáteis de 2027</a>.</p>
 
   <h2 id="dicas">Dicas para o quarto</h2>
   <ul>

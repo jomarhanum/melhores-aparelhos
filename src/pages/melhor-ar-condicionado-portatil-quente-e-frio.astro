@@ -11,7 +11,7 @@ import { site, author } from '../data/site';
 // KaBuM! smart AC700: 12.000 BTUs, 4 em 1, gás R32, a partir de 48 dB, 28,9 kg, controle por app, 127 V ou 220 V
 // (ficha da Amazon; a KaBuM não publica ficha completa). Custos com R$ 0,90/kWh, a mesma convenção do guia de consumo.
 const faq = [
-  { q: 'Qual o melhor ar-condicionado portátil quente e frio de 2026?', a: 'Pelo nosso ranking, o Philco PAC12000QF5 é a melhor escolha pelo custo-benefício e pela autoevaporação, que dispensa esvaziar água. Para cômodos maiores e menor consumo, o EOS Slim Inverter EAP14IQF, de 14.000 BTUs, é o mais completo.' },
+  { q: 'Qual o melhor ar-condicionado portátil quente e frio de 2027?', a: 'Pelo nosso ranking, o Philco PAC12000QF5 é a melhor escolha pelo custo-benefício e pela autoevaporação, que dispensa esvaziar água. Para cômodos maiores e menor consumo, o EOS Slim Inverter EAP14IQF, de 14.000 BTUs, é o mais completo.' },
   { q: 'Ar-condicionado portátil quente e frio esquenta bem?', a: 'Esquenta bem cômodos pequenos e médios dentro da faixa de m² do aparelho. Ele funciona como bomba de calor, que costuma ser mais eficiente que um aquecedor elétrico de resistência. Em frio muito intenso, porém, o rendimento de qualquer bomba de calor cai.' },
   { q: 'No modo aquecer precisa da mangueira na janela?', a: 'Sim. No aquecimento, o aparelho joga o ar frio para fora pela mesma mangueira. Sem ela, o frio volta para dentro e o aquecimento não funciona. Em vários modelos também é preciso ligar o dreno no modo aquecer.' },
   { q: 'Quanto gasta um portátil quente e frio no inverno?', a: 'No pior cenário, com o compressor ligado direto, um modelo de 1.200 W usado 8 horas por dia consome cerca de 288 kWh por mês, ou cerca de R$ 259 com tarifa de R$ 0,90 por kWh. Na prática gasta menos, porque o compressor desliga quando o cômodo chega à temperatura.' },
@@ -26,7 +26,7 @@ const pageUrl = `${site.url}/melhor-ar-condicionado-portatil-quente-e-frio/`;
 const jsonLd = [{
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'Melhores ar-condicionados portáteis quente e frio de 2026',
+  name: 'Melhores ar-condicionados portáteis quente e frio de 2027',
   itemListElement: quentes.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: `${pageUrl}#mini-${p.slug}`, name: p.nome })),
 }];
 const buscaAmazon = (q: string) => `https://www.amazon.com.br/s?k=${encodeURIComponent(q)}&tag=${AMAZON_TAG}`;

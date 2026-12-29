@@ -21,7 +21,7 @@ const pageUrl = `${site.url}${meta.url}`;
 const v = (slug: string) => ventiladores.find((x) => x.slug === slug)!;
 
 const faq = [
-  { q: 'Qual o melhor ventilador de teto de 2026?', a: 'Para a maioria das pessoas, o Arno Ultimate VX13: 6 velocidades, controle remoto com timer, modo exaustor, bivolt e indicado para até 25 m². Para gastar o mínimo de energia, o Ventisol Aires Inverter consome só 30 W.' },
+  { q: 'Qual o melhor ventilador de teto de 2027?', a: 'Para a maioria das pessoas, o Arno Ultimate VX13: 6 velocidades, controle remoto com timer, modo exaustor, bivolt e indicado para até 25 m². Para gastar o mínimo de energia, o Ventisol Aires Inverter consome só 30 W.' },
   { q: 'Ventilador de teto inverter vale a pena?', a: 'Para quem usa muitas horas por dia, sim: os modelos inverter da lista consomem cerca de 30 W, contra 130 W a 150 W dos comuns, e costumam ser mais silenciosos.' },
   { q: 'Qual o tamanho ideal de ventilador de teto?', a: 'Siga a área indicada pelo fabricante. Modelos com cerca de 100 cm de diâmetro atendem cômodos de até 20 a 25 m²; modelos menores, de cerca de 90 cm, ficam melhor em quartos.' },
   { q: 'Ventilador de teto com 3 ou 4 pás?', a: 'O número de pás importa menos que o diâmetro, a potência e o desenho das pás. Modelos de 3 pás costumam girar mais rápido; os de 4 pás, como o Venti-Delta New Zeta, priorizam o visual decorativo.' },
@@ -64,7 +64,7 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Melhores ventiladores de teto de 2026',
+    name: 'Melhores ventiladores de teto de 2027',
     numberOfItems: ventiladores.length,
     itemListElement: ventiladores.map((x) => ({
       '@type': 'ListItem',
@@ -90,7 +90,7 @@ const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })) },
 ];
 ---
-<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo dos melhores ventiladores de teto de 2026">
+<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo dos melhores ventiladores de teto de 2027">
   <section class="hero">
     <div class="leitura">
       <nav class="migalhas" aria-label="Você está em">
@@ -112,13 +112,13 @@ const jsonLd = [
   <div class="leitura artigo">
     <p class="aviso-afiliado" data-pagefind-ignore><strong>Transparência:</strong> este artigo tem links de afiliado da Amazon e do Mercado Livre. Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas. Também recebo comissão do Mercado Livre. Você não paga nada a mais por isso. Isso não muda a nossa opinião. <a href="/divulgacao-de-afiliados/">Saiba mais</a>.</p>
 
-    <p>O ventilador de teto é o jeito mais barato de enfrentar o calor: custa pouco, gasta pouquíssima energia e ventila o cômodo inteiro sem ocupar espaço. Os modelos <strong>inverter</strong> de 2026 consomem só <strong>30 W</strong>, menos que muitas lâmpadas antigas.</p>
-    <p>Mas há muita diferença entre os modelos: potência, número de velocidades, controle remoto, tipo de luz e tamanho do cômodo. Reunimos os <strong>10 melhores de 2026</strong> e explicamos tudo em linguagem simples.</p>
+    <p>O ventilador de teto é o jeito mais barato de enfrentar o calor: custa pouco, gasta pouquíssima energia e ventila o cômodo inteiro sem ocupar espaço. Os modelos <strong>inverter</strong> de 2027 consomem só <strong>30 W</strong>, menos que muitas lâmpadas antigas.</p>
+    <p>Mas há muita diferença entre os modelos: potência, número de velocidades, controle remoto, tipo de luz e tamanho do cômodo. Reunimos os <strong>10 melhores de 2027</strong> e explicamos tudo em linguagem simples.</p>
 
     <ComoAvaliamos />
 
     <div class="caixa resposta">
-      <p class="caixa-tit">⚡ Resposta rápida: os melhores de 2026</p>
+      <p class="caixa-tit">⚡ Resposta rápida: os melhores de 2027</p>
       <RespostaRapida itens={destaques} />
     </div>
 
@@ -142,7 +142,7 @@ const jsonLd = [
   <div class="wrap">
     <div class="tabela-wrap">
       <table>
-        <caption class="sr-only">Comparativo dos 10 melhores ventiladores de teto de 2026</caption>
+        <caption class="sr-only">Comparativo dos 10 melhores ventiladores de teto de 2027</caption>
         <thead><tr><th>#</th><th>Modelo</th><th>Motor</th><th>Potência</th><th>Velocidades</th><th>Controle remoto</th><th>Voltagem</th></tr></thead>
         <tbody>
           {ventiladores.map((x) => (
@@ -183,7 +183,7 @@ const jsonLd = [
     <h3>5. Voltagem e extras</h3>
     <p>Vários modelos são <strong>bivolt</strong>; outros vêm em versões separadas de 127 V e 220 V. Extras que fazem diferença: <strong>modo exaustor</strong> (inverte o giro para renovar o ar), <strong>timer</strong> e <strong>modo dormir</strong>.</p>
 
-    <h2 id="ranking">Os 10 melhores ventiladores de teto de 2026</h2>
+    <h2 id="ranking">Os 10 melhores ventiladores de teto de 2027</h2>
     <p>Análise completa de cada modelo, do 1º ao 10º lugar, com ficha técnica, benefícios e o quadro de prós e contras.</p>
 
     {ventiladores.map((x) => <ProductCard p={x} tipo="Ventilador de teto" />)}

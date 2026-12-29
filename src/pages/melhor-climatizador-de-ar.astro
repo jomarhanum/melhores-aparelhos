@@ -21,7 +21,7 @@ const pageUrl = `${site.url}${meta.url}`;
 const c = (slug: string) => climatizadores.find((x) => x.slug === slug)!;
 
 const faq = [
-  { q: 'Qual o melhor climatizador de ar de 2026?', a: 'Para quarto e escritório, o Midea Liva AKAF2: silencioso, com 60 W, controle remoto, timer e nota 4,8 no Mercado Livre. Para quem quer mais horas sem reabastecer, o Ventisol Clin 16, com reservatório de 16 litros e mais de 33 mil avaliações.' },
+  { q: 'Qual o melhor climatizador de ar de 2027?', a: 'Para quarto e escritório, o Midea Liva AKAF2: silencioso, com 60 W, controle remoto, timer e nota 4,8 no Mercado Livre. Para quem quer mais horas sem reabastecer, o Ventisol Clin 16, com reservatório de 16 litros e mais de 33 mil avaliações.' },
   { q: 'Climatizador gela como ar-condicionado?', a: 'Não. O climatizador resfria o ar pela evaporação da água e baixa a sensação de calor em alguns graus, sobretudo em clima seco. O ar-condicionado retira o calor do cômodo e controla a temperatura de verdade. Em dias úmidos, o climatizador refresca pouco.' },
   { q: 'Climatizador funciona em lugar úmido?', a: 'Funciona mal. Quanto mais úmido o ar, menos água evapora e menor o resfriamento. Em cidades litorâneas e dias abafados, ele vira um ventilador com um pouco de umidade. Nessas condições, o ideal é usar com janela ou porta entreaberta, ou preferir um ar-condicionado.' },
   { q: 'Precisa colocar gelo no climatizador?', a: 'Não é obrigatório, mas ajuda. O gelo ou as bolsas de gel esfriam a água do reservatório e deixam o ar mais fresco nas primeiras horas. Sem gelo, ele continua resfriando pela evaporação.' },
@@ -64,7 +64,7 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Melhores climatizadores de ar de 2026',
+    name: 'Melhores climatizadores de ar de 2027',
     numberOfItems: climatizadores.length,
     itemListElement: climatizadores.map((x) => ({
       '@type': 'ListItem',
@@ -90,7 +90,7 @@ const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })) },
 ];
 ---
-<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo dos melhores climatizadores de ar de 2026">
+<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo dos melhores climatizadores de ar de 2027">
   <section class="hero">
     <div class="leitura">
       <nav class="migalhas" aria-label="Você está em">
@@ -118,7 +118,7 @@ const jsonLd = [
     <ComoAvaliamos />
 
     <div class="caixa resposta">
-      <p class="caixa-tit">⚡ Resposta rápida: os melhores de 2026</p>
+      <p class="caixa-tit">⚡ Resposta rápida: os melhores de 2027</p>
       <RespostaRapida itens={destaques} />
     </div>
 
@@ -143,7 +143,7 @@ const jsonLd = [
   <div class="wrap">
     <div class="tabela-wrap">
       <table>
-        <caption class="sr-only">Comparativo dos 8 melhores climatizadores de ar de 2026</caption>
+        <caption class="sr-only">Comparativo dos 8 melhores climatizadores de ar de 2027</caption>
         <thead><tr><th>#</th><th>Modelo</th><th>Reservatório</th><th>Potência</th><th>Controle remoto</th><th>Timer</th><th>Nota no Mercado Livre</th></tr></thead>
         <tbody>
           {climatizadores.map((x) => (
@@ -185,7 +185,7 @@ const jsonLd = [
     <h3>5. Gelo, filtro e voltagem</h3>
     <p>Compartimento para gelo ou bolsas de gel ajudam nas primeiras horas. Prefira filtro e reservatório fáceis de tirar, porque a limpeza é semanal. E confira a voltagem: a maioria dos climatizadores vem em versões separadas de <strong>127 V e 220 V</strong>.</p>
 
-    <h2 id="ranking">Os 8 melhores climatizadores de ar de 2026</h2>
+    <h2 id="ranking">Os 8 melhores climatizadores de ar de 2027</h2>
     <p>Análise completa de cada modelo, do 1º ao 8º lugar, com ficha técnica, benefícios e o quadro de prós e contras.</p>
 
     {climatizadores.map((x) => <ProductCard p={x} tipo="Climatizador de ar" />)}

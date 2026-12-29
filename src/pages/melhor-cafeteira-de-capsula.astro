@@ -21,7 +21,7 @@ const pageUrl = `${site.url}${meta.url}`;
 const v = (slug: string) => cafeteiras.find((x) => x.slug === slug)!;
 
 const faq = [
-  { q: 'Qual a melhor cafeteira de cápsula de 2026?', a: 'Para a maioria das pessoas, a Nescafé Dolce Gusto Genio S Plus: faz café, cappuccino, chocolate e bebidas geladas, tem 4 níveis de temperatura e usa cápsulas fáceis de achar no supermercado. Para gastar menos na máquina e nas cápsulas, a TRES LOV tem reservatório de 950 ml e garantia de 5 anos informada no anúncio.' },
+  { q: 'Qual a melhor cafeteira de cápsula de 2027?', a: 'Para a maioria das pessoas, a Nescafé Dolce Gusto Genio S Plus: faz café, cappuccino, chocolate e bebidas geladas, tem 4 níveis de temperatura e usa cápsulas fáceis de achar no supermercado. Para gastar menos na máquina e nas cápsulas, a TRES LOV tem reservatório de 950 ml e garantia de 5 anos informada no anúncio.' },
   { q: 'Qual cafeteira de cápsula faz o melhor espresso?', a: 'As Nespresso do sistema Original, como a Essenza Mini e a CitiZ, são as mais indicadas para quem toma espresso puro: usam 19 bar de pressão e aceitam cápsulas compatíveis de várias marcas. A Delta Q Quick também usa 19 bar, mas só aceita cápsulas Delta Q.' },
   { q: 'Existe cafeteira que aceita todas as cápsulas?', a: 'Não. Cada sistema tem cápsula de formato próprio. Algumas máquinas multicápsula aceitam dois sistemas com adaptadores, mas nenhuma aceita todos. A Nespresso Original é o sistema com mais cápsulas compatíveis de outras marcas.' },
   { q: 'Posso usar cápsula compatível na Nespresso?', a: 'No sistema Original (Essenza Mini, CitiZ, Lattissima One), sim: várias marcas vendem cápsulas compatíveis em supermercado. A Vertuo Pop, do sistema Vertuo, só aceita cápsulas Vertuo, que têm formato e código de barras próprios.' },
@@ -65,7 +65,7 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Melhores cafeteiras de cápsula de 2026',
+    name: 'Melhores cafeteiras de cápsula de 2027',
     numberOfItems: cafeteiras.length,
     itemListElement: cafeteiras.map((x) => ({
       '@type': 'ListItem',
@@ -91,7 +91,7 @@ const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })) },
 ];
 ---
-<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo das melhores cafeteiras de cápsula de 2026">
+<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo das melhores cafeteiras de cápsula de 2027">
   <section class="hero">
     <div class="leitura">
       <nav class="migalhas" aria-label="Você está em">
@@ -114,12 +114,12 @@ const jsonLd = [
     <p class="aviso-afiliado" data-pagefind-ignore><strong>Transparência:</strong> este artigo tem links de afiliado da Amazon e do Mercado Livre. Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas. Também recebo comissão do Mercado Livre. Você não paga nada a mais por isso. Isso não muda a nossa opinião. <a href="/divulgacao-de-afiliados/">Saiba mais</a>.</p>
 
     <p>A cafeteira de cápsula resolve o café de todo dia em menos de um minuto, sem moer grão nem lavar coador. Mas a escolha mais importante não é a máquina: é o <strong>sistema de cápsula</strong>. Ele define quais bebidas você vai tomar, onde vai comprar as cápsulas e quanto vai pagar por xícara pelos próximos anos.</p>
-    <p>Reunimos as <strong>10 melhores de 2026</strong> nos quatro sistemas mais vendidos do Brasil, com as especificações conferidas nos anúncios e fichas dos fabricantes.</p>
+    <p>Reunimos as <strong>10 melhores de 2027</strong> nos quatro sistemas mais vendidos do Brasil, com as especificações conferidas nos anúncios e fichas dos fabricantes.</p>
 
     <ComoAvaliamos />
 
     <div class="caixa resposta">
-      <p class="caixa-tit">⚡ Resposta rápida: as melhores de 2026</p>
+      <p class="caixa-tit">⚡ Resposta rápida: as melhores de 2027</p>
       <RespostaRapida itens={destaques} />
     </div>
 
@@ -142,7 +142,7 @@ const jsonLd = [
   <div class="wrap">
     <div class="tabela-wrap">
       <table>
-        <caption class="sr-only">Comparativo das 10 melhores cafeteiras de cápsula de 2026</caption>
+        <caption class="sr-only">Comparativo das 10 melhores cafeteiras de cápsula de 2027</caption>
         <thead><tr><th>#</th><th>Modelo</th><th>Sistema</th><th>Pressão</th><th>Reservatório</th><th>Faz bebidas com leite?</th></tr></thead>
         <tbody>
           {cafeteiras.map((x) => (
@@ -179,7 +179,7 @@ const jsonLd = [
     <h3>5. Voltagem e tomada</h3>
     <p>Nenhum dos 10 modelos é bivolt: escolha a versão da sua tomada. As Nespresso vendidas no Brasil costumam vir com <strong>plugue de 20 A</strong>, de pino mais grosso, que não entra em tomada de 10 A.</p>
 
-    <h2 id="ranking">As 10 melhores cafeteiras de cápsula de 2026</h2>
+    <h2 id="ranking">As 10 melhores cafeteiras de cápsula de 2027</h2>
     <p>Análise completa de cada modelo, do 1º ao 10º lugar, com ficha técnica, benefícios e o quadro de prós e contras.</p>
 
     {cafeteiras.map((x) => <ProductCard p={x} tipo="Cafeteira de cápsula" />)}

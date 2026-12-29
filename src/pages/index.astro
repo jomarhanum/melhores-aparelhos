@@ -6,7 +6,7 @@ import { site } from '../data/site';
 import { artigos } from '../data/artigos.mjs';
 import { categorias, grupos } from '../data/categorias.mjs';
 
-const title = 'Melhores Aparelhos: Reviews e Comparativos Honestos de 2026';
+const title = 'Melhores Aparelhos: Reviews e Comparativos Honestos de 2027';
 const description = site.description;
 const comparativos = artigos.filter((a) => a.categoria !== 'Guia' && !categorias.some((c) => c.hub === a.url));
 // Na home, só os 9 guias mais recentes; a lista completa fica em /guias/.
@@ -16,7 +16,7 @@ const guias = artigos.filter((a) => a.categoria === 'Guia').sort((a, b) => b.pub
   <section class="home-hero">
     <div class="wrap home-hero-in">
       <div>
-        <p class="kicker">Reviews independentes · 2026</p>
+        <p class="kicker">Reviews independentes · 2027</p>
         <h1>Escolha o aparelho certo sem cair em propaganda</h1>
         <p class="subtitulo">Comparativos detalhados, prós e contras sinceros e guias de compra em linguagem simples. Você lê em poucos minutos e compra com segurança.</p>
         <BuscaForm />
@@ -37,7 +37,7 @@ const guias = artigos.filter((a) => a.categoria === 'Guia').sort((a, b) => b.pub
           <div>
             <h3>{c.nome}</h3>
             <p>{c.descricao}</p>
-            <span class="ler">Ver os {c.qtd ?? 10} melhores de 2026 →</span>
+            <span class="ler">Ver os {c.qtd ?? 10} melhores de 2027 →</span>
           </div>
         </a>
       ))}

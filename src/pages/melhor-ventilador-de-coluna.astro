@@ -21,7 +21,7 @@ const pageUrl = `${site.url}${meta.url}`;
 const v = (slug: string) => colunas.find((x) => x.slug === slug)!;
 
 const faq = [
-  { q: 'Qual o melhor ventilador de coluna de 2026?', a: 'Para a maioria das pessoas, o Mondial Super Power VSP-40C: forte, firme, com altura de 1,19 a 1,50 m e presente nos três principais comparativos do Brasil. Para gastar menos energia com vento forte, o Mallory Delfos TS+ tem classe A nas três velocidades.' },
+  { q: 'Qual o melhor ventilador de coluna de 2027?', a: 'Para a maioria das pessoas, o Mondial Super Power VSP-40C: forte, firme, com altura de 1,19 a 1,50 m e presente nos três principais comparativos do Brasil. Para gastar menos energia com vento forte, o Mallory Delfos TS+ tem classe A nas três velocidades.' },
   { q: 'Qual ventilador de coluna venta mais?', a: 'Entre os modelos da lista, o Arno Xtreme Force Breeze VB52, de 50 cm, tem a maior vazão de ar registrada no Inmetro: 1,44 m³/s na velocidade máxima.' },
   { q: 'Ventilador de coluna de 40 ou 50 cm?', a: 'O de 40 cm atende bem quartos e salas pequenas e ocupa menos espaço. O de 50 cm move mais ar e é melhor para salas grandes. Atenção: em alguns modelos, os 50 cm são da grade, e a hélice é menor.' },
   { q: 'Ventilador com mais pás venta mais?', a: 'Não necessariamente. A vazão depende do conjunto: motor, diâmetro, desenho das pás e grade. Mais pás tendem a distribuir o vento de forma mais suave, mas o número que importa é a vazão em m³/s.' },
@@ -64,7 +64,7 @@ const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Melhores ventiladores de coluna de 2026',
+    name: 'Melhores ventiladores de coluna de 2027',
     numberOfItems: colunas.length,
     itemListElement: colunas.map((x) => ({
       '@type': 'ListItem',
@@ -90,7 +90,7 @@ const jsonLd = [
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })) },
 ];
 ---
-<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo dos melhores ventiladores de coluna de 2026">
+<Base title={title} description={description} type="article" published={publicado} modified={atualizado} jsonLd={jsonLd} image={meta.imagem} imageAlt="Comparativo dos melhores ventiladores de coluna de 2027">
   <section class="hero">
     <div class="leitura">
       <nav class="migalhas" aria-label="Você está em">
@@ -113,12 +113,12 @@ const jsonLd = [
     <p class="aviso-afiliado" data-pagefind-ignore><strong>Transparência:</strong> este artigo tem links de afiliado da Amazon e do Mercado Livre. Como participante do Programa de Associados da Amazon, sou remunerado pelas compras qualificadas efetuadas. Também recebo comissão do Mercado Livre. Você não paga nada a mais por isso. Isso não muda a nossa opinião. <a href="/divulgacao-de-afiliados/">Saiba mais</a>.</p>
 
     <p>O ventilador de coluna é a solução mais prática contra o calor: não precisa de instalação, vai de um cômodo para o outro e, com a <strong>altura ajustável</strong>, joga o vento por cima da cama ou do sofá, onde o ventilador de mesa não chega.</p>
-    <p>Mas os números dos anúncios enganam: a potência em watts não diz quanto vento o aparelho faz, e "50 cm" às vezes é só a grade. Por isso usamos também os dados do <strong>Inmetro</strong> (vazão de ar e consumo) para montar os <strong>10 melhores de 2026</strong>.</p>
+    <p>Mas os números dos anúncios enganam: a potência em watts não diz quanto vento o aparelho faz, e "50 cm" às vezes é só a grade. Por isso usamos também os dados do <strong>Inmetro</strong> (vazão de ar e consumo) para montar os <strong>10 melhores de 2027</strong>.</p>
 
     <ComoAvaliamos />
 
     <div class="caixa resposta">
-      <p class="caixa-tit">⚡ Resposta rápida: os melhores de 2026</p>
+      <p class="caixa-tit">⚡ Resposta rápida: os melhores de 2027</p>
       <RespostaRapida itens={destaques} />
     </div>
 
@@ -141,7 +141,7 @@ const jsonLd = [
   <div class="wrap">
     <div class="tabela-wrap">
       <table>
-        <caption class="sr-only">Comparativo dos 10 melhores ventiladores de coluna de 2026</caption>
+        <caption class="sr-only">Comparativo dos 10 melhores ventiladores de coluna de 2027</caption>
         <thead><tr><th>#</th><th>Modelo</th><th>Diâmetro</th><th>Pás</th><th>Vazão de ar</th><th>Consumo (Inmetro)</th><th>Controle remoto</th></tr></thead>
         <tbody>
           {colunas.map((x) => (
@@ -179,7 +179,7 @@ const jsonLd = [
     <h3>5. Controle remoto, timer e voltagem</h3>
     <p>Se você quer ajustar da cama e programar o desligamento, o <strong>Mallory Max Control</strong> é o único da lista com controle remoto e timer. Nenhum dos 10 é bivolt: todos vêm em versões separadas de <strong>127 V e 220 V</strong>, então confira a tensão da tomada antes de comprar.</p>
 
-    <h2 id="ranking">Os 10 melhores ventiladores de coluna de 2026</h2>
+    <h2 id="ranking">Os 10 melhores ventiladores de coluna de 2027</h2>
     <p>Análise completa de cada modelo, do 1º ao 10º lugar, com ficha técnica, benefícios e o quadro de prós e contras.</p>
 
     {colunas.map((x) => <ProductCard p={x} tipo="Ventilador de coluna" />)}
