@@ -22,6 +22,8 @@ const b = (slug: string) => bancadas.find((x) => x.slug === slug)!;
 
 const faq = [
   { q: 'Qual o melhor forno elétrico de bancada de 2027?', a: 'Para a maioria das famílias, o Philco PFE65 é o melhor: 65 litros, dourador, timer de até 2 horas com desligamento automático e luz interna. Para quem faz bolos e pães, o Oster de 45 litros com convecção assa de forma mais uniforme.' },
+  { q: 'Qual o melhor forno elétrico de bancada de 60 litros?', a: 'Na nossa lista, o Philco PFE65 (65 litros, dourador e timer de 120 minutos com desligamento automático) é o melhor grande para a maioria das famílias. O Nardelli Smart 60s (60 litros) é a alternativa para quem quer espeto giratório e temperatura de até 300 °C.' },
+  { q: 'Qual o melhor forninho elétrico pequeno?', a: 'Para lanches, pão de queijo e gratinados rápidos, o Mondial Pratic Cook (6 litros, 650 W) é o da lista. Se você quer assar bolo ou frango, ele é pequeno demais: a partir de 42 litros, o Suggar FE42 é o mais leve e o Philco PFE52P é o de melhor custo-benefício.' },
   { q: 'Quantos litros deve ter um forno de bancada?', a: 'Até 10 litros para lanches; de 40 a 50 litros para famílias de até 4 pessoas; 60 litros ou mais para famílias grandes e assados. Veja o guia completo de tamanhos.' },
   { q: 'Forno elétrico de bancada gasta muita energia?', a: 'Um forno de 1.800 W ligado 1 hora gasta até 1,8 kWh; com tarifa de R$ 0,90 por kWh, até R$ 1,62. O termostato desliga as resistências parte do tempo depois de aquecido, então o gasto real fica menor.' },
   { q: 'Forno de bancada precisa de tomada especial?', a: 'Modelos de 1.500 W a 2.000 W puxam bastante corrente, principalmente em 127 V. Use uma tomada exclusiva, sem extensão ou benjamim, e de 20 A quando o plugue for de 20 A.' },
@@ -127,6 +129,7 @@ const jsonLd = [
       <ol>
         <li><a href="#comparativo">Tabela comparativa</a></li>
         <li><a href="#como-escolher">Como escolher</a></li>
+        <li><a href="#por-uso">O melhor para cada caso</a></li>
         <li><a href="#ranking">Os 10 melhores modelos</a></li>
         <li><a href="#cuidados">Onde colocar e tomada</a></li>
         <li><a href="#consumo">Consumo de energia</a></li>
@@ -194,6 +197,17 @@ const jsonLd = [
       <li><strong>Bandeja de resíduos e interior Easy Clean:</strong> limpeza mais fácil.</li>
     </ul>
     <p>Na dúvida entre bancada e embutir? Veja <a href="/guias/forno-de-bancada-ou-de-embutir/">qual escolher</a>. Pensando em air fryer? Compare em <a href="/guias/forno-eletrico-ou-air-fryer/">forno elétrico ou air fryer</a>.</p>
+
+    <h2 id="por-uso">Qual o melhor forno elétrico de bancada para cada caso</h2>
+    <p>Nem todo mundo precisa do 1º colocado. Se você já sabe o que vai fazer no forno, este atalho leva direto ao modelo certo:</p>
+    <ul>
+      <li><strong>Família grande e assados de domingo:</strong> <a href={`#${b('philco-pfe65').slug}`}>Philco PFE65</a>, com 65 litros, dourador e timer de 2 horas.</li>
+      <li><strong>Bolos e pães que assam por igual:</strong> <a href={`#${b('oster-ofor455').slug}`}>Oster 45 litros</a>, o único da lista com convecção.</li>
+      <li><strong>Pizza crocante e frango no espeto:</strong> <a href={`#${b('nardelli-smart-60s').slug}`}>Nardelli Smart 60s</a>, com 60 litros, espeto giratório e até 300 °C.</li>
+      <li><strong>Gastar menos sem abrir mão do tamanho:</strong> <a href={`#${b('philco-pfe52p').slug}`}>Philco PFE52P</a>, com 50 litros.</li>
+      <li><strong>Casal ou cozinha pequena:</strong> <a href={`#${b('suggar-fe42').slug}`}>Suggar FE42</a>, com 42 litros e leve para mudar de lugar.</li>
+      <li><strong>Só lanches e pão de queijo:</strong> <a href={`#${b('mondial-pratic-cook').slug}`}>Mondial Pratic Cook</a>, um forninho de 6 litros.</li>
+    </ul>
 
     <h2 id="ranking">Os 10 melhores fornos elétricos de bancada de 2027</h2>
     <p>Análise completa de cada modelo, do 1º ao 10º lugar, com ficha técnica, benefícios e o quadro de prós e contras.</p>

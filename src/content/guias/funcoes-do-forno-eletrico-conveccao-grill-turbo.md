@@ -91,4 +91,4 @@ Para entender a diferença de operação e consumo frente a outros tipos de comb
 
 ## Próximos passos
 
-Para escolher o modelo ideal para a sua cozinha com base em recursos e dimensões, confira a seleção do [melhor forno elétrico de embutir](/melhor-forno-eletrico-de-embutir/). Se você quer calcular o impacto do aparelho nas despesas da casa, consulte também a análise sobre se [forno elétrico gasta muita energia](/guias/forno-eletrico-gasta-muita-energia/).
+Para escolher o modelo ideal para a sua cozinha com base em recursos e dimensões, confira a seleção do [melhor forno elétrico de embutir](/melhor-forno-eletrico-de-embutir/). Se prefere um modelo que fica na bancada, veja os [melhores fornos elétricos de bancada](/melhor-forno-eletrico-de-bancada/), em que só o Oster de 45 litros tem convecção. Se você quer calcular o impacto do aparelho nas despesas da casa, consulte também a análise sobre se [forno elétrico gasta muita energia](/guias/forno-eletrico-gasta-muita-energia/).
